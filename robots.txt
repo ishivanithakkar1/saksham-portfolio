@@ -1,0 +1,12 @@
+# Saksham - artist portfolio and print shop
+User-agent: *
+Allow: /
+
+# The archival masters are large (30-60MB each) and are only ever fetched
+# on demand by the Download Studio. Keeping crawlers out of them saves
+# everyone a great deal of bandwidth for no loss of discoverability -
+# the responsive derivatives are indexed instead.
+Disallow: /assets/artwork/*-master.png
+Disallow: /assets/artwork/*-full.jpg
+
+Sitemap: /sitemap.xml

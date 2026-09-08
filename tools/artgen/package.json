@@ -1,0 +1,14 @@
+{
+  "name": "saksham-artgen",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Build-time generative artwork engine. Produces the high-resolution masters and responsive derivatives consumed by the static site. NOT a runtime dependency of the website.",
+  "scripts": {
+    "render": "node render.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "sharp": "^0.34.0"
+  }
+}

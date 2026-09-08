@@ -1,0 +1,266 @@
+/* =============================================================================
+   The index — Cmd-K.
+
+   A sheet of paper laid over whatever room you were in. It is deliberately not
+   a floating card: no radius, no shadow, one hairline border, sitting on the
+   paper tone. The only thing it does that the rest of the site does not is
+   appear, and even that is multiplied by --stillness, so in Consignment it
+   simply is there, with no transition at all.
+   ========================================================================== */
+
+/* The page behind the dialog must not scroll while it is open: a modal over a
+   scrolling document is how a keyboard user ends up lost. */
+:root[data-index-open] {
+  overflow: hidden;
+}
+
+.index-veil {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: var(--s-5) var(--s-4);
+  /* Built from a token rather than a literal, so it darkens correctly in both
+     themes and disappears entirely under forced colours. */
+  background: color-mix(in srgb, var(--bg-0) 86%, transparent);
+  /* Deliberately not animated. A dialog that fades in is a dialog that can be
+     left invisible if the animation never runs — under a paused compositor, a
+     restored bfcache page, a printed page. The one thing that must never fail
+     is that the index is THERE when it is opened, so the veil is simply
+     painted, and only the panel below moves. */
+}
+
+.index {
+  width: min(48rem, 100%);
+  margin-top: 8vh;
+  max-height: 82vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--paper);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius);
+  padding: var(--s-4);
+  animation: index-in calc(var(--d-ui) * var(--stillness)) var(--ease-hang) both;
+}
+
+/* Two pixels of travel. Enough to read as an arrival, not enough to be motion
+   anyone has to sit through — and zero when --stillness is zero. */
+@keyframes index-in {
+  from { transform: translateY(calc(6px * var(--stillness))); }
+  to { transform: none; }
+}
+
+.index__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--s-3);
+  margin-bottom: var(--s-3);
+}
+
+.index__h {
+  margin: 0;
+  font-size: var(--t-1);
+}
+
+.index__hint {
+  font-family: var(--font-mono);
+  font-size: var(--t-1);
+  color: var(--fg-3);
+  white-space: nowrap;
+}
+
+.index__hint kbd {
+  font-family: inherit;
+  padding: 0 0.25em;
+  border: 1px solid var(--rule);
+  color: var(--fg-2);
+}
+
+.index__input {
+  width: 100%;
+  padding: var(--s-3) 0;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--rule-strong);
+  border-radius: var(--radius);
+  color: var(--fg);
+  font-family: var(--font-display);
+  font-size: var(--t-4);
+  line-height: 1.3;
+}
+
+.index__input::placeholder {
+  color: var(--fg-3);
+  /* fg-3 is only cleared for AA at 19px and above; --t-4 is exactly that. */
+  opacity: 1;
+}
+
+.index__input:focus-visible {
+  outline-offset: 1px;
+}
+
+.index__status {
+  margin: var(--s-2) 0 0;
+  min-height: 1.2em;
+  font-family: var(--font-mono);
+  font-size: var(--t-1);
+  color: var(--fg-3);
+  letter-spacing: 0.06em;
+}
+
+/* -----------------------------------------------------------------------------
+   Results.
+   -------------------------------------------------------------------------- */
+.index__list {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  margin: var(--s-2) calc(var(--s-4) * -1) 0;
+  padding: 0 var(--s-4);
+}
+
+.index__opt {
+  display: grid;
+  grid-template-columns: 5.5rem minmax(0, 1fr) auto;
+  grid-template-areas:
+    "kind name  price"
+    "kind meta  price";
+  align-items: baseline;
+  gap: 0 var(--s-3);
+  padding: var(--s-2) var(--s-3);
+  border-bottom: 1px solid var(--rule);
+  border-left: 2px solid transparent;
+  cursor: pointer;
+}
+
+.index__kind {
+  grid-area: kind;
+  font-size: var(--t-1);
+  color: var(--fg-3);
+  align-self: center;
+}
+
+.index__name {
+  grid-area: name;
+  font-family: var(--font-display);
+  font-size: var(--t-3);
+  color: var(--fg);
+}
+
+.index__meta {
+  grid-area: meta;
+  font-family: var(--font-mono);
+  font-size: var(--t-1);
+  color: var(--fg-2);
+}
+
+.index__price {
+  grid-area: price;
+  text-align: right;
+  font-size: var(--t-2);
+  color: var(--fg-2);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+/* The active option.
+
+   Focus stays in the text field the whole time, so this is the ONLY indication
+   of where Enter will go. It is therefore carried by three things at once — an
+   accent rule, a ground change and the ink going to full strength — so it
+   survives a colour-blind reader, a low-contrast screen and forced colours. */
+.index__opt[aria-selected="true"] {
+  background: var(--wall-deep);
+  border-left-color: var(--accent);
+}
+
+.index__opt[aria-selected="true"] .index__price,
+.index__opt[aria-selected="true"] .index__meta {
+  color: var(--fg);
+}
+
+@media (forced-colors: active) {
+  .index__opt[aria-selected="true"] {
+    background: Highlight;
+    color: HighlightText;
+    forced-color-adjust: none;
+  }
+
+  .index__opt[aria-selected="true"] .index__kind,
+  .index__opt[aria-selected="true"] .index__name,
+  .index__opt[aria-selected="true"] .index__meta,
+  .index__opt[aria-selected="true"] .index__price {
+    color: HighlightText;
+  }
+}
+
+/* Matched characters. Never a highlighter block — that reads as a warning and
+   destroys the contrast of the text it is supposed to help you find. */
+.index mark {
+  background: none;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.index__none {
+  padding: var(--s-5) var(--s-3);
+  color: var(--fg-2);
+  font-size: var(--t-3);
+  line-height: var(--lh-prose);
+  max-width: 52ch;
+}
+
+.index__foot {
+  margin-top: var(--s-3);
+  padding-top: var(--s-3);
+  border-top: 1px solid var(--rule);
+  font-size: var(--t-1);
+  line-height: var(--lh-prose);
+  color: var(--fg-3);
+  max-width: 62ch;
+}
+
+.index__foot a {
+  color: var(--fg-2);
+}
+
+/* -----------------------------------------------------------------------------
+   Narrow screens. The dialog becomes the sheet, edge to edge, and the price
+   moves under the title rather than being squeezed to nothing.
+   -------------------------------------------------------------------------- */
+@media (max-width: 34rem) {
+  .index-veil {
+    padding: 0;
+  }
+
+  .index {
+    margin-top: 0;
+    max-height: 100%;
+    height: 100%;
+    width: 100%;
+    border: 0;
+    padding: var(--s-4) var(--s-4) var(--s-3);
+  }
+
+  .index__opt {
+    grid-template-columns: 4.5rem minmax(0, 1fr);
+    grid-template-areas:
+      "kind name"
+      "kind meta"
+      "kind price";
+  }
+
+  .index__price {
+    text-align: left;
+    padding-top: var(--s-1);
+  }
+}
+
+@media print {
+  .index-veil {
+    display: none;
+  }
+}

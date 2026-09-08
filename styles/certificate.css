@@ -1,0 +1,764 @@
+/* =============================================================================
+   The certificate, the accession record and the provenance counter.
+
+   These three pages are documents, not rooms. They all sit in
+   [data-room="consignment"], where tokens.css drives --stillness to exactly 0 —
+   so every transition below is multiplied by it and every one of them resolves to
+   zero duration on these pages. That is deliberate and it is the point: the rules
+   are written the same way they would be in a gallery, and the CSS itself refuses
+   to let them move. Nothing here animates because nothing here is allowed to.
+
+   THE ENGRAVED LOOK, AND HOW IT IS BUILT
+
+   A certificate reads as engraved because of three things and no others: a double
+   rule, real small caps, and margins far more generous than a screen layout would
+   ever justify. There is no ornament, no texture and no shadow — box-shadow is
+   banned on anything that is not artwork, and a printed document would not have
+   one anyway.
+
+   The double rule is a single <hr> with a top and a bottom border and three
+   pixels of air between them. The inner frame is a ::before inset from the plate
+   edge. Two hairlines a few millimetres apart is the whole trick; anything more
+   is decoration.
+   ========================================================================== */
+
+/* -----------------------------------------------------------------------------
+   The document column
+   -------------------------------------------------------------------------- */
+.accession,
+.prov {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: var(--s-7) var(--gutter) var(--s-8);
+}
+
+.accession__head,
+.prov__head {
+  margin-bottom: var(--s-6);
+}
+
+/* --t-7 is reserved for one page title per page. "Provenance" is exactly that,
+   and a single word carries the size. The accession heading is a sentence about
+   a specific order, so it takes --t-6: set at --t-7 it would run to four lines
+   and read as a shout rather than a record. */
+.prov__title {
+  font-size: var(--t-7);
+  margin-top: var(--s-2);
+}
+
+.accession__title,
+.accession__empty-title {
+  font-size: var(--t-6);
+  margin-top: var(--s-2);
+  max-width: 24ch;
+}
+
+/* The reference. The single most quotable string on the page, so it is given
+   the most room and the widest tracking of anything here. */
+.accession__ref {
+  font-size: var(--t-4);
+  letter-spacing: 0.18em;
+  margin-top: var(--s-4);
+  color: var(--fg);
+}
+
+.accession__date {
+  font-size: var(--t-3);
+  color: var(--fg-2);
+  margin-top: var(--s-1);
+}
+
+.accession__owner {
+  font-size: var(--t-3);
+  color: var(--fg-2);
+  margin-top: var(--s-2);
+}
+
+.prov__lede {
+  font-size: var(--t-4);
+  line-height: var(--lh-snug);
+  max-width: 54ch;
+  margin-top: var(--s-4);
+  text-wrap: pretty;
+}
+
+/* -----------------------------------------------------------------------------
+   The storage banner.
+
+   Hairline box, no colour. It is a statement of fact about where the record
+   lives, not a warning, and colouring it red would make an ordinary property of
+   a static site look like a fault.
+   -------------------------------------------------------------------------- */
+.accession__banner {
+  border-block: 1px solid var(--rule);
+  padding: var(--s-3) 0;
+  margin-bottom: var(--s-6);
+  font-size: var(--t-2);
+  color: var(--fg-2);
+  letter-spacing: 0.02em;
+}
+
+/* -----------------------------------------------------------------------------
+   Status
+   -------------------------------------------------------------------------- */
+.accession__status {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s-3);
+  flex-wrap: wrap;
+  margin-bottom: var(--s-6);
+}
+
+.accession__status-value {
+  font-family: var(--font-display);
+  font-size: var(--t-4);
+}
+
+.accession__status-when {
+  font-size: var(--t-2);
+  color: var(--fg-3);
+}
+
+/* =============================================================================
+   THE CERTIFICATE
+   ========================================================================== */
+.certificates {
+  display: grid;
+  gap: var(--s-6);
+  margin-bottom: var(--s-7);
+}
+
+.certificate {
+  background: var(--paper);
+  border: 1px solid var(--rule-strong);
+}
+
+/* The inner frame. Inset from the outer border by a fixed distance, so the two
+   hairlines stay a constant few millimetres apart at every width — which is what
+   an engraved plate does and what a fluid border would not. */
+.certificate__plate {
+  position: relative;
+  padding: var(--s-6) var(--s-6) var(--s-5);
+}
+
+.certificate__plate::before {
+  content: "";
+  position: absolute;
+  inset: var(--s-3);
+  border: 1px solid var(--rule);
+  pointer-events: none;
+}
+
+.certificate__head {
+  text-align: center;
+  margin-bottom: var(--s-4);
+}
+
+.certificate__house {
+  font-family: var(--font-display);
+  font-size: var(--t-3);
+  letter-spacing: 0.16em;
+  color: var(--fg-2);
+}
+
+.certificate__kind {
+  margin-top: var(--s-1);
+  color: var(--fg-3);
+}
+
+/* --- rules ---------------------------------------------------------------- */
+.certificate__rule {
+  border: 0;
+  border-top: 1px solid var(--rule-strong);
+  margin: var(--s-4) 0;
+}
+
+/* Two hairlines, three pixels apart. The whole engraved effect, in four
+   declarations. */
+.certificate__rule--double {
+  height: 3px;
+  border-top: 1px solid var(--rule-strong);
+  border-bottom: 1px solid var(--rule-strong);
+  margin-bottom: var(--s-5);
+}
+
+.certificate__rule--sign {
+  margin: var(--s-1) 0 var(--s-2);
+  border-top-color: var(--rule-strong);
+}
+
+/* --- the object ----------------------------------------------------------- */
+.certificate__title {
+  font-size: var(--t-6);
+  text-align: center;
+}
+
+.certificate__series {
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: var(--t-3);
+  color: var(--fg-2);
+  margin-top: var(--s-2);
+  font-variant-numeric: oldstyle-figures;
+}
+
+.certificate__statement {
+  text-align: center;
+  max-width: 46ch;
+  margin: var(--s-4) auto 0;
+  font-size: var(--t-3);
+  line-height: var(--lh-prose);
+  color: var(--fg-2);
+  text-wrap: pretty;
+}
+
+/* --- the facts ------------------------------------------------------------
+   A ledger, not a table: one hairline under each row, terms in the left column,
+   values in the right. The last row loses its rule so the block does not close
+   with a line that means nothing.
+   -------------------------------------------------------------------------- */
+.certificate__facts {
+  margin-top: var(--s-5);
+}
+
+.certificate__fact {
+  display: grid;
+  grid-template-columns: minmax(7rem, 11rem) 1fr;
+  gap: var(--s-2) var(--s-4);
+  padding: var(--s-3) 0;
+  border-bottom: 1px solid var(--rule);
+  align-items: baseline;
+}
+
+.certificate__fact:last-child {
+  border-bottom: 0;
+}
+
+.certificate__fact dt {
+  padding-top: 0.25em;   /* optical: 11px caps sit high against 15px text */
+}
+
+.certificate__fact dd {
+  font-size: var(--t-3);
+  color: var(--fg);
+}
+
+.certificate__alt {
+  color: var(--fg-3);
+}
+
+/* The price is at rest, in the markup, at the size the house gives a price. */
+.certificate__price {
+  font-size: var(--t-5);
+}
+
+/* --- the foot -------------------------------------------------------------- */
+.certificate__foot {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--s-5);
+  margin-top: var(--s-2);
+}
+
+@media (min-width: 44rem) {
+  .certificate__foot {
+    grid-template-columns: 1.35fr 1fr;
+    gap: var(--s-6);
+    align-items: end;
+  }
+}
+
+/* The accession number itself. Widely tracked, because it exists to be read
+   aloud and typed back in. */
+.certificate__code {
+  font-size: var(--t-4);
+  letter-spacing: 0.2em;
+  margin-top: var(--s-2);
+  color: var(--fg);
+  word-break: break-all;   /* never let it push the plate wider than the page */
+}
+
+.certificate__derive {
+  font-size: var(--t-2);
+  line-height: var(--lh-prose);
+  color: var(--fg-3);
+  margin-top: var(--s-3);
+  max-width: 44ch;
+}
+
+.certificate__signature {
+  text-align: left;
+}
+
+/* A typographic mark, not a facsimile of a signature — which is why the caption
+   underneath says plainly that the signed certificate is the one in ink. */
+.certificate__hand {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: var(--t-6);
+  line-height: 1;
+  color: var(--fg-2);
+}
+
+.certificate__link {
+  margin-top: var(--s-5);
+  font-size: var(--t-2);
+}
+
+/* =============================================================================
+   TOTALS
+   ========================================================================== */
+.accession__totals {
+  margin-bottom: var(--s-7);
+  max-width: 32rem;
+}
+
+.accession__total-list {
+  margin-top: var(--s-3);
+  border-top: 1px solid var(--rule-strong);
+}
+
+.accession__total-row {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--s-4);
+  padding: var(--s-3) 0;
+  border-bottom: 1px solid var(--rule);
+  font-size: var(--t-3);
+}
+
+.accession__total-row--grand {
+  border-bottom: 0;
+  border-top: 1px solid var(--rule-strong);
+  padding-top: var(--s-4);
+  align-items: baseline;
+}
+
+.accession__total-row--grand dd {
+  font-size: var(--t-6);
+}
+
+.accession__qualifier {
+  color: var(--fg-3);
+  font-size: var(--t-2);
+}
+
+.accession__verified {
+  margin-top: var(--s-3);
+  font-size: var(--t-2);
+  color: var(--fg-3);
+}
+
+/* A record that does not add up. The one place on this page that takes the error
+   colour, and it still carries the whole explanation in words. */
+.accession__alert {
+  border-left: 2px solid var(--err);
+  padding-left: var(--s-4);
+  margin-top: var(--s-3);
+  font-size: var(--t-3);
+  line-height: var(--lh-prose);
+  color: var(--fg);
+  max-width: 56ch;
+}
+
+/* =============================================================================
+   FILE DELIVERY
+   ========================================================================== */
+.accession__files {
+  margin-bottom: var(--s-7);
+}
+
+.accession__file {
+  border: 1px solid var(--rule);
+  padding: var(--s-5);
+  margin-top: var(--s-4);
+  background: var(--paper);
+  max-width: 46rem;
+}
+
+.accession__file-spec {
+  color: var(--fg-2);
+  margin-top: var(--s-2);
+  letter-spacing: 0.06em;
+}
+
+.accession__file-body,
+.accession__file-honest {
+  font-size: var(--t-2);
+  line-height: var(--lh-prose);
+  color: var(--fg-2);
+  max-width: 58ch;
+  margin-top: var(--s-3);
+}
+
+.accession__file-honest {
+  color: var(--fg-3);
+  border-top: 1px solid var(--rule);
+  padding-top: var(--s-3);
+  margin-top: var(--s-4);
+}
+
+.accession__file-actions {
+  display: flex;
+  gap: var(--s-3);
+  flex-wrap: wrap;
+  margin-top: var(--s-4);
+}
+
+.accession__file-progress {
+  margin-top: var(--s-4);
+}
+
+.accession__file-progress progress {
+  inline-size: 100%;
+  max-inline-size: 24rem;
+  block-size: 0.5rem;
+  accent-color: var(--accent);
+  border: 1px solid var(--rule-strong);
+  background: var(--wall-deep);
+}
+
+.accession__file-status {
+  margin-top: var(--s-3);
+  font-size: var(--t-2);
+  line-height: var(--lh-prose);
+  color: var(--fg-2);
+  max-width: 58ch;
+}
+
+/* Tone is carried by a rule and by the words, never by colour alone. */
+.accession__file-status[data-tone="ok"] { color: var(--fg); border-left: 2px solid var(--ok); padding-left: var(--s-3); }
+.accession__file-status[data-tone="err"] { color: var(--fg); border-left: 2px solid var(--err); padding-left: var(--s-3); }
+.accession__file-status[data-tone="warn"] { color: var(--fg); border-left: 2px solid var(--accent); padding-left: var(--s-3); }
+.accession__file-status[data-tone="working"] { color: var(--fg-2); border-left: 2px solid var(--rule-strong); padding-left: var(--s-3); }
+
+/* =============================================================================
+   WHAT HAPPENS NEXT / KEEP A COPY / ABOUT
+   ========================================================================== */
+.accession__delivery,
+.accession__keep,
+.accession__simulation,
+.prov__about {
+  margin-bottom: var(--s-7);
+  max-width: 58ch;
+}
+
+.accession__delivery-item {
+  margin-top: var(--s-4);
+  padding-top: var(--s-4);
+  border-top: 1px solid var(--rule);
+}
+
+.accession__delivery-heading {
+  font-family: var(--font-display);
+  font-size: var(--t-4);
+  font-weight: 400;
+  margin-bottom: var(--s-2);
+}
+
+.accession__delivery-item p,
+.accession__simulation p,
+.accession__keep-body,
+.prov__about p {
+  font-size: var(--t-3);
+  line-height: var(--lh-prose);
+  color: var(--fg-2);
+}
+
+.prov__about p + p {
+  margin-top: var(--s-4);
+}
+
+.accession__keep-actions {
+  display: flex;
+  gap: var(--s-3);
+  flex-wrap: wrap;
+  margin-top: var(--s-4);
+}
+
+.accession__keep-note {
+  margin-top: var(--s-3);
+  font-size: var(--t-2);
+  color: var(--fg-3);
+  line-height: var(--lh-prose);
+}
+
+.accession__keep-body,
+.accession__simulation p {
+  margin-top: var(--s-3);
+}
+
+.accession__onward {
+  display: flex;
+  gap: var(--s-5);
+  flex-wrap: wrap;
+  padding-top: var(--s-4);
+  border-top: 1px solid var(--rule);
+  font-size: var(--t-2);
+}
+
+.accession__routes {
+  margin-top: var(--s-5);
+}
+
+.accession__routes p + p {
+  margin-top: var(--s-4);
+}
+
+/* =============================================================================
+   BUTTONS
+
+   Named `doc-btn` rather than `btn` on purpose. The shared button style belongs
+   to whoever owns the shell; these three pages carry their own so that adding a
+   house button later cannot silently restyle a certificate, and removing one
+   cannot leave these unstyled.
+   ========================================================================== */
+.doc-btn {
+  display: inline-block;
+  font-family: var(--font-ui);
+  font-size: var(--t-1);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: var(--fg);
+  background: transparent;
+  border: 1px solid var(--rule-strong);
+  padding: var(--s-3) var(--s-4);
+  text-decoration: none;
+  cursor: pointer;
+  /* Multiplied by --stillness, which is 0 in this room. The rule is written the
+     way it would be written in a gallery; the room is what makes it inert. */
+  transition:
+    border-color calc(var(--d-ui) * var(--stillness)) var(--ease-quiet),
+    background-color calc(var(--d-ui) * var(--stillness)) var(--ease-quiet);
+}
+
+.doc-btn:hover {
+  border-color: var(--fg);
+}
+
+.doc-btn--strong {
+  background: var(--fg);
+  color: var(--bg-0);
+  border-color: var(--fg);
+}
+
+.doc-btn--strong:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--bg-0);
+}
+
+.doc-btn--quiet {
+  border-color: var(--rule);
+  color: var(--fg-2);
+}
+
+.doc-btn[disabled],
+.doc-btn[aria-disabled="true"] {
+  color: var(--fg-3);
+  border-color: var(--rule);
+  cursor: default;
+}
+
+/* aria-disabled rather than the disabled attribute wherever a button is likely
+   to be focused when it becomes unavailable: a disabled element cannot hold
+   focus, so the browser drops it to <body> and a keyboard user is stranded at
+   the top of the document mid-task. */
+.doc-btn[aria-disabled="true"]:hover {
+  border-color: var(--rule);
+}
+
+/* =============================================================================
+   THE PROVENANCE COUNTER
+   ========================================================================== */
+.prov__form {
+  margin-bottom: var(--s-6);
+  padding-top: var(--s-5);
+  border-top: 1px solid var(--rule-strong);
+}
+
+.prov__field {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: var(--s-3);
+}
+
+.prov__field label {
+  flex-basis: 100%;
+  margin-bottom: var(--s-1);
+}
+
+/* Wide tracking and a mono face, because the field's job is to make a
+   character-by-character comparison against a printed page easy. */
+.prov__input {
+  font-family: var(--font-mono);
+  font-size: var(--t-4);
+  letter-spacing: 0.16em;
+  padding: var(--s-3);
+  background: var(--paper);
+  color: var(--fg);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius);
+  text-transform: uppercase;
+  inline-size: 15rem;
+  max-inline-size: 100%;
+}
+
+.prov__input::placeholder {
+  color: var(--fg-3);
+  text-transform: none;
+  letter-spacing: 0.12em;
+}
+
+.prov__input[aria-invalid="true"] {
+  border-color: var(--err);
+  border-width: 2px;
+  padding: calc(var(--s-3) - 1px);   /* keep the box the same size */
+}
+
+.prov__hint,
+.prov__example {
+  font-size: var(--t-2);
+  line-height: var(--lh-prose);
+  color: var(--fg-2);
+  max-width: 58ch;
+  margin-top: var(--s-4);
+}
+
+.prov__example-note {
+  display: block;
+  color: var(--fg-3);
+  margin-top: var(--s-1);
+}
+
+/* The example is a button because activating it fills the field and runs the
+   lookup. It is styled as the code it contains so that what it does is obvious
+   from what it looks like. */
+.prov__example-code {
+  display: inline-block;
+  font-size: var(--t-2);
+  letter-spacing: 0.14em;
+  color: var(--fg);
+  border-bottom: 1px solid var(--rule-strong);
+  padding-bottom: 1px;
+  cursor: pointer;
+}
+
+.prov__example-code:hover {
+  border-bottom-color: var(--accent);
+}
+
+/* --- the answer ------------------------------------------------------------ */
+.prov__results:empty {
+  display: none;
+}
+
+.prov__result {
+  border: 1px solid var(--rule-strong);
+  background: var(--paper);
+  padding: var(--s-5);
+  margin-bottom: var(--s-7);
+  max-width: 48rem;
+}
+
+.prov__verdict {
+  font-size: var(--t-1);
+}
+
+.prov__verdict--ok { color: var(--ok); }
+.prov__verdict--err { color: var(--err); }
+
+/* A left rule so the verdict is not carried by hue alone — which matters in
+   forced-colors, in greyscale print, and to a third of men over sixty. */
+.prov__result--fault { border-left: 2px solid var(--err); }
+.prov__result--found,
+.prov__result--read { border-left: 2px solid var(--ok); }
+
+.prov__result .prov__lede {
+  font-size: var(--t-4);
+  margin-top: var(--s-3);
+  max-width: 50ch;
+}
+
+.prov__reason {
+  font-size: var(--t-3);
+  line-height: var(--lh-prose);
+  color: var(--fg-2);
+  max-width: 58ch;
+  margin-top: var(--s-4);
+}
+
+.prov__facts {
+  margin-top: var(--s-5);
+  border-top: 1px solid var(--rule);
+}
+
+.prov__fact {
+  display: grid;
+  grid-template-columns: minmax(7rem, 13rem) 1fr;
+  gap: var(--s-2) var(--s-4);
+  padding: var(--s-3) 0;
+  border-bottom: 1px solid var(--rule);
+  align-items: baseline;
+}
+
+.prov__fact dt { padding-top: 0.25em; }
+.prov__fact dd { font-size: var(--t-3); }
+
+.prov__onward {
+  margin-top: var(--s-5);
+  font-size: var(--t-3);
+  color: var(--fg-2);
+}
+
+.prov__onward + .prov__onward {
+  margin-top: var(--s-3);
+}
+
+/* -----------------------------------------------------------------------------
+   Narrow screens. The ledger rows stack; nothing else changes, because the
+   centre line and the type scale are the same everywhere.
+   -------------------------------------------------------------------------- */
+@media (max-width: 34rem) {
+  .certificate__fact,
+  .prov__fact {
+    grid-template-columns: 1fr;
+    gap: var(--s-1);
+  }
+
+  .certificate__plate {
+    padding: var(--s-5) var(--s-4) var(--s-4);
+  }
+
+  .certificate__code {
+    font-size: var(--t-3);
+    letter-spacing: 0.14em;
+  }
+
+  .prov__field { align-items: stretch; }
+  .prov__input { inline-size: 100%; }
+}
+
+/* -----------------------------------------------------------------------------
+   Forced colors. The plate and its inner frame carry the entire structure of a
+   certificate, so both hairlines have to survive the palette being replaced.
+   -------------------------------------------------------------------------- */
+@media (forced-colors: active) {
+  .certificate,
+  .certificate__plate::before,
+  .prov__result,
+  .accession__file {
+    border: 1px solid CanvasText;
+  }
+
+  .doc-btn {
+    border: 1px solid ButtonText;
+  }
+
+  .doc-btn--strong {
+    background: ButtonText;
+    color: ButtonFace;
+  }
+}

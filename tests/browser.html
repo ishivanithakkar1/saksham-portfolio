@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Browser tests — Saksham</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; padding: 2rem; background: #0b0b0d; color: #e8e4dc;
+         font: 14px/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  h1 { font-size: 1.25rem; font-weight: 500; margin: 0 0 .25rem; letter-spacing: .02em; }
+  .sub { color: #a9a399; margin: 0 0 2rem; }
+  .group { margin: 1.75rem 0 .5rem; color: #a9a399; text-transform: uppercase;
+           letter-spacing: .14em; font-size: 11px; border-bottom: 1px solid #2b2926; padding-bottom: .4rem; }
+  .t { display: grid; grid-template-columns: 4.5rem 1fr; gap: .75rem; padding: .2rem 0; align-items: baseline; }
+  .ok { color: #6fbf9a; } .fail { color: #e4796b; } .pending { color: #7e786d; }
+  .why { grid-column: 2; color: #e4796b; font-size: 12px; padding-left: 0; }
+  .note { grid-column: 2; color: #7e786d; font-size: 12px; }
+  #summary { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #2b2926; font-size: 1rem; }
+  canvas { image-rendering: pixelated; border: 1px solid #2b2926; margin-right: .5rem; }
+  .strip { display: flex; align-items: center; gap: .5rem; margin: .5rem 0 0; grid-column: 2; }
+</style>
+</head>
+<body>
+<h1>Browser tests</h1>
+<p class="sub">The parts that cannot be tested under Node: Web Workers, transferable buffers,
+  canvas pixel access, and the real <code>&lt;canvas&gt;</code> encode path.</p>
+<div id="out"></div>
+<div id="summary" class="pending">running…</div>
+
+<script type="module">
+import * as R from '/scripts/lib/resample.js';
+
+const out = document.getElementById('out');
+let passed = 0, failed = 0;
+const failures = [];
+
+function group(name) {
+  const d = document.createElement('div');
+  d.className = 'group';
+  d.textContent = name;
+  out.append(d);
+}
+function record(name, ok, why, note) {
+  const row = document.createElement('div');
+  row.className = 't';
+  row.innerHTML = `<span class="${ok ? 'ok' : 'fail'}">${ok ? 'ok' : 'FAIL'}</span><span>${name}</span>`;
+  if (!ok && why) {
+    const w = document.createElement('div');
+    w.className = 'why';
+    w.textContent = why;
+    row.append(w);
+  }
+  if (note) {
+    const n = document.createElement('div');
+    n.className = 'note';
+    n.textContent = note;
+    row.append(n);
+  }
+  out.append(row);
+  if (ok) passed++; else { failed++; failures.push(`${name} :: ${why || ''}`); }
+  return row;
+}
+async function test(name, fn) {
+  try {
+    const note = await fn();
+    record(name, true, null, note);
+  } catch (e) {
+    record(name, false, e && e.message ? e.message : String(e));
+  }
+}
+function assert(cond, msg) { if (!cond) throw new Error(msg); }
+function near(a, b, tol, what) {
+  if (Math.abs(a - b) > tol) throw new Error(`${what}: expected ${b} ±${tol}, got ${a}`);
+}
+
+/* ---------------------------------------------------------------- canvas */
+group('canvas and pixel access');
+
+let checkerData = null;
+
+await test('getImageData works (the page is served over http, not file://)', () => {
+  const c = document.createElement('canvas');
+  c.width = c.height = 64;
+  const ctx = c.getContext('2d', { willReadFrequently: true });
+  for (let y = 0; y < 64; y++) for (let x = 0; x < 64; x++) {
+    ctx.fillStyle = ((x + y) % 2 === 0) ? '#fff' : '#000';
+    ctx.fillRect(x, y, 1, 1);
+  }
+  const d = ctx.getImageData(0, 0, 64, 64);
+  assert(d.data.length === 64 * 64 * 4, 'unexpected buffer length');
+  checkerData = d;
+  return 'a SecurityError here would mean the page was opened from disk';
+});
+
+await test('the gamma result holds in a real browser too', () => {
+  // The headline claim, re-verified against pixels the browser itself produced.
+  const out = R.resample(checkerData.data, 64, 64, 4, 4, { sharpen: 0, dither: false });
+  for (let i = 0; i < 16; i++) near(out[i * 4], 188, 4, `pixel ${i}`);
+  return 'black/white checkerboard reduces to 188, not 128';
+});
+
+await test('the browser own downscale is measurably worse', () => {
+  const src = document.createElement('canvas');
+  src.width = src.height = 64;
+  src.getContext('2d').putImageData(checkerData, 0, 0);
+  const dst = document.createElement('canvas');
+  dst.width = dst.height = 4;
+  const dctx = dst.getContext('2d', { willReadFrequently: true });
+  dctx.imageSmoothingEnabled = true;
+  dctx.imageSmoothingQuality = 'high';
+  dctx.drawImage(src, 0, 0, 4, 4);
+  const naive = dctx.getImageData(0, 0, 4, 4).data;
+  const mean = Array.from({ length: 16 }, (_, i) => naive[i * 4]).reduce((a, b) => a + b, 0) / 16;
+  assert(mean < 180, `expected the browser to land near 128, got ${mean.toFixed(1)}`);
+  return `ctx.drawImage gives ${mean.toFixed(1)} where the correct answer is 188`;
+});
+
+/* ---------------------------------------------------------------- worker */
+group('the resampling worker');
+
+let worker = null;
+
+await test('the module worker starts', async () => {
+  worker = new Worker('/scripts/workers/resample.worker.js', { type: 'module' });
+  const pong = await new Promise((resolve, reject) => {
+    const t = setTimeout(() => reject(new Error('no response within 5s — check the console for a module load error')), 5000);
+    worker.addEventListener('message', function onMsg(e) {
+      if (e.data.type === 'pong') { clearTimeout(t); worker.removeEventListener('message', onMsg); resolve(e.data); }
+    });
+    worker.addEventListener('error', (e) => { clearTimeout(t); reject(new Error(`worker error: ${e.message}`)); });
+    worker.postMessage({ type: 'ping', id: 'p1' });
+  });
+  assert(Array.isArray(pong.kernels) && pong.kernels.includes('lanczos3'), 'the worker did not report its kernels');
+  return `kernels available: ${pong.kernels.join(', ')}`;
+});
+
+function ask(message, transfer = []) {
+  return new Promise((resolve, reject) => {
+    const id = message.id;
+    const timer = setTimeout(() => reject(new Error('worker timed out after 90s')), 90000);
+    const onMsg = (e) => {
+      if (e.data.id !== id) return;
+      if (e.data.type === 'error') { cleanup(); reject(new Error(e.data.message)); }
+      else if (e.data.type === 'done' || e.data.type === 'compared' || e.data.type === 'cancelled') { cleanup(); resolve(e.data); }
+    };
+    const cleanup = () => { clearTimeout(timer); worker.removeEventListener('message', onMsg); };
+    worker.addEventListener('message', onMsg);
+    worker.postMessage(message, transfer);
+  });
+}
+
+await test('a resample round-trips through the worker with transferables', async () => {
+  const W = 256, H = 256;
+  const src = new Uint8ClampedArray(W * H * 4);
+  for (let i = 0; i < W * H; i++) {
+    const x = i % W, y = (i / W) | 0;
+    const v = ((x + y) % 2 === 0) ? 255 : 0;
+    src[i * 4] = src[i * 4 + 1] = src[i * 4 + 2] = v;
+    src[i * 4 + 3] = 255;
+  }
+  const buf = src.buffer;
+  const res = await ask({ type: 'resample', id: 'r1', pixels: buf, srcW: W, srcH: H, dstW: 32, dstH: 32, options: { sharpen: 0, dither: false } }, [buf]);
+  assert(buf.byteLength === 0, 'the source buffer should have been detached by the transfer');
+  const px = new Uint8ClampedArray(res.pixels);
+  assert(px.length === 32 * 32 * 4, `expected ${32 * 32 * 4} bytes, got ${px.length}`);
+  near(px[0], 188, 5, 'first pixel');
+  return `${W}×${H} → 32×32 in ${res.ms.toFixed(0)}ms, source buffer detached as expected`;
+});
+
+await test('progress is reported and bounded', async () => {
+  const W = 900, H = 900;
+  const src = new Uint8ClampedArray(W * H * 4).fill(160);
+  const buf = src.buffer;
+  const seen = [];
+  const onMsg = (e) => { if (e.data.id === 'r2' && e.data.type === 'progress') seen.push(e.data.value); };
+  worker.addEventListener('message', onMsg);
+  await ask({ type: 'resample', id: 'r2', pixels: buf, srcW: W, srcH: H, dstW: 300, dstH: 300, options: {} }, [buf]);
+  worker.removeEventListener('message', onMsg);
+  assert(seen.length > 0, 'no progress messages arrived');
+  assert(seen.every((v) => v >= 0 && v <= 1), `progress out of range: ${seen.join(', ')}`);
+  for (let i = 1; i < seen.length; i++) assert(seen[i] >= seen[i - 1], 'progress went backwards');
+  return `${seen.length} updates, monotonic, 0 → 1`;
+});
+
+await test('a bad request is reported as an error, not a crash', async () => {
+  const src = new Uint8ClampedArray(16 * 16 * 4);
+  let message = null;
+  try {
+    await ask({ type: 'resample', id: 'r3', pixels: src.buffer, srcW: 16, srcH: 16, dstW: 0, dstH: 10, options: {} });
+  } catch (e) { message = e.message; }
+  assert(message && /invalid target size/i.test(message), `expected a clear error, got: ${message}`);
+  return `worker replied: "${message}"`;
+});
+
+await test('the worker survives an error and still answers', async () => {
+  const pong = await new Promise((resolve, reject) => {
+    const t = setTimeout(() => reject(new Error('worker stopped responding after an error')), 5000);
+    worker.addEventListener('message', function onMsg(e) {
+      if (e.data.type === 'pong') { clearTimeout(t); worker.removeEventListener('message', onMsg); resolve(e.data); }
+    });
+    worker.postMessage({ type: 'ping', id: 'p2' });
+  });
+  assert(pong.type === 'pong');
+  return 'still alive';
+});
+
+await test('compare returns both renders and real metrics', async () => {
+  const W = 400, H = 400;
+  const src = new Uint8ClampedArray(W * H * 4);
+  for (let i = 0; i < W * H; i++) {
+    const x = i % W, y = (i / W) | 0;
+    const v = Math.max(0, Math.min(255, Math.sin(Math.hypot(x - 200, y - 200) * 0.4) * 110 + 128));
+    src[i * 4] = src[i * 4 + 1] = src[i * 4 + 2] = v;
+    src[i * 4 + 3] = 255;
+  }
+  const buf = src.buffer;
+  const res = await ask({ type: 'compare', id: 'c1', pixels: buf, srcW: W, srcH: H, dstW: 100, dstH: 100 }, [buf]);
+  assert(res.good && res.naive, 'both renders must come back');
+  const m = res.metrics;
+  assert(Number.isFinite(m.psnrGood) && Number.isFinite(m.psnrNaive), 'metrics must be finite');
+  assert(m.psnrGood > m.psnrNaive, `the correct path should score higher: ${m.psnrGood.toFixed(1)} vs ${m.psnrNaive.toFixed(1)}`);
+  // The reference-free claim: a correct reduction preserves the image's average
+  // light. Averaging sRGB-encoded values does not, and darkens it.
+  assert(m.goodLuminanceErrorPct < m.naiveLuminanceErrorPct,
+    `the correct path should preserve luminance better: ${m.goodLuminanceErrorPct}% vs ${m.naiveLuminanceErrorPct}%`);
+  assert(m.goodLuminanceErrorPct < 1.5, `luminance drifted by ${m.goodLuminanceErrorPct}%`);
+  assert(m.naiveLuminance < m.sourceLuminance, 'the naive path should darken the image');
+
+  // Show the two results so the difference can be seen, not just asserted.
+  const row = out.lastElementChild;
+  const strip = document.createElement('div');
+  strip.className = 'strip';
+  for (const [label, bufOut] of [['naive', res.naive], ['correct', res.good]]) {
+    const c = document.createElement('canvas');
+    c.width = res.width; c.height = res.height;
+    c.style.width = c.style.height = '100px';
+    c.getContext('2d').putImageData(new ImageData(new Uint8ClampedArray(bufOut), res.width, res.height), 0, 0);
+    const wrap = document.createElement('div');
+    wrap.append(c, document.createTextNode(label));
+    strip.append(wrap);
+  }
+  row.append(strip);
+  return `PSNR correct ${m.psnrGood.toFixed(1)}dB vs naive ${m.psnrNaive.toFixed(1)}dB — and luminance error ${m.goodLuminanceErrorPct}% vs ${m.naiveLuminanceErrorPct}% (the naive path loses ${(100 - m.naiveLuminance / m.sourceLuminance * 100).toFixed(1)}% of the image's light)`;
+});
+
+await test('cancellation is honoured', async () => {
+  const W = 2200, H = 2200;
+  const src = new Uint8ClampedArray(W * H * 4).fill(120);
+  const buf = src.buffer;
+  const p = ask({ type: 'resample', id: 'x1', pixels: buf, srcW: W, srcH: H, dstW: 1400, dstH: 1400, options: {} }, [buf]);
+  setTimeout(() => worker.postMessage({ type: 'cancel', id: 'x1' }), 30);
+  const res = await p;
+  assert(res.type === 'cancelled' || res.type === 'done', `unexpected reply: ${res.type}`);
+  return res.type === 'cancelled' ? 'the render stopped when asked' : 'finished before the cancel landed (acceptable — it is cooperative)';
+});
+
+/* -------------------------------------------------------------- encoding */
+group('encoding');
+
+await test('the browser can encode the formats the studio offers', async () => {
+  const c = document.createElement('canvas');
+  c.width = c.height = 32;
+  const ctx = c.getContext('2d');
+  ctx.fillStyle = '#c8763f';
+  ctx.fillRect(0, 0, 32, 32);
+  const supported = [];
+  for (const type of ['image/png', 'image/jpeg', 'image/webp', 'image/avif']) {
+    const blob = await new Promise((r) => c.toBlob(r, type, 0.85));
+    // A browser that cannot encode a type silently falls back to PNG, so the
+    // returned blob's own type is the only honest test of support.
+    if (blob && blob.type === type) supported.push(type.replace('image/', ''));
+  }
+  assert(supported.includes('png') && supported.includes('jpeg'), 'png and jpeg are mandatory');
+  return `supported here: ${supported.join(', ')}`;
+});
+
+await test('storage is usable and survives a round trip', () => {
+  const key = '__saksham_probe';
+  localStorage.setItem(key, JSON.stringify({ v: 1 }));
+  const back = JSON.parse(localStorage.getItem(key));
+  localStorage.removeItem(key);
+  assert(back.v === 1, 'value did not round-trip');
+  return 'localStorage available';
+});
+
+/* --------------------------------------------------------------- summary */
+const s = document.getElementById('summary');
+s.className = failed === 0 ? 'ok' : 'fail';
+s.textContent = `${passed} passed, ${failed} failed`;
+document.title = `${failed === 0 ? 'PASS' : 'FAIL'} — browser tests`;
+// A marker the headless runner can grep for in the dumped DOM.
+document.body.dataset.result = failed === 0 ? 'pass' : 'fail';
+document.body.dataset.passed = String(passed);
+document.body.dataset.failed = String(failed);
+
+// Report out of band so a headless runner can observe completion in real time.
+// See tools/browser-test.mjs for why the DOM alone is not enough.
+try {
+  await fetch(`/__tests-complete?passed=${passed}&failed=${failed}&why=${encodeURIComponent(failures.join(' ||| '))}`, { cache: 'no-store' });
+} catch { /* the runner may not be listening; the on-page result still stands */ }
+</script>
+</body>
+</html>

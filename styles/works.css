@@ -1,0 +1,950 @@
+/* =============================================================================
+   THE ENTRANCE, THE CORRIDOR AND THE ROOMS.
+
+   Three routes, one room. This file lays out the WALL: how the works are
+   arranged, how the visitor moves along them, and where the didactic panel and
+   the two doors sit. It draws no artwork and prints no price — hang.css does the
+   first and label.css the second, and nothing here overrides how a work looks or
+   what it costs.
+
+   THE LINE. Every plate is `plate(work, { mode: 'hang' })`, which gives itself a
+   full-height band and centres the work on --centre-line. That arithmetic lives
+   in hang.css and is identical on the work page, so a work keeps its place on
+   the line when the visitor walks from the corridor into it. This file must
+   never state a pixel height for a work, and does not.
+
+   WHAT IS FORBIDDEN HERE, restated because this is where it would be easy to
+   break: no border-radius, no colour literals, no box-shadow on anything that is
+   not artwork, and no transform, scale or fade applied to a work.
+
+   TWO OVERRIDES OF ANOTHER UNIT'S COMPONENT, BOTH DELIBERATE AND BOTH MARKED
+   WHERE THEY APPEAR. Neither changes what a label says.
+
+     1. In the corridor caption the explanatory small print under each figure is
+        dropped. Twenty labels have to fit between the centre line and the foot
+        of the screen, and the sentence explaining what "from" means is the one
+        part of a label that is prose rather than fact. Every FIGURE stays, the
+        list view one keystroke away carries the sentences, and so does the work
+        page.
+
+     2. At the entrance the label hangs to the RIGHT of the work rather than
+        beneath it, because beneath it is where the two doors are.
+   ========================================================================== */
+
+/* -----------------------------------------------------------------------------
+   The strip — the wall, scrolled sideways
+   -------------------------------------------------------------------------- */
+
+.strip {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.strip--corridor,
+.strip--entrance {
+  display: flex;
+  align-items: flex-start;
+  gap: clamp(var(--s-6), 8vw, var(--s-8));
+  padding-inline: max(var(--gutter), 8vw);
+  overflow-x: auto;
+  /* NOT `hidden`: hang.css needs the corridor to stay a horizontal scroll
+     container only. `overflow-y: hidden` would make this the scrollport for the
+     sticky scale bar and pin the bar to the top of every work. */
+  overflow-y: clip;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  scroll-padding-inline: 50%;
+  scrollbar-width: thin;
+}
+
+.hung {
+  position: relative;
+  flex: 0 0 auto;
+  /* The plate is never widened — the column around it is. 13rem matches the
+     rail's own minimum in hang.css, so a small work and its label agree. */
+  min-inline-size: 13rem;
+  scroll-snap-align: center;
+}
+
+/* THE LABEL LINE.
+
+   hang.css hangs each rail directly below the foot of its own work, which is
+   right for one work on a page and ragged for twenty side by side: on a wall
+   where the works differ in height by a factor of six, the captions land at six
+   different heights and the eye has to hunt for each price.
+
+   A museum solves this with a second constant: labels at one height. So in the
+   corridor the rail is anchored to a common line — and pushed below the work
+   only when the work is tall enough to reach it, so the label can never be
+   printed across a painting. The `max()` is what makes this correct at any value
+   of --cm, including a calibrated one. */
+.strip--corridor .plate--hang .plate__rail {
+  inset-block-start: max(
+    calc(var(--centre-line) + var(--s-6)),
+    calc(var(--centre-line) + var(--work-h) / 2 + var(--s-4))
+  );
+}
+
+.strip--corridor .plate--hang .plate__rail::before {
+  display: none;
+}
+
+/* The caption's small print, dropped in the corridor only, so that the third
+   figure — "Licence from" — sits above the fold on a laptop rather than below
+   it. A price that has scrolled off the bottom of the room is not a price at
+   rest. Every FIGURE stays; the sentence explaining the basis of a "from" price
+   is one keystroke away in the list, and on the work's own page. */
+.strip--corridor .wall-label--caption .wall-label__basis {
+  display: none;
+}
+
+/* -----------------------------------------------------------------------------
+   The corridor
+   -------------------------------------------------------------------------- */
+
+.corridor {
+  position: relative;
+}
+
+.corridor__wall {
+  position: relative;
+}
+
+/* The didactic panel floats at the top of the wall rather than taking the
+   wall's space, because a header in flow would push every work down and the
+   centre line would no longer be where tokens.css says it is. Only its own
+   controls take pointer events; the wall scrolls underneath it. */
+.corridor__head {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline: 0;
+  z-index: 3;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--s-3) var(--s-5);
+  padding: var(--s-4) var(--gutter) var(--s-3);
+  pointer-events: none;
+}
+
+.corridor__head > * {
+  pointer-events: auto;
+}
+
+.corridor__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: var(--t-4);
+  line-height: var(--lh-snug);
+}
+
+.corridor__orient {
+  margin-block-start: var(--s-1);
+  max-inline-size: 46ch;
+  font-size: var(--t-2);
+  line-height: var(--lh-snug);
+  color: var(--fg-2);
+}
+
+.corridor__hint {
+  color: var(--fg-3);
+}
+
+.corridor__controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--s-3);
+}
+
+.corridor__count {
+  flex-basis: 100%;
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: var(--t-1);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-align: end;
+  color: var(--fg-2);
+}
+
+/* --- the two views, offered at identical weight --------------------------- */
+
+.viewpick {
+  display: flex;
+  border: 1px solid var(--rule-strong);
+  background: var(--paper);
+}
+
+.viewpick__opt,
+.corridor__filters-toggle {
+  padding: var(--s-2) var(--s-4);
+  font-family: var(--font-ui);
+  font-size: var(--t-1);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--fg-2);
+  background: var(--paper);
+}
+
+.viewpick__opt + .viewpick__opt {
+  border-inline-start: 1px solid var(--rule-strong);
+}
+
+.viewpick__opt[aria-checked="true"] {
+  color: var(--fg);
+  box-shadow: inset 0 -2px 0 0 var(--accent);
+}
+
+.corridor__filters-toggle {
+  border: 1px solid var(--rule-strong);
+}
+
+.corridor__filters-toggle[aria-expanded="true"] {
+  color: var(--fg);
+  border-color: var(--fg-2);
+}
+
+/* --- the filter panel ----------------------------------------------------- */
+
+.wall-filters {
+  flex-basis: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  gap: var(--s-4) var(--s-5);
+  max-block-size: 60vh;
+  overflow-y: auto;
+  padding: var(--s-4);
+  background: var(--paper);
+  border: 1px solid var(--rule-strong);
+}
+
+.wall-filters__group {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-inline-size: 0;
+}
+
+.wall-filters__group legend {
+  padding: 0;
+  margin-block-end: var(--s-2);
+}
+
+.wall-filters__opts {
+  display: grid;
+  gap: var(--s-1);
+}
+
+.wall-filters__opt {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s-2);
+  font-size: var(--t-2);
+  line-height: var(--lh-snug);
+  cursor: pointer;
+}
+
+.wall-filters__opt input {
+  flex: 0 0 auto;
+  margin: 0;
+  accent-color: var(--accent);
+}
+
+.wall-filters__opt-name {
+  flex: 1 1 auto;
+}
+
+.wall-filters__opt-note,
+.wall-filters__opt-count {
+  font-size: var(--t-1);
+  color: var(--fg-3);
+}
+
+/* A facet that would empty the wall is dimmed, never disabled: a visitor is
+   allowed to look at nothing, and being shown the count is better than being
+   blocked by a control that no longer responds. */
+.wall-filters__opt--empty .wall-filters__opt-name {
+  color: var(--fg-2);
+}
+
+.wall-filters__actions {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-3);
+  padding-block-start: var(--s-3);
+  border-block-start: 1px solid var(--rule);
+}
+
+.wall-filters__clear {
+  font-family: var(--font-ui);
+  font-size: var(--t-1);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--fg-2);
+  border-block-end: 1px solid var(--rule-strong);
+}
+
+.wall-filters__clear:hover {
+  color: var(--fg);
+}
+
+.wall-filters__note {
+  margin: 0;
+  max-inline-size: 44ch;
+  font-size: var(--t-1);
+  line-height: var(--lh-snug);
+  color: var(--fg-3);
+}
+
+/* --- nothing on the wall -------------------------------------------------- */
+
+.strip-empty {
+  padding: calc(var(--centre-line) - var(--s-7)) var(--gutter) var(--s-8);
+}
+
+.strip-empty .prose {
+  color: var(--fg-2);
+}
+
+/* -----------------------------------------------------------------------------
+   The list — vertical, still true scale, the full card beside each work
+   -------------------------------------------------------------------------- */
+
+.corridor[data-view="list"] .corridor__head {
+  position: sticky;
+  inset-block-start: 0;
+  background: var(--bg-0);
+  border-block-end: 1px solid var(--rule);
+}
+
+.strip--list {
+  display: grid;
+  padding: var(--s-5) var(--gutter) var(--s-8);
+}
+
+.hung--row {
+  display: grid;
+  /* 13rem is the rail's own minimum in hang.css: below it the scale bar and the
+     size comparison spill out of their column and run under the card. */
+  grid-template-columns: minmax(13rem, max-content) minmax(15rem, var(--rail));
+  align-items: center;
+  gap: var(--s-6);
+  padding-block: var(--s-6);
+  border-block-start: 1px solid var(--rule);
+  scroll-snap-align: start;
+}
+
+/* In flow mode hang.css gives a plate a full band of air above it, which is
+   right for an aside and far too much for a row in a list. */
+.hung--row .plate--flow {
+  margin-block: 0;
+}
+
+@media (max-width: 56rem) {
+  .hung--row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--s-4);
+  }
+}
+
+/* -----------------------------------------------------------------------------
+   The entrance
+
+   The wall is the page; the name, the two doors and the one line of orientation
+   are printed over it. The section is exactly as tall as the band the work hangs
+   in, so the work sits on the same line here as it does in every other room.
+   -------------------------------------------------------------------------- */
+
+.entrance {
+  position: relative;
+  /* The visible viewport, not the whole one: in a gallery the chrome is static
+     (shell.css), so subtracting its height is what keeps the two doors and the
+     size note on screen without the page scrolling. --chrome-h is shell.css's
+     own token and 0 is a safe fallback. */
+  block-size: calc(100vh - var(--chrome-h, 0px));
+  block-size: calc(100dvh - var(--chrome-h, 0px));
+  min-block-size: 30rem;
+  overflow: hidden;
+}
+
+.entrance__wall {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.strip--entrance {
+  justify-content: safe center;
+  block-size: 100%;
+  overflow-x: hidden;
+}
+
+.entrance__masthead {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline: 0;
+  z-index: 2;
+  padding: var(--s-5) var(--gutter) 0;
+  pointer-events: none;
+}
+
+.entrance__masthead > * {
+  pointer-events: auto;
+}
+
+.entrance__name {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: var(--t-7);
+  line-height: var(--lh-tight);
+  letter-spacing: -0.02em;
+}
+
+.entrance__orient {
+  margin-block-start: var(--s-2);
+  max-inline-size: 48ch;
+  font-size: var(--t-2);
+  line-height: var(--lh-snug);
+  color: var(--fg-2);
+}
+
+.entrance__orient-strong {
+  color: var(--fg);
+}
+
+/* At the entrance the label hangs to the RIGHT of the work and is centred on the
+   same line, where a real one often is, because beneath the work is where the
+   doors are. The spacer hang.css uses to push the rail past the foot of the work
+   is stood down for the same reason. */
+.entrance .plate--hang .plate__rail {
+  inset-inline-start: calc(var(--work-w) + var(--s-5));
+  inset-block-start: var(--centre-line);
+  translate: 0 -50%;
+  inline-size: var(--rail);
+  max-inline-size: 40vw;
+}
+
+.entrance .plate--hang .plate__rail::before {
+  display: none;
+}
+
+/* The rail is out of flow, so centring the strip would centre the work and leave
+   the pair sitting right of the middle. Reserving the label's width on the item
+   centres the WORK AND ITS LABEL together, which is what the eye reads. */
+.entrance .hung {
+  margin-inline-end: calc(var(--rail) + var(--s-5));
+}
+
+/* Both doors are the same type, the same size, the same weight, and the same
+   distance from the work. Which one a visitor takes is none of the museum's
+   business. */
+.entrance__doors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-3);
+  align-items: center;
+  justify-content: center;
+}
+
+.entrance .entrance__doors {
+  position: absolute;
+  inset-inline: 0;
+  inset-block-end: var(--s-7);
+  z-index: 2;
+}
+
+.entrance__door {
+  flex: 0 0 auto;
+  display: block;
+  padding: var(--s-3) var(--s-5);
+  border: 1px solid var(--rule-strong);
+  background: var(--paper);
+  font-family: var(--font-ui);
+  font-size: var(--t-1);
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--fg);
+  transition: border-color calc(var(--d-micro) * var(--stillness)) var(--ease-quiet);
+}
+
+.entrance__door:hover {
+  border-color: var(--fg-2);
+  text-decoration: underline;
+}
+
+.entrance__hung-note {
+  position: absolute;
+  inset-inline: 0;
+  inset-block-end: var(--s-4);
+  z-index: 2;
+  margin: 0;
+  text-align: center;
+  font-family: var(--font-ui);
+  font-size: var(--t-1);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--fg-3);
+}
+
+.entrance--empty {
+  display: block;
+  block-size: auto;
+  min-block-size: 0;
+  padding: var(--s-7) var(--gutter);
+  overflow: visible;
+}
+
+.entrance--empty .entrance__doors {
+  position: static;
+  justify-content: flex-start;
+  margin-block-start: var(--s-6);
+}
+
+/* A short or narrow screen.
+
+   There is no room to the right of the work on a phone, and not enough below it
+   for a full wall label AND two doors on the same screen. Rather than drop
+   facts from the label or shrink the work, the entrance is allowed to scroll a
+   little: the wall band keeps its full height so the work still hangs on the
+   same line, the label hangs below the work exactly as it does everywhere else,
+   and the doors follow underneath it. The name and the two doors in the header
+   are on the same screen throughout, so nothing about reaching a price gets
+   slower — the first price is on the label the visitor is already looking at.
+   -------------------------------------------------------------------------- */
+@media (max-width: 52rem), (max-height: 40rem) {
+  .entrance {
+    block-size: auto;
+    min-block-size: calc(100vh - var(--chrome-h, 0px));
+    min-block-size: calc(100dvh - var(--chrome-h, 0px));
+    overflow: visible;
+  }
+
+  /* The band comes back into flow at the top of the section, so the centre line
+     is exactly where it is on every other screen size. The masthead is printed
+     over the top of it, as it is on the desktop. */
+  .entrance__wall {
+    position: static;
+    block-size: calc(100vh - var(--chrome-h, 0px));
+    block-size: calc(100dvh - var(--chrome-h, 0px));
+  }
+
+  /* Left-aligned on a phone: the work, its label and the name all start at the
+     same gutter, which is easier to read down than a centred column. */
+  .entrance .strip--entrance {
+    justify-content: flex-start;
+    overflow: visible;
+  }
+
+  .entrance .hung {
+    margin-inline-end: 0;
+  }
+
+  /* Back to the hang's own arrangement: the label under the foot of the work. */
+  .entrance .plate--hang .plate__rail {
+    inset-inline-start: 0;
+    inset-block-start: calc(var(--centre-line) + var(--work-h) / 2 + var(--s-4));
+    inset-block-end: auto;
+    translate: none;
+    inline-size: min(var(--rail), 100%);
+    max-inline-size: none;
+  }
+
+  /* The label is out of flow and can reach past the foot of the band, so the
+     doors are given room rather than a collision. */
+  .entrance .entrance__doors {
+    position: static;
+    margin-block-start: var(--s-8);
+    padding-inline: var(--gutter);
+    justify-content: flex-start;
+  }
+
+  .entrance__hung-note {
+    position: static;
+    margin-block-start: var(--s-3);
+    padding-inline: var(--gutter);
+    padding-block-end: var(--s-6);
+    text-align: start;
+  }
+}
+
+/* -----------------------------------------------------------------------------
+   A room
+   -------------------------------------------------------------------------- */
+
+.room {
+  position: relative;
+}
+
+/* The room's wall text is a didactic panel, exactly like the corridor's, and for
+   the same reason: in flow it would push the works off the line. */
+.room__head {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline: 0;
+  z-index: 3;
+  max-inline-size: min(60ch, 100%);
+  padding: var(--s-5) var(--gutter) var(--s-4);
+  pointer-events: none;
+}
+
+.room__head > * {
+  pointer-events: auto;
+}
+
+.room__eyebrow {
+  margin: 0;
+}
+
+.room__title {
+  margin-block-start: var(--s-1);
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: var(--t-6);
+  line-height: var(--lh-tight);
+  letter-spacing: -0.015em;
+}
+
+.room__note {
+  margin-block-start: var(--s-3);
+  font-size: var(--t-3);
+  color: var(--fg-2);
+}
+
+.room__facts {
+  margin-block-start: var(--s-3);
+  padding-block-start: var(--s-2);
+  border-block-start: 1px solid var(--rule);
+  font-size: var(--t-2);
+  color: var(--fg-2);
+}
+
+.room__facts .price {
+  font-size: var(--t-3);
+  color: var(--fg);
+}
+
+.room__wall {
+  position: relative;
+}
+
+.room--missing {
+  padding: var(--s-7) var(--gutter) var(--s-8);
+}
+
+.room--missing .room__head {
+  position: static;
+  padding: 0;
+}
+
+.room--missing .prose {
+  margin-block-start: var(--s-3);
+}
+
+.room--missing .room__title {
+  margin-block-start: var(--s-1);
+}
+
+/* --- the rail of rooms ---------------------------------------------------- */
+
+.rooms-rail {
+  margin-block-start: var(--s-5);
+  padding: var(--s-5) var(--gutter) var(--s-7);
+  border-block-start: 1px solid var(--rule);
+}
+
+.rooms-rail__title {
+  margin: 0 0 var(--s-3);
+}
+
+.rooms-rail__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2) var(--s-5);
+}
+
+.rooms-rail__item {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s-2);
+  font-size: var(--t-3);
+}
+
+.rooms-rail__item.is-current a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.rooms-rail__count {
+  font-size: var(--t-1);
+  color: var(--fg-3);
+}
+
+.rooms-rail__all {
+  margin-block-start: var(--s-4);
+  font-size: var(--t-2);
+}
+
+/* -----------------------------------------------------------------------------
+   Narrow screens.
+
+   The corridor stays a corridor. A phone held upright is a fair approximation of
+   standing too close to a wall, and swiping along it reads correctly; only the
+   chrome is rearranged.
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 44rem) {
+  .corridor__head,
+  .room__head {
+    padding-inline: var(--s-4);
+  }
+
+  .corridor__controls {
+    justify-content: flex-start;
+  }
+
+  .corridor__count {
+    text-align: start;
+  }
+
+  .room__note {
+    font-size: var(--t-2);
+  }
+
+  /* A phone has the same centre line and a great deal less below it, so the
+     label line comes up and the size comparison stands down — the dimensions
+     themselves are two lines further on, in the label. No figure moves. */
+  .strip--corridor .plate--hang .plate__rail {
+    inset-block-start: max(
+      calc(var(--centre-line) + var(--s-4)),
+      calc(var(--centre-line) + var(--work-h) / 2 + var(--s-3))
+    );
+  }
+
+  .strip--corridor .plate__comparison {
+    display: none;
+  }
+}
+
+/* -----------------------------------------------------------------------------
+   Print. A corridor cannot be printed as a corridor, so printed it becomes what
+   it always was underneath: a price list with pictures.
+   -------------------------------------------------------------------------- */
+
+@media print {
+  .entrance,
+  .corridor,
+  .corridor__wall,
+  .room__wall {
+    position: static;
+    block-size: auto;
+    min-block-size: 0;
+    overflow: visible;
+  }
+
+  .strip--corridor,
+  .strip--entrance,
+  .strip--list {
+    display: block;
+    overflow: visible;
+    padding: 0;
+  }
+
+  .hung,
+  .hung--row {
+    display: block;
+    break-inside: avoid;
+    margin-block-end: var(--s-5);
+  }
+
+  .corridor__head,
+  .room__head,
+  .entrance__masthead {
+    position: static;
+    padding-inline: 0;
+  }
+
+  .corridor__controls,
+  .wall-filters,
+  .rooms-rail {
+    display: none;
+  }
+}
+
+/* -----------------------------------------------------------------------------
+   Forced colours: the accent underline on the chosen view is colour alone, so it
+   is replaced by a word-level indicator the user's own palette cannot remove.
+   -------------------------------------------------------------------------- */
+
+@media (forced-colors: active) {
+  .viewpick__opt[aria-checked="true"] {
+    box-shadow: none;
+    text-decoration: underline;
+    text-underline-offset: 0.3em;
+  }
+}
+
+/* -----------------------------------------------------------------------------
+   The entrance label is a SHORT label.
+
+   The entrance is a fixed-height room: the work, its label and the two doors all
+   have to sit inside one viewport without the page scrolling. The full wall
+   label runs to about 590px once it carries the statement and the three
+   acquisition links, which at a 900px window leaves the doors overlapping the
+   foot of the label.
+
+   So the entrance shows the label a museum actually prints beside the work at
+   the door - who, what, how big, and what it costs - and drops the two blocks
+   that belong on the work's own page. The PRICE LADDER STAYS. It is the one
+   thing on this site that is never abbreviated, never behind a click, and the
+   whole concept rests on it being readable here, at rest, on arrival.
+
+   The title is already a link to the work, so nothing is lost: the statement and
+   the acquisition actions are one click away and are not the reason anyone is
+   standing at the door.
+   -------------------------------------------------------------------------- */
+.entrance .wall-label__statement,
+.entrance .wall-label__actions,
+.entrance .wall-label__basis {
+  display: none;
+}
+
+/* The label must never grow taller than the wall it hangs on. If a work ever
+   carries a longer edition statement than expected, the label scrolls inside
+   itself rather than pushing the doors off the screen. */
+.entrance .plate--hang .plate__rail {
+  max-block-size: min(34rem, calc(100dvh - var(--chrome-h, 0px) - 14rem));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+/* Keep the doors clear of the label on narrow or short windows, where the label
+   is widest relative to the wall. */
+@media (max-height: 800px), (max-width: 60rem) {
+  .entrance .wall-label__note--conversion {
+    display: none;
+  }
+}
+
+/* -----------------------------------------------------------------------------
+   The corridor caption sets its ladder as a price list, not as three blocks.
+
+   In the corridor the caption hangs BELOW a work that is already centred on the
+   line, so its height is subtracted from what is left of the viewport. Set as
+   three stacked term-over-price blocks the ladder runs to about 180px, which
+   pushes the licence figure of the tallest works below the fold - and a price
+   below the fold is a price behind an interaction, which is the one thing this
+   site is not allowed to do.
+
+   Term left, figure right, one line each. That is how a printed price list sets
+   it, it costs about 100px less, and nothing is abbreviated or removed.
+
+   label.css deliberately chose the stacked form, on the reasoning that a term
+   column would leave too little room for the figure. Measured rather than
+   assumed: "LICENCE FROM" at --t-1 is about 85px, which leaves 195px of the
+   17.5rem rail for a figure that needs 75px at its longest ($14,500). There is
+   room. The stacked form is kept for the LIST view, where vertical space is not
+   contested.
+   -------------------------------------------------------------------------- */
+.strip--corridor .wall-label--caption .wall-label__line {
+  display: grid;
+  grid-template-columns: auto minmax(0, max-content);
+  align-items: baseline;
+  justify-content: space-between;
+  column-gap: var(--s-3);
+  row-gap: 0;
+  padding-block: var(--s-1);
+}
+
+.strip--corridor .wall-label--caption .wall-label__line .price {
+  text-align: end;
+}
+
+/* The note under each figure ("9 x 12 in, giclee, unframed") is useful on the
+   work page and is noise in a corridor already carrying twenty captions. The
+   figure it explains stays. */
+.strip--corridor .wall-label--caption .wall-label__basis {
+  display: none;
+}
+
+/* -----------------------------------------------------------------------------
+   Didactic meta lines wrap.
+
+   "DRIFT - 2023 - GENERATIVE PIGMENT AND INK WASH, ARCHIVAL COTTON RAG -
+   150 x 200 CM" is a long single line of tracked capitals, and tracked capitals
+   are the worst case for a narrow column: the letter-spacing makes the string
+   about a fifth wider than its glyphs suggest, and there are few break
+   opportunities in it. `overflow-wrap: anywhere` guarantees it yields rather
+   than pushing the layout wide, on the one page where a buyer is choosing a
+   size and needs to read the dimensions.
+   -------------------------------------------------------------------------- */
+.bench__meta,
+.work__meta,
+.wall-label__medium,
+[class$="__didactic"] {
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+
+/* -----------------------------------------------------------------------------
+   The room's wall text hangs in the FIRST BAY, not on top of the first work.
+
+   .room__head is taken out of flow so it cannot push the works off the centre
+   line - the same trick the corridor uses, and correct. But a room carries a
+   sixty-word curatorial note where the corridor carries one line, so at full
+   length it reached about 380px down the page and the first work, centred on the
+   line at 48vh, ran underneath it.
+
+   A gallery has already solved this: the wall text is a panel, and it hangs on
+   the wall in the first position, before the first work. So the panel gets a
+   column of its own and the wall is padded to start after it. Nothing moves off
+   the line, nothing overlaps, and the room now reads the way you would actually
+   walk it - text first, then the works.
+
+   Below 60rem there is not enough wall for two things side by side, so the panel
+   returns to normal flow above the works and the wall starts underneath it.
+   -------------------------------------------------------------------------- */
+@media (min-width: 60rem) {
+  /* The panel's own measure, before the gutter is added back on. Named once so
+     the wall's padding below cannot drift out of step with it. */
+  .room__head {
+    --panel-measure: min(34ch, 26vw);
+    /* box-sizing is border-box site-wide, so max-inline-size has to carry the
+       padding as well as the text. Setting it to the measure alone left 78px of
+       text between two 86px gutters - a column two words wide. */
+    max-inline-size: calc(var(--panel-measure) + var(--gutter));
+    padding-inline-end: 0;
+    padding-block-start: var(--s-6);
+  }
+
+  /* The wall begins where the panel ends. --s-7 is the gap a gallery leaves
+     between a text panel and the first frame. Snap padding matches, or the first
+     work parks halfway underneath it. */
+  .room__wall .strip {
+    padding-inline-start: calc(min(34ch, 26vw) + var(--gutter) + var(--s-7));
+    scroll-padding-inline-start: calc(min(34ch, 26vw) + var(--gutter) + var(--s-7));
+  }
+}
+
+@media (max-width: 59.99rem) {
+  .room__head {
+    position: static;
+    max-inline-size: min(60ch, 100%);
+  }
+
+  /* Back in flow, so the wall no longer needs to clear anything. */
+  .room__wall {
+    margin-block-start: var(--s-5);
+  }
+}

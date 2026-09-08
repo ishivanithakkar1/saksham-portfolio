@@ -1,0 +1,520 @@
+/* =============================================================================
+   THE WALL — /works/:slug/
+
+   One work, alone, on the centre line, with the label in the right rail.
+
+   WHAT THIS FILE DOES NOT DO
+
+   It does not size the artwork, hang it, illuminate it, shadow it, or draw its
+   scale bar. hang.css owns all of that, and the work on this page is the same
+   object as the work in the corridor precisely because both go through it. It
+   does not style the label's ladder either; label.css owns the card.
+
+   What is here is the LAYOUT of a work standing alone — the two columns, the
+   rail beneath the label, the walk along the wall, the detail view — and two
+   small, deliberate adjustments to the shared components:
+
+     - the title is set at --t-6 rather than --t-4, because on this page the
+       work's title is the page's title;
+     - the label card and the block under it are joined into one card, so the
+       actions and the provenance read as part of the label rather than as
+       separate furniture.
+
+   THE AIR
+
+   hang.css gives .plate--hang a band of 100dvh with the work centred on
+   --centre-line. Nothing here adds padding to that band: shifting it would move
+   the centre line, and the centre line never moves. The air above and below is
+   whatever the band leaves, and .wall__hang only guarantees that no other
+   element ever intrudes into it.
+   ========================================================================== */
+
+.wall {
+  padding-inline: var(--gutter);
+  padding-block-end: var(--s-8);
+}
+
+/* -----------------------------------------------------------------------------
+   The stage: the hang, and the rail beside it.
+
+   The rail is centred against the band rather than aligned to its top, so the
+   label sits at reading height beside the work, the way a label does on a wall.
+   -------------------------------------------------------------------------- */
+.wall__stage {
+  display: flex;
+  align-items: stretch;
+  gap: var(--s-8);
+}
+
+.wall__hang {
+  display: flex;
+  flex: 1 1 auto;
+  min-inline-size: 0;
+  /* A work wider than the column scrolls INSIDE this element. The page body
+     never scrolls sideways, and the alternative — shrinking the work to fit —
+     would be a lie about its size.
+
+     `clip` rather than `visible` on the block axis: a non-visible value on one
+     axis forces the other to compute to `auto`, which would make this element
+     the scale bar's scrollport and pin the bar to the top of the work. `clip`
+     is the one exception that does not blockify the pair. See the note in
+     hang.css. */
+  overflow-x: auto;
+  overflow-y: clip;
+  overscroll-behavior-x: contain;
+}
+
+.wall__rail {
+  flex: 0 0 var(--rail);
+  align-self: center;
+  max-inline-size: var(--rail);
+}
+
+@media (max-width: 61.999rem) {
+  .wall__stage {
+    display: block;
+  }
+
+  .wall__rail {
+    flex: none;
+    margin-block-start: var(--s-6);
+    max-inline-size: 34rem;
+    inline-size: 100%;
+  }
+}
+
+/* -----------------------------------------------------------------------------
+   The label, adjusted for a work standing alone.
+   -------------------------------------------------------------------------- */
+.wall__rail .wall-label {
+  max-inline-size: none;
+  border-block-end: 0;
+}
+
+/* On the wall the work's title IS the page title, so it carries more weight
+   here than it does in a corridor caption. Not --t-7: the artwork is the
+   largest thing on this page and nothing else may compete with it. */
+.wall__rail .wall-label__title {
+  font-size: var(--t-6);
+  letter-spacing: -0.015em;
+}
+
+/* Actions and provenance continue the same card. */
+.wall__rail-extra {
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-block-start: 0;
+  padding: var(--s-4);
+  display: grid;
+  gap: var(--s-4);
+}
+
+/* -----------------------------------------------------------------------------
+   Actions.
+
+   Underlined in the label's own idiom rather than as filled buttons: the price
+   is already on the page, so nothing here is a gate and nothing needs to shout.
+   The one exception is the acquisition, which carries the accent.
+   -------------------------------------------------------------------------- */
+.wall__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2) var(--s-4);
+  align-items: baseline;
+}
+
+.wall__action {
+  font-family: var(--font-ui);
+  font-size: var(--t-1);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: var(--fg);
+  text-decoration: none;
+  background: none;
+  border: 0;
+  border-block-end: 1px solid var(--rule-strong);
+  padding: 0 0 2px;
+  text-align: start;
+  transition: border-color calc(var(--d-micro) * var(--stillness)) var(--ease-quiet);
+}
+
+.wall__action:hover {
+  border-block-end-color: currentColor;
+}
+
+.wall__action--primary {
+  color: var(--accent);
+  border-block-end-color: var(--accent);
+}
+
+.wall__action[disabled] {
+  color: var(--fg-3);
+  border-block-end-color: var(--rule);
+  cursor: not-allowed;
+}
+
+.wall__held {
+  margin: 0;
+  flex-basis: 100%;
+  font-size: var(--t-2);
+  color: var(--ok);
+}
+
+.wall__held a {
+  color: var(--fg);
+}
+
+/* -----------------------------------------------------------------------------
+   Provenance: what the buyer actually receives.
+   -------------------------------------------------------------------------- */
+.wall__provenance {
+  margin: 0;
+  font-size: var(--t-2);
+  line-height: var(--lh-prose);
+  color: var(--fg-2);
+  border-block-start: 1px solid var(--rule);
+  padding-block-start: var(--s-4);
+  text-wrap: pretty;
+}
+
+.wall__provenance a {
+  color: var(--fg);
+}
+
+/* -----------------------------------------------------------------------------
+   "Look closer" — the affordance over the work itself.
+
+   The whole artwork is the hit area, so a click anywhere on it opens the detail
+   view. The legend appears on hover and on focus; where there is no hover it is
+   always visible, because a visitor who cannot hover still has to be told the
+   work is interactive.
+
+   This element is injected by mount(), so it exists only when it can work.
+   -------------------------------------------------------------------------- */
+.wall__closer {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: var(--s-2);
+  cursor: zoom-in;
+  color: var(--paper);
+}
+
+.wall__closer-text {
+  color: inherit;
+  background: var(--fg);
+  padding: var(--s-1) var(--s-2);
+  opacity: 0;
+  transition: opacity calc(var(--d-ui) * var(--stillness)) var(--ease-quiet);
+}
+
+.wall__closer:hover .wall__closer-text,
+.wall__closer:focus-visible .wall__closer-text {
+  opacity: 1;
+}
+
+@media (hover: none) {
+  .wall__closer-text { opacity: 1; }
+}
+
+/* The sentence about the visitor's own calibrated wall, appended to the plate's
+   human size comparison. */
+.wall__fits {
+  color: var(--fg);
+}
+
+/* -----------------------------------------------------------------------------
+   The wall text: the work, the series, the materials.
+   -------------------------------------------------------------------------- */
+.wall__text {
+  display: grid;
+  gap: var(--s-6);
+  margin-block-start: var(--s-7);
+  padding-block-start: var(--s-5);
+  border-block-start: 1px solid var(--rule);
+}
+
+@media (min-width: 62rem) {
+  .wall__text {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.wall__text-block {
+  display: grid;
+  gap: var(--s-3);
+  align-content: start;
+}
+
+.wall__text-block h2 {
+  margin: 0;
+}
+
+.wall__text-block .prose {
+  max-width: 46ch;
+}
+
+.wall__text-block a {
+  color: var(--fg);
+}
+
+/* -----------------------------------------------------------------------------
+   Along the wall.
+   -------------------------------------------------------------------------- */
+.wall__walk {
+  display: grid;
+  gap: var(--s-4);
+  margin-block-start: var(--s-7);
+  padding-block-start: var(--s-4);
+  border-block-start: 1px solid var(--rule-strong);
+}
+
+@media (min-width: 48rem) {
+  .wall__walk {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+  }
+
+  .wall__walk-link--index { text-align: center; }
+  .wall__walk-link--next { text-align: end; }
+}
+
+.wall__walk-link {
+  display: grid;
+  gap: var(--s-1);
+  margin: 0;
+  padding-block: var(--s-2);
+  color: var(--fg);
+  text-decoration: none;
+}
+
+.wall__walk-link .label {
+  color: var(--fg-2);
+}
+
+.wall__walk-title {
+  font-family: var(--font-display);
+  font-size: var(--t-4);
+  line-height: var(--lh-snug);
+}
+
+a.wall__walk-link:hover .wall__walk-title {
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+}
+
+.wall__walk-meta {
+  font-size: var(--t-2);
+  color: var(--fg-2);
+}
+
+.wall__walk-link--end,
+.wall__walk-link--end .wall__walk-title {
+  color: var(--fg-3);
+}
+
+/* -----------------------------------------------------------------------------
+   Not in the catalogue.
+   -------------------------------------------------------------------------- */
+.wall--absent {
+  display: grid;
+  gap: var(--s-5);
+  align-content: center;
+  min-block-size: calc(var(--centre-line) + var(--air));
+  padding-block: var(--air) var(--s-8);
+  max-inline-size: 46rem;
+}
+
+.wall__absent-title {
+  margin: 0;
+  font-size: var(--t-6);
+}
+
+.wall__absent-near {
+  display: grid;
+  gap: var(--s-2);
+}
+
+.wall__absent-list {
+  display: grid;
+  gap: var(--s-2);
+}
+
+.wall__absent-list a {
+  color: var(--fg);
+}
+
+.wall__absent-meta {
+  margin-inline-start: var(--s-2);
+  font-size: var(--t-2);
+  color: var(--fg-2);
+}
+
+.wall__absent-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-4);
+  margin: 0;
+}
+
+/* =============================================================================
+   THE DETAIL VIEW — "look closer".
+
+   A native <dialog>. Nothing here animates: a work must never be scaled or
+   faded into place, so the view simply is, on the frame it opens.
+
+   Named `closer`, not `loupe`: ui/loupe.js already owns that prefix for the
+   bench's 1:1 magnifier, and two components sharing a class prefix is how one
+   stylesheet silently redecorates another.
+   ========================================================================== */
+
+body.is-closer-open {
+  overflow: hidden;
+}
+
+.closer {
+  inline-size: 100vw;
+  max-inline-size: 100vw;
+  block-size: 100dvh;
+  max-block-size: 100dvh;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: var(--bg-0);
+  color: var(--fg);
+  display: none;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+}
+
+.closer[open] {
+  display: grid;
+}
+
+.closer::backdrop {
+  background: var(--bg-0);
+}
+
+.closer__bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-3);
+  padding: var(--s-3) var(--s-4);
+  border-block-end: 1px solid var(--rule);
+}
+
+.closer__title {
+  margin: 0;
+  color: var(--fg);
+}
+
+.closer__tools {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+}
+
+.closer__btn {
+  min-inline-size: 2.75rem;
+  min-block-size: 2.75rem;
+  padding: var(--s-2) var(--s-3);
+  border: 1px solid var(--rule-strong);
+  color: var(--fg);
+  font-size: var(--t-1);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-align: center;
+  transition: border-color calc(var(--d-micro) * var(--stillness)) var(--ease-quiet);
+}
+
+.closer__btn:hover {
+  border-color: var(--fg);
+}
+
+.closer__btn--close {
+  border-color: var(--fg);
+}
+
+.closer__level {
+  min-inline-size: 4ch;
+  text-align: center;
+  color: var(--fg-2);
+}
+
+.closer__stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: var(--wall-deep);
+  /* Required for panning on touch: without it the browser claims the gesture
+     for scrolling before the first pointermove ever arrives. */
+  touch-action: none;
+  cursor: grab;
+}
+
+.closer__stage.is-dragging {
+  cursor: grabbing;
+}
+
+.closer__img {
+  max-inline-size: 100%;
+  max-block-size: 100%;
+  inline-size: auto;
+  block-size: auto;
+  object-fit: contain;
+  transform-origin: 50% 50%;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.closer__status {
+  margin: 0;
+  padding: var(--s-5);
+  max-inline-size: 44ch;
+  text-align: center;
+  font-size: var(--t-3);
+  line-height: var(--lh-prose);
+  color: var(--fg-2);
+  text-wrap: pretty;
+}
+
+.closer__help {
+  margin: 0;
+  padding: var(--s-3) var(--s-4);
+  border-block-start: 1px solid var(--rule);
+  text-transform: none;
+  letter-spacing: 0.04em;
+  color: var(--fg-2);
+}
+
+.closer__help kbd {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  border: 1px solid var(--rule-strong);
+  padding-inline: var(--s-1);
+}
+
+/* -----------------------------------------------------------------------------
+   Forced colours. The painted grounds are replaced by the user's palette, so
+   the edges that carried meaning have to be drawn.
+   -------------------------------------------------------------------------- */
+@media (forced-colors: active) {
+  .wall__action {
+    border-block-end: 1px solid ButtonText;
+  }
+
+  .wall__closer-text {
+    background: Canvas;
+    color: CanvasText;
+    border: 1px solid CanvasText;
+  }
+
+  .closer__stage {
+    border-block: 1px solid CanvasText;
+  }
+}

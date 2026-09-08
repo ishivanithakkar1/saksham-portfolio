@@ -1,0 +1,390 @@
+/* =============================================================================
+   THE WALL LABEL.
+
+   A printed card beside the work: title, date, medium, real size in both unit
+   systems, the edition, whether you can have it, and what it costs. It is the
+   most trusted commercial object in the art world and on this site it is the
+   entire storefront - there is no separate shop, and no figure below is ever
+   behind a click, a hover, a disclosure, or JavaScript.
+
+   Three rules govern this file.
+
+   PRICE AT REST. Every amount is in the markup at render. Nothing here uses
+   :hover, :focus-within, [open] or a checkbox hack to reveal a number. If a
+   selector in this file ever gates a price, it is a bug.
+
+   NO COUNTING UP. When the currency changes, the figure cross-fades over --d-ui
+   and the new one is simply there. Digits do not roll. There is no transition on
+   any numeric property anywhere below - only on `opacity` - which makes rolling
+   digits impossible rather than merely discouraged.
+
+   NO COLOUR ALONE. Availability is a WORD, a SHAPE and a colour, in that order
+   of importance. Strip the colour - forced-colors mode does exactly that - and
+   the label still says "In a private collection" beside a struck ring.
+   ========================================================================== */
+
+.wall-label {
+  --label-pad: var(--s-4);
+
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  padding: var(--label-pad);
+  color: var(--fg);
+  max-inline-size: var(--rail);
+  /* box-shadow is reserved for artwork. A label is a card on a wall, and a
+     hairline is how a card on a wall actually reads. */
+}
+
+/* -----------------------------------------------------------------------------
+   Identification
+   -------------------------------------------------------------------------- */
+.wall-label__title {
+  font-family: var(--font-display);
+  font-size: var(--t-4);
+  font-weight: 400;
+  line-height: var(--lh-snug);
+  letter-spacing: -0.01em;
+  margin: 0;
+  text-wrap: balance;
+}
+
+/* The title of a work is italic. `cite` is the element for exactly that, so the
+   italic is semantic rather than decorative. */
+.wall-label__work {
+  font-style: italic;
+}
+
+.wall-label__title-link {
+  color: inherit;
+  text-decoration-color: var(--rule-strong);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+}
+
+.wall-label__title-link:hover {
+  text-decoration-color: currentColor;
+}
+
+.wall-label__meta {
+  margin-block-start: var(--s-1);
+  font-size: var(--t-2);
+  line-height: var(--lh-snug);
+  color: var(--fg-2);
+}
+
+.wall-label__sep {
+  padding-inline: 0.35em;
+  color: var(--rule-strong);
+}
+
+/* -----------------------------------------------------------------------------
+   Size.
+
+   Both unit systems, always, with no toggle. A buyer in Bengaluru and a buyer in
+   Chicago are reading the same label and neither should have to convert in their
+   head to find out whether the thing fits over the sofa.
+   -------------------------------------------------------------------------- */
+.wall-label__dims {
+  margin-block-start: var(--s-2);
+  font-size: var(--t-2);
+  line-height: var(--lh-snug);
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.wall-label__dim--secondary {
+  color: var(--fg-2);
+}
+
+.wall-label__dim--secondary::before {
+  content: "(";
+}
+
+.wall-label__dim--secondary::after {
+  content: ")";
+}
+
+.wall-label__dim--primary + .wall-label__dim--secondary {
+  margin-inline-start: 0.4em;
+}
+
+/* -----------------------------------------------------------------------------
+   Edition and availability
+   -------------------------------------------------------------------------- */
+.wall-label__edition {
+  margin-block-start: var(--s-1);
+  font-size: var(--t-2);
+  line-height: var(--lh-snug);
+  color: var(--fg-2);
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.wall-label__edition[data-edition-state="sold-out"],
+.wall-label__edition[data-edition-state="unique"] {
+  color: var(--fg);
+}
+
+.wall-label__availability {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  margin-block-start: var(--s-2);
+  font-size: var(--t-1);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.wall-label__shape {
+  flex: 0 0 auto;
+  inline-size: 0.75em;
+  block-size: 0.75em;
+  /* currentColor throughout, so the shape survives forced-colors and inherits
+     whatever the availability state sets below. */
+}
+
+.wall-label__availability[data-availability="available"] {
+  color: var(--accent);
+}
+
+/* --fg-2, not --fg-3: the struck ring is a non-text graphic that carries
+   meaning, so it owes 3:1 against the card the same as any icon, and --fg-3 is
+   only safe at 19px and above. */
+.wall-label__availability[data-availability="acquired"] {
+  color: var(--fg-2);
+}
+
+/* The word carries the meaning and takes the full ink; the shape sits quieter
+   beside it in the state colour. */
+.wall-label__availability-word {
+  color: var(--fg);
+}
+
+/* -----------------------------------------------------------------------------
+   THE LADDER.
+
+   Original / Edition from / Licence from, stated in full, at rest. The label is
+   a definition list because that is what it is: three terms and their values.
+   -------------------------------------------------------------------------- */
+.wall-label__ladder {
+  margin-block-start: var(--s-4);
+  border-block-start: 1px solid var(--rule);
+}
+
+.wall-label__line {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  padding-block: var(--s-3);
+  border-block-end: 1px solid var(--rule);
+}
+
+.wall-label__line dt {
+  color: var(--fg-2);
+}
+
+.wall-label__figure {
+  margin: 0;
+  margin-block-start: var(--s-1);
+  display: flex;
+  flex-direction: column;
+  gap: 0.15em;
+}
+
+/* The original's figure is the largest number on the label, because it is the
+   largest commitment on the label. */
+.wall-label__line[data-line="original"] .price {
+  font-size: var(--t-5);
+  line-height: var(--lh-tight);
+}
+
+.wall-label__line[data-line="edition"] .price,
+.wall-label__line[data-line="licence"] .price {
+  font-size: var(--t-4);
+  line-height: var(--lh-tight);
+}
+
+.wall-label .price {
+  color: var(--fg);
+  font-variant-numeric: tabular-nums lining-nums;
+  /* The ONLY transition in this file, and it is on opacity. A price that
+     interpolates its own digits would be a price counting up. */
+  transition: opacity var(--d-ui) var(--ease-quiet);
+}
+
+/* "Not available" and "Sold out" are set in the same slot and the same size as a
+   price would be, because they are the answer to the same question. */
+.wall-label__unpriced {
+  font-family: var(--font-display);
+  font-size: var(--t-4);
+  line-height: var(--lh-tight);
+  color: var(--fg-2);
+  font-style: italic;
+}
+
+/* What the "from" is actually from. A "from" price whose basis is not stated is
+   a number the seller can move afterwards. */
+.wall-label__basis {
+  font-size: var(--t-1);
+  line-height: var(--lh-snug);
+  letter-spacing: 0.01em;
+  color: var(--fg-2);
+  text-transform: none;
+  text-wrap: pretty;
+}
+
+/* -----------------------------------------------------------------------------
+   Didactic text
+   -------------------------------------------------------------------------- */
+.wall-label__statement {
+  margin-block-start: var(--s-4);
+  font-size: var(--t-2);
+  line-height: var(--lh-prose);
+  color: var(--fg-2);
+  text-wrap: pretty;
+  max-inline-size: 46ch;
+}
+
+.wall-label__note {
+  margin-block-start: var(--s-3);
+  font-size: var(--t-1);
+  line-height: var(--lh-snug);
+  color: var(--fg-2);
+  text-wrap: pretty;
+}
+
+/* -----------------------------------------------------------------------------
+   Actions.
+
+   Links, not buttons, and never a gate. Every figure above is already on the
+   page; these only decide where you go next.
+   -------------------------------------------------------------------------- */
+.wall-label__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2) var(--s-4);
+  margin-block-start: var(--s-4);
+  padding-block-start: var(--s-3);
+  border-block-start: 1px solid var(--rule);
+}
+
+.wall-label__action {
+  font-size: var(--t-1);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: var(--fg);
+  text-decoration: none;
+  border-block-end: 1px solid var(--rule-strong);
+  padding-block-end: 2px;
+  transition: border-color var(--d-micro) var(--ease-quiet);
+}
+
+.wall-label__action:hover {
+  border-block-end-color: currentColor;
+}
+
+.wall-label__action--primary {
+  color: var(--accent);
+  border-block-end-color: var(--accent);
+}
+
+/* =============================================================================
+   THE CAPTION VARIANT.
+
+   The corridor's didactic strip. Quieter prose, no card, no border - but the
+   IDENTICAL ladder. A caption never withholds a figure the card gives, which is
+   the whole reason a buyer can reach any price on this site in under fifteen
+   seconds without scrolling.
+   ========================================================================== */
+.wall-label--caption {
+  background: none;
+  border: 0;
+  padding: 0;
+  padding-block-start: var(--s-3);
+  border-block-start: 1px solid var(--rule);
+  max-inline-size: var(--rail);
+}
+
+.wall-label--caption .wall-label__title {
+  font-size: var(--t-3);
+}
+
+.wall-label--caption .wall-label__ladder {
+  margin-block-start: var(--s-3);
+  border-block-start: 0;
+}
+
+.wall-label--caption .wall-label__line {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: var(--s-1);
+  padding-block: var(--s-2);
+  border-block-end: 0;
+}
+
+/* One column, always. The rail is capped at --rail (17.5rem) because that is the
+   house measure for a hung label, and a 7.5rem term column beside it would leave
+   nine characters for the figure. The term sits above its price instead, which
+   is how a printed price list sets it anyway. */
+
+.wall-label--caption .wall-label__figure {
+  margin-block-start: 0;
+}
+
+.wall-label--caption .wall-label__line[data-line="original"] .price {
+  font-size: var(--t-4);
+}
+
+.wall-label--caption .wall-label__line[data-line="edition"] .price,
+.wall-label--caption .wall-label__line[data-line="licence"] .price {
+  font-size: var(--t-3);
+}
+
+.wall-label--caption .wall-label__unpriced {
+  font-size: var(--t-3);
+}
+
+.wall-label--caption .wall-label__actions {
+  margin-block-start: var(--s-3);
+  padding-block-start: var(--s-3);
+}
+
+/* =============================================================================
+   Narrow screens.
+
+   The label is the storefront, so it is the last thing that gets narrower. Below
+   the rail width it goes full-bleed within its column rather than wrapping the
+   ladder into a column of orphans.
+   ========================================================================== */
+@media (max-width: 40rem) {
+  .wall-label {
+    max-inline-size: none;
+  }
+
+  .wall-label--caption .wall-label__line {
+    border-block-end: 1px solid var(--rule);
+  }
+}
+
+/* =============================================================================
+   Forced colors.
+
+   Availability was never carried by colour alone, so there is nothing to
+   restore - only the card's own edges, which the user's palette would otherwise
+   flatten into the page.
+   ========================================================================== */
+@media (forced-colors: active) {
+  .wall-label {
+    border-color: CanvasText;
+  }
+
+  .wall-label__availability[data-availability="available"],
+  .wall-label__availability[data-availability="acquired"],
+  .wall-label__availability-word {
+    color: CanvasText;
+  }
+
+  .wall-label__action {
+    border-block-end-color: LinkText;
+  }
+}

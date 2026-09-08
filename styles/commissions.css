@@ -1,0 +1,1279 @@
+/* =============================================================================
+   COMMISSIONS — the overview, the void, and the brief.
+
+   Owned by the commissions unit. Three regions live here:
+
+     .commissions   /commissions/ — the bands, the milestones, the case notes
+     .void          the drag-to-size frame, used inside the brief
+     .brief         /commissions/brief/ — the eleven-step builder
+
+   HOUSE RULES OBSERVED THROUGHOUT
+
+   - Every colour comes from tokens.css. The one exception is the palette
+     swatch, whose background is set inline from the pigment extracted from the
+     artist's own work: that is data, not a design decision, and the value is
+     validated as a plain hex triplet before it reaches the page.
+   - border-radius is never anything but 0.
+   - No box-shadow on anything. The only shadows on this site belong to hung
+     work, and nothing here is hung work.
+   - Every transition is multiplied by --stillness, so this room's 0.4 shortens
+     them and a visitor who has asked for reduced motion gets none at all
+     without any JavaScript being involved in the decision.
+   - --fg-3 appears only where tokens.css permits it: inside type of 19px or
+     more, and on disabled controls, which the contrast minimum exempts. Every
+     other quiet line uses --fg-2, which is 7.85:1 in the dark room and 7.31:1
+     in the light one. Nothing on this page is set in the 4.5:1 grey.
+   ========================================================================== */
+
+/* -----------------------------------------------------------------------------
+   /commissions/
+   -------------------------------------------------------------------------- */
+
+.commissions {
+  padding: var(--s-6) var(--gutter) var(--s-8);
+  max-width: 82rem;
+  margin-inline: auto;
+}
+
+.commissions__head {
+  max-width: 46rem;
+  margin-bottom: var(--s-6);
+}
+
+/* The fifteen-second answer. A buyer who came only for a number gets one here,
+   above everything else on the page, with no interaction of any kind. */
+.commissions__from {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--s-2) var(--s-4);
+  margin-top: var(--s-5);
+  border-top: 1px solid var(--rule-strong);
+  padding-top: var(--s-3);
+}
+
+.commissions__from .price { font-size: var(--t-5); }
+.commissions__from .label { color: var(--fg-2); }
+
+.commissions__title {
+  font-size: var(--t-7);
+  margin-block: var(--s-3) var(--s-5);
+}
+
+.commissions__lede {
+  font-size: var(--t-4);
+  color: var(--fg-2);
+}
+
+.commissions__h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: var(--t-6);
+  line-height: var(--lh-tight);
+  margin-bottom: var(--s-4);
+}
+
+.commissions > section {
+  padding-top: var(--s-6);
+  margin-top: var(--s-6);
+  border-top: 1px solid var(--rule);
+}
+
+.commissions__note {
+  color: var(--fg-2);
+  margin-bottom: var(--s-5);
+}
+
+.commissions__fineprint {
+  margin-top: var(--s-4);
+  font-size: var(--t-2);
+  color: var(--fg-2);
+  max-width: 54ch;
+}
+
+/* ---- the bands ------------------------------------------------------------
+   A price list, so it is a table, with a real header row and a caption. The
+   figures are stated in the markup and never move.
+   -------------------------------------------------------------------------- */
+
+.bands {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 44rem;
+}
+
+.bands th,
+.bands td {
+  text-align: left;
+  vertical-align: baseline;
+  padding: var(--s-3) var(--s-4) var(--s-3) 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.bands thead th {
+  font-family: var(--font-ui);
+  font-size: var(--t-1);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: var(--fg-2);
+  border-bottom-color: var(--rule-strong);
+  white-space: nowrap;
+}
+
+.bands tbody th {
+  font-weight: 400;
+  font-size: var(--t-3);
+  white-space: nowrap;
+}
+
+.band__alt {
+  display: block;
+  font-size: var(--t-1);
+  color: var(--fg-2);
+  letter-spacing: 0.04em;
+}
+
+.band__range {
+  font-size: var(--t-4);
+  white-space: nowrap;
+}
+
+.band__deposit {
+  color: var(--fg-2);
+  white-space: nowrap;
+}
+
+.band__note {
+  color: var(--fg-2);
+  font-size: var(--t-2);
+  max-width: 22ch;
+}
+
+/* ---- how it goes ----------------------------------------------------------- */
+
+.how {
+  display: grid;
+  gap: var(--s-5) var(--s-6);
+  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+}
+
+.how__step {
+  border-top: 1px solid var(--rule);
+  padding-top: var(--s-3);
+}
+
+.how__n {
+  display: block;
+  color: var(--fg-2);
+  margin-bottom: var(--s-2);
+}
+
+.how__t {
+  font-size: var(--t-4);
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: var(--lh-snug);
+  margin-bottom: var(--s-2);
+}
+
+.how__d {
+  color: var(--fg-2);
+  font-size: var(--t-2);
+}
+
+/* ---- milestones ------------------------------------------------------------ */
+
+.milestones {
+  display: grid;
+  gap: var(--s-4);
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  margin-bottom: var(--s-5);
+}
+
+.milestone {
+  border-top: 1px solid var(--rule-strong);
+  padding-top: var(--s-3);
+  display: grid;
+  gap: var(--s-2);
+}
+
+.milestone__pc {
+  font-size: var(--t-6);
+  line-height: 1;
+}
+
+.milestone__note {
+  font-size: var(--t-2);
+  color: var(--fg-2);
+}
+
+/* ---- yes and no ------------------------------------------------------------ */
+
+.terms {
+  display: grid;
+  gap: var(--s-6);
+  grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr));
+}
+
+.terms__label {
+  border-bottom: 1px solid var(--rule-strong);
+  padding-bottom: var(--s-2);
+  margin-bottom: var(--s-3);
+  display: block;
+}
+
+.terms__col--no .terms__label {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.terms__list li {
+  padding: var(--s-2) 0;
+  border-bottom: 1px solid var(--rule);
+  font-size: var(--t-3);
+  color: var(--fg-2);
+}
+
+/* ---- case notes ------------------------------------------------------------ */
+
+.cases {
+  display: grid;
+  gap: var(--s-6);
+}
+
+.case {
+  display: grid;
+  gap: var(--s-3);
+  border-top: 1px solid var(--rule);
+  padding-top: var(--s-4);
+}
+
+.case__title {
+  font-size: var(--t-5);
+}
+
+.case__spec {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2) var(--s-5);
+}
+
+.case__spec dt {
+  color: var(--fg-2);
+}
+
+.case__spec dd {
+  margin: 0;
+  font-size: var(--t-2);
+}
+
+.case__body {
+  color: var(--fg-2);
+}
+
+.case__outcome {
+  color: var(--fg-2);
+  font-style: italic;
+}
+
+.case__estimate {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--s-2) var(--s-4);
+  border-top: 1px solid var(--rule);
+  padding-top: var(--s-3);
+}
+
+.case__estimate .price {
+  font-size: var(--t-5);
+}
+
+@media (min-width: 60rem) {
+  .cases { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* ---- the door -------------------------------------------------------------- */
+
+.door {
+  display: block;
+  border: 1px solid var(--rule-strong);
+  padding: var(--s-6) var(--s-5);
+  text-decoration: none;
+  background: var(--paper);
+  transition: border-color calc(var(--d-ui) * var(--stillness)) var(--ease-quiet),
+              background-color calc(var(--d-ui) * var(--stillness)) var(--ease-quiet);
+}
+
+.door:hover,
+.door:focus-visible {
+  border-color: var(--accent);
+}
+
+.door__label {
+  display: block;
+  color: var(--fg-2);
+  margin-bottom: var(--s-3);
+}
+
+.door__title {
+  display: block;
+  font-size: var(--t-6);
+  margin-bottom: var(--s-2);
+}
+
+.door__sub {
+  display: block;
+  color: var(--fg-2);
+  font-size: var(--t-2);
+  max-width: 46ch;
+}
+
+/* -----------------------------------------------------------------------------
+   THE VOID
+
+   The stage overrides --cm on itself; every length below is derived from it, so
+   the frame, the doorway and the figure cannot drift out of proportion with
+   each other however the room is resized.
+   -------------------------------------------------------------------------- */
+
+.void {
+  display: grid;
+  gap: var(--s-5);
+}
+
+.void-stage {
+  position: relative;
+  /* A wall, not a viewport. Tall enough that a 2.4m canvas has somewhere to be,
+     short enough that the frame and the controls that resize it are on screen
+     together - a drag target below the fold is a drag target nobody drags. */
+  height: min(64svh, 34rem);
+  min-height: 20rem;
+  background: var(--wall);
+  border: 1px solid var(--rule);
+  overflow: hidden;
+  /* Every child measurement depends on these; JavaScript writes real values
+     over them on the first measure, and these keep the wall sane until it does. */
+  --cm: 1px;
+  --hang-cm: 152;
+  --room-h-cm: 265;
+  --void-w: 90;
+  --void-h: 70;
+  --door-w-cm: 82;
+  --door-h-cm: 203;
+  --figure-w-cm: 46;
+  --figure-h-cm: 170;
+}
+
+/* The cove: a wall is never evenly lit. Multiplied by --stillness, so it is
+   present in the galleries and gone by the time anyone is paying. */
+.void-cove {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, var(--wall-deep), var(--wall) 34%, var(--wall) 76%, var(--wall-deep));
+  opacity: calc(0.85 * var(--stillness) + 0.15);
+  pointer-events: none;
+}
+
+/*
+   The hanging line.
+
+   --centre-line is the site's one line and is used as given. It is measured
+   from the top of the viewport, and this wall is not the viewport, so it is
+   bounded to the middle of the wall: past that, a work centred on it would hang
+   through the floor. Everything else in the stage - the floor, the doorway, the
+   figure, the frame - is positioned from wherever this lands, so the room stays
+   internally true whichever of the two applies.
+*/
+.void-hangline {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: min(var(--centre-line), 50%);
+  height: 0;
+  border-top: 1px dashed var(--rule);
+  pointer-events: none;
+}
+
+/* The floor, 152 real centimetres below the hanging line. */
+.void-ground {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(min(var(--centre-line), 50%) + (var(--hang-cm) * var(--cm)));
+  height: 0;
+  border-top: 1px solid var(--rule-strong);
+  pointer-events: none;
+}
+
+.void-ref {
+  position: absolute;
+  bottom: 0;
+  color: var(--rule-strong);
+}
+
+.void-ref svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.void-ref--figure {
+  left: 6%;
+  width: calc(var(--figure-w-cm) * var(--cm));
+  height: calc(var(--figure-h-cm) * var(--cm));
+}
+
+.void-ref--door {
+  right: 6%;
+  width: calc(var(--door-w-cm) * var(--cm));
+  height: calc(var(--door-h-cm) * var(--cm));
+}
+
+/* ---- the frame ------------------------------------------------------------- */
+
+.void-frame {
+  position: absolute;
+  left: 50%;
+  top: min(var(--centre-line), 50%);
+  transform: translate(-50%, -50%);
+  width: calc(var(--void-w) * var(--cm));
+  height: calc(var(--void-h) * var(--cm));
+  border: 1px solid var(--fg);
+  background: color-mix(in srgb, var(--paper) 42%, transparent);
+}
+
+.void-frame__inner {
+  position: absolute;
+  inset: 3px;
+  border: 1px solid var(--rule);
+  pointer-events: none;
+}
+
+.void-frame__caption {
+  position: absolute;
+  left: 0;
+  top: calc(100% + var(--s-2));
+  white-space: nowrap;
+  color: var(--fg-2);
+  font-size: var(--t-1);
+  pointer-events: none;
+}
+
+/* ---- handles ---------------------------------------------------------------
+   Drawn small, because a museum hairline with eight blocks on it stops being a
+   hairline. The hit area is expanded to 44px with a pseudo-element, which is
+   the pointer target size WCAG 2.2 asks for without the visual weight.
+   -------------------------------------------------------------------------- */
+
+.void-handle {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  background: var(--paper);
+  border: 1px solid var(--rule-strong);
+  touch-action: none;
+}
+
+.void-handle::before {
+  content: "";
+  position: absolute;
+  inset: -15px;
+}
+
+.void-handle--slider {
+  border-color: var(--fg);
+  background: var(--fg);
+}
+
+.void-handle--nw { top: -7px; left: -7px; cursor: nwse-resize; }
+.void-handle--ne { top: -7px; right: -7px; cursor: nesw-resize; }
+.void-handle--se { bottom: -7px; right: -7px; cursor: nwse-resize; }
+.void-handle--sw { bottom: -7px; left: -7px; cursor: nesw-resize; }
+
+.void-handle--n { top: -7px; left: 50%; margin-left: -7px; cursor: ns-resize; }
+.void-handle--s { bottom: -7px; left: 50%; margin-left: -7px; cursor: ns-resize; }
+.void-handle--w { left: -7px; top: 50%; margin-top: -7px; cursor: ew-resize; }
+.void-handle--e { right: -7px; top: 50%; margin-top: -7px; cursor: ew-resize; }
+
+.void-stage[data-dragging] {
+  cursor: grabbing;
+  user-select: none;
+}
+
+/* ---- the scale bar ---------------------------------------------------------- */
+
+.void-scalebar {
+  position: absolute;
+  left: var(--s-4);
+  bottom: var(--s-4);
+  width: calc(var(--bar-cm, 50) * var(--cm));
+  border-top: 1px solid var(--fg-2);
+  padding-top: var(--s-1);
+  font-family: var(--font-mono);
+  font-size: var(--t-1);
+  color: var(--fg-2);
+  min-width: 3rem;
+}
+
+.void-scalebar::before,
+.void-scalebar::after {
+  content: "";
+  position: absolute;
+  top: -4px;
+  width: 1px;
+  height: 8px;
+  background: var(--fg-2);
+}
+
+.void-scalebar::before { left: 0; }
+.void-scalebar::after { right: 0; }
+
+/* ---- the panel beneath the wall --------------------------------------------- */
+
+.void-panel {
+  display: grid;
+  gap: var(--s-4);
+}
+
+.void-readout {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--s-2) var(--s-4);
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: var(--s-3);
+}
+
+.void-readout__size { font-size: var(--t-6); }
+.void-readout__alt { color: var(--fg-2); }
+.void-readout__comparison { color: var(--fg-2); font-size: var(--t-2); }
+
+.void-help {
+  font-size: var(--t-2);
+  color: var(--fg-2);
+  max-width: 62ch;
+}
+
+.void-controls {
+  display: grid;
+  gap: var(--s-4) var(--s-5);
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  align-items: start;
+}
+
+.void-radios,
+.void-control {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: var(--s-2);
+  align-content: start;
+}
+
+.void-radios__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-1);
+}
+
+.void-radios__item { position: relative; }
+
+.void-radios__input {
+  position: absolute;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  cursor: pointer;
+}
+
+.void-radios__label {
+  display: block;
+  border: 1px solid var(--rule);
+  padding: var(--s-1) var(--s-3);
+  font-size: var(--t-1);
+  letter-spacing: 0.06em;
+  color: var(--fg-2);
+  cursor: pointer;
+  min-height: 2rem;
+  display: flex;
+  align-items: center;
+  transition: border-color calc(var(--d-micro) * var(--stillness)) var(--ease-quiet);
+}
+
+.void-radios__input:checked + .void-radios__label {
+  border-color: var(--fg);
+  color: var(--fg);
+}
+
+.void-radios__input:focus-visible + .void-radios__label {
+  outline: 2px solid var(--focus-in);
+  outline-offset: 2px;
+}
+
+.void-control__hint {
+  font-size: var(--t-1);
+  color: var(--fg-2);
+  max-width: 34ch;
+}
+
+.void-wall__input { width: 100%; }
+.void-wall__value { color: var(--fg-2); }
+
+.void-check {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+}
+
+.void-check__label {
+  font-size: var(--t-2);
+  color: var(--fg-2);
+}
+
+/* The static stand-in shown before the void mounts, and the whole of it when
+   scripting is off. */
+.void-mount { display: block; }
+
+.void-fallback {
+  border: 1px solid var(--rule);
+  padding: var(--s-5);
+  display: grid;
+  gap: var(--s-2);
+  background: var(--paper);
+}
+
+.void-fallback__size { font-size: var(--t-6); }
+.void-fallback__alt { color: var(--fg-2); }
+.void-fallback__note { color: var(--fg-2); font-size: var(--t-2); }
+
+/* -----------------------------------------------------------------------------
+   THE BRIEF
+   -------------------------------------------------------------------------- */
+
+.brief {
+  display: grid;
+  gap: var(--s-5) var(--s-6);
+  padding: var(--s-6) var(--gutter) var(--s-8);
+  max-width: 92rem;
+  margin-inline: auto;
+  grid-template-areas:
+    "head"
+    "nav"
+    "main"
+    "rail";
+}
+
+/* min-width: 0 on every grid item, not only the main one. A grid item's
+   automatic minimum size is its min-content width, and the step list is a
+   horizontal scroller whose min-content width is the whole eleven steps laid
+   end to end - which would push the column, and the page, wider than a phone. */
+.brief__head { grid-area: head; min-width: 0; }
+.brief__nav { grid-area: nav; min-width: 0; }
+.brief__main { grid-area: main; min-width: 0; }
+.brief__rail { grid-area: rail; min-width: 0; }
+
+@media (min-width: 64rem) {
+  .brief {
+    grid-template-columns: 13rem minmax(0, 1fr) var(--rail);
+    grid-template-areas:
+      "head head head"
+      "nav  main rail";
+    align-items: start;
+  }
+
+  .brief__nav,
+  .brief__rail {
+    position: sticky;
+    top: var(--s-4);
+  }
+}
+
+.brief__title {
+  font-size: var(--t-7);
+  margin-block: var(--s-2) var(--s-3);
+}
+
+.brief__resume {
+  color: var(--fg-2);
+  font-size: var(--t-2);
+  max-width: 56ch;
+}
+
+/* ---- the step list ---------------------------------------------------------
+   A real ordered list of steps, with aria-current on the one you are on and a
+   data attribute carrying whether it has been answered.
+   -------------------------------------------------------------------------- */
+
+.steps {
+  counter-reset: none;
+  display: grid;
+  gap: 0;
+  border-top: 1px solid var(--rule);
+}
+
+.steps__btn {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s-3);
+  width: 100%;
+  padding: var(--s-2) var(--s-2) var(--s-2) 0;
+  border-bottom: 1px solid var(--rule);
+  color: var(--fg-2);
+  font-size: var(--t-2);
+  transition: color calc(var(--d-micro) * var(--stillness)) var(--ease-quiet);
+}
+
+.steps__btn:hover { color: var(--fg); }
+
+.steps__n { font-size: var(--t-1); color: var(--fg-2); }
+
+.steps__btn[data-done="true"] .steps__label::after {
+  content: " ·";
+  color: var(--ok);
+}
+
+.steps__btn[data-done="true"] { color: var(--fg-2); }
+
+.steps__btn[aria-current="step"] {
+  color: var(--fg);
+  border-bottom-color: var(--accent);
+}
+
+.steps__btn[aria-current="step"] .steps__n { color: var(--accent); }
+
+@media (max-width: 63.99rem) {
+  .steps {
+    display: flex;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    gap: var(--s-4);
+    border-top: 0;
+    padding-bottom: var(--s-2);
+  }
+  .steps__item { flex: 0 0 auto; }
+  .steps__btn { border-bottom: 0; white-space: nowrap; }
+  .steps__btn[aria-current="step"] { border-bottom: 1px solid var(--accent); }
+}
+
+/* ---- the step panel ---------------------------------------------------------- */
+
+.step {
+  display: grid;
+  gap: var(--s-4);
+  max-width: 46rem;
+}
+
+.step__count { color: var(--fg-2); }
+
+.step__heading {
+  font-size: var(--t-6);
+}
+
+.step__heading:focus-visible {
+  outline: 2px solid var(--focus-in);
+  outline-offset: 4px;
+}
+
+.step__lede {
+  color: var(--fg-2);
+  margin-bottom: var(--s-2);
+}
+
+.step__body {
+  display: grid;
+  gap: var(--s-5);
+}
+
+.step__actions {
+  display: flex;
+  gap: var(--s-3);
+  border-top: 1px solid var(--rule);
+  padding-top: var(--s-4);
+}
+
+.step__actions--send { border-top: 0; padding-top: 0; }
+
+/* ---- controls ---------------------------------------------------------------- */
+
+.field { display: grid; gap: var(--s-2); }
+
+.field__label { display: block; }
+
+.field__hint {
+  font-size: var(--t-2);
+  color: var(--fg-2);
+  max-width: 58ch;
+}
+
+.field__error {
+  font-size: var(--t-2);
+  color: var(--err);
+  border-left: 2px solid var(--err);
+  padding-left: var(--s-2);
+}
+
+.input {
+  width: 100%;
+  max-width: 34rem;
+  background: var(--paper);
+  color: var(--fg);
+  border: 1px solid var(--rule-strong);
+  padding: var(--s-2) var(--s-3);
+  font-size: var(--t-3);
+  transition: border-color calc(var(--d-micro) * var(--stillness)) var(--ease-quiet);
+}
+
+.input:hover { border-color: var(--fg-2); }
+
+.input[aria-invalid="true"] { border-color: var(--err); }
+
+.input--area { resize: vertical; line-height: var(--lh-prose); }
+.input--short { max-width: 6rem; text-transform: uppercase; }
+.input--slim { max-width: 100%; font-size: var(--t-2); padding: var(--s-1) var(--s-2); }
+.input--date { max-width: 14rem; }
+.input--file { padding: var(--s-2); background: var(--bg-0); }
+.input--range { max-width: 34rem; padding: 0; border: 0; background: none; }
+
+.budget__value {
+  display: block;
+  font-size: var(--t-6);
+  margin-top: var(--s-2);
+}
+
+.radios {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: var(--s-3);
+}
+
+.radios__legend {
+  padding: 0;
+  margin-bottom: var(--s-2);
+}
+
+.radios__hint {
+  font-size: var(--t-2);
+  color: var(--fg-2);
+  max-width: 58ch;
+  margin-bottom: var(--s-2);
+}
+
+.radios__list { display: grid; gap: var(--s-2); }
+
+.radios--cards .radios__list {
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+}
+
+.radios--chips .radios__list,
+.radios--palettes .radios__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+}
+
+.radios__item { position: relative; }
+
+.radios__input {
+  position: absolute;
+  opacity: 0;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  cursor: pointer;
+}
+
+.radios__label {
+  display: grid;
+  gap: var(--s-1);
+  border: 1px solid var(--rule);
+  padding: var(--s-3);
+  cursor: pointer;
+  background: var(--paper);
+  height: 100%;
+  align-content: start;
+  transition: border-color calc(var(--d-micro) * var(--stillness)) var(--ease-quiet);
+}
+
+.radios--chips .radios__label,
+.radios--palettes .radios__label {
+  padding: var(--s-2) var(--s-3);
+}
+
+.radios__label:hover { border-color: var(--fg-2); }
+
+.radios__input:checked + .radios__label {
+  border-color: var(--fg);
+}
+
+.radios__input:focus-visible + .radios__label {
+  outline: 2px solid var(--focus-in);
+  outline-offset: 2px;
+}
+
+.radios__title { font-size: var(--t-3); }
+
+.radios__meta {
+  font-size: var(--t-3);
+  color: var(--fg);
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.radios__blurb {
+  font-size: var(--t-2);
+  color: var(--fg-2);
+  max-width: 40ch;
+}
+
+.swatches {
+  display: flex;
+  margin-top: var(--s-1);
+  border: 1px solid var(--rule);
+  width: max-content;
+}
+
+.swatch {
+  display: block;
+  width: var(--s-4);
+  height: var(--s-3);
+}
+
+.check {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-2);
+  max-width: 52rem;
+}
+
+.check__input { margin-top: 0.3em; }
+
+.check__label {
+  font-size: var(--t-2);
+  color: var(--fg-2);
+  cursor: pointer;
+}
+
+.check--invalid .check__label { color: var(--err); }
+
+.facts,
+.sent__facts {
+  display: grid;
+  gap: var(--s-3);
+  border-top: 1px solid var(--rule);
+  padding-top: var(--s-3);
+}
+
+.facts div,
+.sent__facts div {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--s-4);
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: var(--s-2);
+}
+
+.facts dd,
+.sent__facts dd { margin: 0; text-align: right; }
+
+.facts__note { font-size: var(--t-2); color: var(--fg-2); }
+
+.notice {
+  border-left: 2px solid var(--rule-strong);
+  padding: var(--s-2) var(--s-4);
+  font-size: var(--t-2);
+  color: var(--fg-2);
+  max-width: 58ch;
+}
+
+.notice--warn { border-left-color: var(--accent); color: var(--fg); }
+
+/* ---- buttons ------------------------------------------------------------------ */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s-2);
+  min-height: 2.75rem;
+  padding: var(--s-2) var(--s-5);
+  border: 1px solid var(--fg);
+  background: transparent;
+  color: var(--fg);
+  font-size: var(--t-1);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color calc(var(--d-micro) * var(--stillness)) var(--ease-quiet),
+              color calc(var(--d-micro) * var(--stillness)) var(--ease-quiet);
+}
+
+.btn:hover { background: var(--fg); color: var(--bg-0); }
+
+.btn--primary { background: var(--fg); color: var(--bg-0); }
+.btn--primary:hover { background: var(--accent); border-color: var(--accent); color: var(--bg-0); }
+
+.btn--quiet {
+  border-color: var(--rule-strong);
+  color: var(--fg-2);
+}
+
+.btn--quiet:hover { background: var(--rule); color: var(--fg); }
+
+.btn[disabled] {
+  border-color: var(--rule);
+  color: var(--fg-3);
+  cursor: not-allowed;
+}
+
+.btn[disabled]:hover { background: transparent; color: var(--fg-3); }
+
+/* ---- reference images ---------------------------------------------------------- */
+
+.refs { display: grid; gap: var(--s-3); }
+
+.ref {
+  display: grid;
+  grid-template-columns: 5rem minmax(0, 1fr) auto;
+  gap: var(--s-3);
+  align-items: start;
+  border: 1px solid var(--rule);
+  padding: var(--s-3);
+}
+
+.ref__thumb {
+  width: 5rem;
+  height: 5rem;
+  background: var(--wall-deep);
+  background-size: cover;
+  background-position: center;
+  border: 1px solid var(--rule);
+  font-size: var(--t-1);
+  color: var(--fg-2);
+  display: flex;
+  align-items: center;
+  text-align: center;
+  padding: var(--s-1);
+}
+
+.ref__thumb[data-state="ready"] { color: transparent; }
+
+.ref__meta { display: grid; gap: var(--s-1); min-width: 0; }
+
+.ref__name {
+  font-size: var(--t-2);
+  overflow-wrap: anywhere;
+}
+
+.ref__facts { color: var(--fg-2); }
+
+.ref__exif {
+  font-size: var(--t-1);
+  color: var(--accent);
+}
+
+.refs__total { color: var(--fg-2); }
+
+@media (max-width: 40rem) {
+  .ref { grid-template-columns: 4rem minmax(0, 1fr); }
+  .ref__remove { grid-column: 1 / -1; justify-self: start; }
+}
+
+/* ---- the rail ------------------------------------------------------------------
+   The estimate. It cross-fades when it changes; it never counts up.
+   -------------------------------------------------------------------------- */
+
+.rail {
+  border-top: 1px solid var(--rule-strong);
+  padding-top: var(--s-3);
+}
+
+.rail__inner {
+  display: grid;
+  gap: var(--s-3);
+  transition: opacity calc(var(--d-ui) * var(--stillness)) var(--ease-quiet);
+}
+
+.rail[data-updating] .rail__inner { opacity: 0.55; }
+
+.rail__label { color: var(--fg-2); }
+
+.rail__range {
+  font-size: var(--t-6);
+  line-height: var(--lh-tight);
+}
+
+.rail__dash { color: var(--fg-3); }
+
+.rail__basis,
+.rail__disclaimer,
+.rail__missing-lead {
+  font-size: var(--t-2);
+  color: var(--fg-2);
+}
+
+.rail__disclaimer { color: var(--fg-2); font-size: var(--t-1); }
+
+.rail__facts { display: grid; gap: var(--s-2); }
+
+.rail__facts div {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--s-3);
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: var(--s-1);
+}
+
+.rail__facts dd { margin: 0; font-size: var(--t-2); }
+
+.rail__rush,
+.rail__verdict {
+  font-size: var(--t-2);
+  border-left: 2px solid var(--accent);
+  padding-left: var(--s-2);
+  color: var(--fg);
+}
+
+.rail__verdict[data-fit="within"] { border-left-color: var(--ok); }
+.rail__verdict[data-fit="partial"] { border-left-color: var(--rule-strong); }
+
+.rail__progress {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--s-1) var(--s-2);
+  align-items: center;
+  border-top: 1px solid var(--rule);
+  padding-top: var(--s-3);
+}
+
+.rail__progress .label { grid-column: 1 / -1; }
+
+.rail__meter {
+  width: 100%;
+  height: 2px;
+  appearance: none;
+  border: 0;
+  background: var(--rule);
+  color: var(--accent);
+}
+
+.rail__meter::-webkit-progress-bar { background: var(--rule); }
+.rail__meter::-webkit-progress-value { background: var(--accent); }
+.rail__meter::-moz-progress-bar { background: var(--accent); }
+
+.rail__percent { font-size: var(--t-2); color: var(--fg-2); }
+
+.rail__missing-list {
+  display: grid;
+  gap: var(--s-1);
+  font-size: var(--t-2);
+}
+
+.rail__missing-list a { color: var(--fg-2); }
+
+.rail__keep {
+  display: grid;
+  gap: var(--s-2);
+  border-top: 1px solid var(--rule);
+  padding-top: var(--s-3);
+}
+
+/* ---- the confirmation ------------------------------------------------------------ */
+
+.sent {
+  display: grid;
+  gap: var(--s-4);
+  max-width: 46rem;
+}
+
+.sent__title {
+  font-family: var(--font-mono);
+  font-size: var(--t-6);
+  letter-spacing: 0.06em;
+}
+
+.sent__lede { color: var(--fg-2); }
+
+.sendways {
+  display: grid;
+  gap: var(--s-5);
+  border-top: 1px solid var(--rule-strong);
+  padding-top: var(--s-4);
+}
+
+.sendway {
+  display: grid;
+  gap: var(--s-2);
+  justify-items: start;
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: var(--s-4);
+}
+
+.sendway__t {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: var(--t-4);
+}
+
+.sendway__d { color: var(--fg-2); font-size: var(--t-2); }
+
+.sent__fineprint,
+.sent__again {
+  font-size: var(--t-2);
+  color: var(--fg-2);
+}
+
+.copy-fallback {
+  display: grid;
+  gap: var(--s-2);
+  margin-top: var(--s-5);
+  border: 1px solid var(--err);
+  padding: var(--s-4);
+}
+
+.copy-fallback__note { font-size: var(--t-2); color: var(--fg-2); }
+.copy-fallback__area { max-width: none; font-family: var(--font-mono); font-size: var(--t-2); }
+
+/* -----------------------------------------------------------------------------
+   Forced colours. The wall, the frame and the handles all stop being colour and
+   have to survive as structure.
+   -------------------------------------------------------------------------- */
+
+@media (forced-colors: active) {
+  .void-stage,
+  .void-frame,
+  .void-handle,
+  .radios__label,
+  .void-radios__label,
+  .door,
+  .btn {
+    border: 1px solid CanvasText;
+  }
+
+  .void-cove { display: none; }
+  .void-handle--slider { background: Highlight; }
+  .radios__input:checked + .radios__label { outline: 2px solid Highlight; }
+  .rail__meter { border: 1px solid CanvasText; }
+}
+
+/* -----------------------------------------------------------------------------
+   The ruler slot.
+
+   scripts/ui/ruler.js is the download studio's instrument and carries its own
+   styling in bench.css. All that is needed here is somewhere to put it and a
+   little air around it, so the two files cannot fight over the same rules.
+   -------------------------------------------------------------------------- */
+
+.void-ruler {
+  border-top: 1px solid var(--rule);
+  padding-top: var(--s-4);
+}
+
+.void-ruler:empty {
+  display: none;
+}

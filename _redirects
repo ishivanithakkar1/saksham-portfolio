@@ -1,0 +1,5 @@
+# Netlify: serve the SPA shell for any clean URL that is not a real file.
+# Static hosts have no server-side router, so every deep link would 404 without
+# this. The 200 (rather than 301) is important: the browser keeps the original
+# URL so the client-side router can read it.
+/*    /index.html   200

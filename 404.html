@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en" data-room="gallery">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nothing is hung here — Saksham</title>
+<meta name="description" content="Nothing is hung at this address. The index, the price list and the entrance are one step away.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b0b0d" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f1efea" media="(prefers-color-scheme: light)">
+
+<!--
+  =============================================================================
+  WHY THIS FILE EXISTS, AND WHY IT IS A COPY OF index.html
+  =============================================================================
+
+  THE MECHANISM.
+
+  This site has no server. Its routes — /works/drift-1/, /catalogue/, and the
+  rest — are invented by the client-side router; there is no file on disk at any
+  of those paths. A static host asked for one of them therefore has nothing to
+  send, and what it does next depends entirely on the host:
+
+    Netlify, Vercel, Cloudflare Pages, and any nginx with try_files
+        Configured with a rewrite (see _redirects and netlify.toml), they serve
+        index.html at the original URL with a 200. This file is never reached.
+
+    GitHub Pages, and most "just drop the folder in a bucket" hosts
+        There is no rewrite rule to configure. What they do have is a
+        convention: an unmatched path is answered with /404.html, at the
+        ORIGINAL URL, with a 404 status.
+
+  That second case is what this file is for. Because it is the same shell as
+  index.html — same stylesheet, same module entry point — the app boots exactly
+  as it would have, reads location.pathname (still /works/drift-1/), and renders
+  the right view. The deep link works. The status code stays 404, which is a
+  genuine limitation of the trick and is written up in README.md.
+
+  SO: THIS FILE MUST STAY IN LOCKSTEP WITH index.html. Everything outside
+  <main id="view"> — the skip link, the chrome, the footer, the noscript notice
+  and the module tag — is a verbatim copy of the shell. If you change any of
+  them in index.html, change them here too. The differences are these four, and
+  no others:
+
+    1. The title and description describe the empty wall.
+    2. <meta name="robots" content="noindex"> — /404.html itself should never
+       appear in an index. (Deep links served through it are already excluded by
+       their 404 status, so this costs nothing there.)
+    3. No <link rel="canonical">. index.html declares "/" as canonical; saying
+       that here would tell a crawler that /works/drift-1/ is really the
+       entrance, which is false.
+    4. The two extra <style> blocks above, and the block inside
+       <main id="view"> below — the designed message, plus the six lines of
+       script that reveal it, for the case where the app never runs at all.
+       Both live inside #view, so the router disposes of them by replacing it.
+
+  THE DESIGNED MESSAGE, AND WHY IT STARTS HIDDEN.
+
+  On GitHub Pages every deep link passes through this file, and the app takes
+  over within a few hundred milliseconds. Showing "Nothing is hung here" for
+  that moment, on a page that is about to display a painting, would be a lie
+  told in large type. So the message is hidden by default and appears in exactly
+  the two situations where it is true:
+
+    - scripting is off: revealed by the <noscript> rule below, immediately;
+    - scripting is on but the app never rendered — the modules failed to load,
+      or were blocked: revealed by the small script after the message, three
+      seconds in.
+
+  When the router does render, it replaces the contents of #view, and the
+  message and its timer go with it.
+
+  The styles for this block are inline rather than in styles/pages.css because
+  this is the only page that uses them and because it must still look composed
+  when it is the only thing that loaded. Every value is a design token; there
+  are no colour literals here beyond the two theme-colour meta tags above, which
+  cannot take a custom property.
+-->
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230b0b0d'/><rect x='9' y='6' width='14' height='18' fill='none' stroke='%23d9583c' stroke-width='1.5'/><line x1='4' y1='15' x2='28' y2='15' stroke='%23e8e4dc' stroke-width='0.75'/></svg>">
+<meta name="robots" content="noindex">
+
+<style>
+  :root{color-scheme:light dark;--bg-0:#f1efea;--fg:#14130f}
+  @media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg-0:#0b0b0d;--fg:#e8e4dc}}
+  :root[data-theme=dark]{--bg-0:#0b0b0d;--fg:#e8e4dc}
+  html{background:var(--bg-0)}
+  body{margin:0;background:var(--bg-0);color:var(--fg);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+  #view:empty::after{content:"";display:block;min-height:60vh}
+</style>
+
+<link rel="stylesheet" href="/styles/index.css">
+<link rel="manifest" href="/site.webmanifest">
+
+<style>
+  /* The empty wall, drawn without the router. */
+  .wall-404 { display: none; }
+  .wall-404[data-show] { display: block; }
+
+  .wall-404 {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: calc(var(--centre-line) - 14rem) var(--gutter) var(--s-7);
+  }
+  .wall-404__rule {
+    border: 0;
+    border-top: 1px solid var(--rule-strong);
+    margin: 0 0 var(--s-3);
+  }
+  .wall-404 h1 {
+    font-family: var(--font-display);
+    font-size: var(--t-6);
+    line-height: var(--lh-tight);
+    font-weight: 400;
+    margin: 0 0 var(--s-4);
+  }
+  .wall-404 .prose { max-width: 34rem; }
+  .wall-404__requested {
+    font-family: var(--font-mono);
+    font-size: var(--t-2);
+    color: var(--fg-2);
+    word-break: break-all;
+    margin: var(--s-5) 0 0;
+  }
+  .wall-404__ways {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--s-2) var(--s-5);
+    margin: var(--s-5) 0 0;
+    padding: var(--s-4) 0 0;
+    border-top: 1px solid var(--rule);
+  }
+  .wall-404__ways a {
+    font-family: var(--font-ui);
+    font-size: var(--t-1);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--fg);
+  }
+</style>
+
+<noscript>
+  <!-- Scripting is off, so nothing will ever replace the message. Show it now. -->
+  <style>.wall-404 { display: block; }</style>
+</noscript>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Saksham",
+  "jobTitle": "Visual artist",
+  "description": "Contemporary abstract painter working in ink, acrylic and mixed media on paper and canvas.",
+  "url": "/"
+}
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#view">Skip to content</a>
+
+<!--
+  The chrome budget is exactly four persistent things: the wordmark, three nav
+  items plus the index, one hairline, and the collection count. Anything else
+  competes with the work.
+-->
+<header class="chrome" role="banner">
+  <a class="chrome__mark" href="/" aria-label="Saksham, home">Saksham</a>
+
+  <nav class="chrome__nav" aria-label="Main">
+    <a href="/works/">Works</a>
+    <a href="/catalogue/">Price list</a>
+    <a href="/commissions/">Commissions</a>
+    <button type="button" class="chrome__index" data-open-index aria-keyshortcuts="Meta+K Control+K">
+      Index <kbd aria-hidden="true">⌘K</kbd>
+    </button>
+    <a href="/collection/" class="chrome__collection" data-collection-link>
+      Collection <span class="num" data-collection-count aria-hidden="true">0</span>
+      <span class="visually-hidden" data-collection-label>, empty</span>
+    </a>
+  </nav>
+</header>
+
+<main id="view" tabindex="-1">
+
+  <section class="wall-404" id="wall-404">
+    <hr class="wall-404__rule">
+    <p class="label">Wall label</p>
+    <h1>Nothing is hung here</h1>
+    <div class="prose">
+      <p>Either the address is not one of ours, or the work that was at it has
+        come down. Nothing is broken and nothing was lost.</p>
+      <p>This catalogue is drawn in the browser, so if the scripts did not load
+        — a blocked domain, an extension, a connection that gave up — this page
+        is all there is. The studio will send a PDF catalogue with current
+        prices to anyone who writes to
+        <a href="mailto:studio@saksham.example">studio@saksham.example</a>.</p>
+    </div>
+
+    <p class="wall-404__requested" hidden data-404-requested>
+      <span class="label">Requested</span>
+      <span data-404-path></span>
+    </p>
+
+    <nav class="wall-404__ways" aria-label="Three ways on">
+      <a href="/">The entrance</a>
+      <a href="/works/">Walk the wall</a>
+      <a href="/catalogue/">The price list</a>
+    </nav>
+  </section>
+
+  <script>
+  /*
+    Two small, real jobs.
+
+    1. Quote the address that was asked for. Only the browser knows it — a
+       static file cannot — so the row stays hidden unless this runs.
+    2. Reveal the message after three seconds. If the router is going to render,
+       it will have replaced this whole subtree long before then and there will
+       be no element left to reveal. Reaching the timeout means the app did not
+       start, which is precisely when the fallback should be visible.
+  */
+  (function () {
+    var row = document.querySelector('[data-404-requested]');
+    var slot = document.querySelector('[data-404-path]');
+    if (row && slot) {
+      slot.textContent = location.pathname + location.search;
+      row.hidden = false;
+    }
+    setTimeout(function () {
+      var message = document.getElementById('wall-404');
+      if (message) message.setAttribute('data-show', '');
+    }, 3000);
+  })();
+  </script>
+
+</main>
+
+<footer class="colophon-bar" role="contentinfo" data-footer>
+  <nav aria-label="Secondary">
+    <a href="/saksham/">The artist</a>
+    <a href="/licences/">Licences</a>
+    <a href="/colophon/">Colophon</a>
+    <a href="/shipping/">Shipping</a>
+    <a href="/provenance/">Provenance lookup</a>
+    <a href="/terms/">Terms</a>
+    <a href="/privacy/">Privacy</a>
+  </nav>
+  <p class="label">Studio, Bengaluru — <a href="mailto:studio@saksham.example">studio@saksham.example</a></p>
+</footer>
+
+<!--
+  No-JavaScript fallback.
+
+  This site renders its views in the browser, so without JavaScript there is no
+  catalogue to show. Saying so plainly, with a working email address, is a great
+  deal better than an apparently blank page - and it is the honest limitation of
+  a client-rendered site, stated where it matters.
+-->
+<noscript>
+  <div class="noscript">
+    <h1>Saksham</h1>
+    <p>This catalogue is rendered in your browser, so it needs JavaScript to show
+      the work. Nothing is tracked and nothing is loaded from anywhere else.</p>
+    <p>If you would rather not enable it, please write to
+      <a href="mailto:studio@saksham.example">studio@saksham.example</a> and the
+      studio will send a PDF catalogue with current prices.</p>
+  </div>
+</noscript>
+
+<script type="module" src="/scripts/app.js"></script>
+</body>
+</html>

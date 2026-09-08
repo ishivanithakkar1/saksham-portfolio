@@ -1,0 +1,29 @@
+# Normalise line endings in the repository to LF, and let Git check out whatever
+# the platform prefers. Without this, a Windows clone commits CRLF and every
+# subsequent diff on another machine is the entire file.
+* text=auto eol=lf
+
+# Windows-only files that genuinely want CRLF.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Never touch binaries. A "text" heuristic that guesses wrong on an image
+# corrupts it silently.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.avif binary
+*.woff binary
+*.woff2 binary
+*.pdf binary
+
+# Language statistics on GitHub. Without these the repository is reported as
+# mostly "HTML" because of the generated catalogue, and the generated artwork
+# derivatives swamp everything.
+data/catalogue.js linguist-generated=true
+assets/** linguist-vendored=true
+tools/artgen/node_modules/** linguist-vendored=true
+
+# Keep generated data out of diffs, where it is noise rather than signal.
+data/catalogue.js -diff

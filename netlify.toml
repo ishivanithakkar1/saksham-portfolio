@@ -1,0 +1,25 @@
+# Deployment configuration for Netlify.
+# The site is plain static files; there is nothing to build.
+
+[build]
+  publish = "."
+  command = ""
+
+# Long-lived caching for content-addressed assets, and none for the HTML shell
+# so a deploy is picked up immediately.
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "no-referrer-when-downgrade"
+    X-Frame-Options = "DENY"

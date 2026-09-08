@@ -1,0 +1,3775 @@
+{
+  "generated": "build-time artefact - do not edit by hand",
+  "preview": false,
+  "masterLongEdge": 3600,
+  "derivativeWidths": [
+    320,
+    640,
+    960,
+    1280,
+    1920,
+    2560
+  ],
+  "formats": [
+    "avif",
+    "webp",
+    "jpeg"
+  ],
+  "series": [
+    {
+      "id": "bloom",
+      "name": "Bloom",
+      "statement": "A wash is a record of its own drying: the water stops, the pigment does not, and the line left behind is one no hand drew. I have been collecting those lines for years - off a wall after the rain, off the underside of a bowl, off paper I had given up on - and these are made only of them.",
+      "medium": "Generative pigment on wet-formed cotton rag",
+      "defaultAspect": 0.75,
+      "palettes": [
+        {
+          "name": "Silt Indigo",
+          "colors": [
+            "#0c141d",
+            "#1c3a52",
+            "#456a80",
+            "#7d4028",
+            "#ad4a20",
+            "#bcb199",
+            "#eae4d6"
+          ]
+        },
+        {
+          "name": "Rust Tidemark",
+          "colors": [
+            "#170f09",
+            "#3d2314",
+            "#7f4726",
+            "#4d6f74",
+            "#2d8279",
+            "#c99456",
+            "#f2e9d7"
+          ]
+        },
+        {
+          "name": "Green Monsoon",
+          "colors": [
+            "#0c1610",
+            "#1c3325",
+            "#3f5e3e",
+            "#6d4823",
+            "#b8790e",
+            "#9ba37c",
+            "#eae7d3"
+          ]
+        },
+        {
+          "name": "Ash and Alizarin",
+          "colors": [
+            "#1d151f",
+            "#3d3143",
+            "#6d6270",
+            "#7d6a56",
+            "#9d2c3e",
+            "#c6bfbf",
+            "#f4efe8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drift",
+      "name": "Drift",
+      "statement": "A river remembers its own weather. These are the long marks water makes when it is carrying something - silt, monsoon light, the whole afternoon - and the quieter places where the current lets go and nothing is carried at all.",
+      "medium": "Generative pigment and ink wash, archival cotton rag",
+      "defaultAspect": 0.75,
+      "palettes": [
+        {
+          "name": "Monsoon Nightfall",
+          "colors": [
+            "#0d1620",
+            "#1b2c3a",
+            "#3d5460",
+            "#a8672b",
+            "#8d9a99",
+            "#dcd6c6"
+          ]
+        },
+        {
+          "name": "Silt at Low Tide",
+          "colors": [
+            "#15120f",
+            "#2e2820",
+            "#584d3b",
+            "#2f6f6a",
+            "#9b8f77",
+            "#e3ddcc"
+          ]
+        },
+        {
+          "name": "Bitumen Green",
+          "colors": [
+            "#0f1512",
+            "#1d2b23",
+            "#3d5145",
+            "#7a3f2a",
+            "#7f8f81",
+            "#d4d7c9"
+          ]
+        },
+        {
+          "name": "Dust Wind, Ochre",
+          "colors": [
+            "#241a12",
+            "#4a3524",
+            "#8a6a45",
+            "#2b3f5c",
+            "#c4af8d",
+            "#f0e8d5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jali",
+      "name": "Jali",
+      "statement": "A wall cut until it is more absence than stone, and the light that survives the crossing. I am painting the second pattern rather than the first: not the screen but the shape it lays down on the floor an hour later, slack, out of true, already leaving.",
+      "medium": "Generative pigment and ground marble dust on archival cotton rag",
+      "defaultAspect": 0.75,
+      "palettes": [
+        {
+          "name": "Sandstone Noon",
+          "colors": [
+            "#15100d",
+            "#3a2018",
+            "#6d3a26",
+            "#b8562c",
+            "#e0a55e",
+            "#f7e8c8"
+          ]
+        },
+        {
+          "name": "Monsoon Lattice",
+          "colors": [
+            "#0b1013",
+            "#1a292b",
+            "#33484a",
+            "#128d7e",
+            "#93aca4",
+            "#e1e6da"
+          ]
+        },
+        {
+          "name": "Lamp Behind Stone",
+          "colors": [
+            "#05070d",
+            "#0f1424",
+            "#241f31",
+            "#4a2e1c",
+            "#c8761d",
+            "#f4d295"
+          ]
+        },
+        {
+          "name": "Ash Screen, Verdigris",
+          "colors": [
+            "#0e1417",
+            "#1d2729",
+            "#2f6b4e",
+            "#6f7d71",
+            "#a9ab9e",
+            "#dbd5c4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "strata",
+      "name": "Strata",
+      "statement": "A place remembered as a section cut through it: season pressed on season, and one line where the weight of it changes. The beds are never level - they pinch, they slip, they are cut off by whatever came after - and water finds its way down through them, staining whatever it passes on the way.",
+      "medium": "Generative pigment and mineral wash, archival cotton rag",
+      "defaultAspect": 1.32,
+      "palettes": [
+        {
+          "name": "Ferrous Bed",
+          "colors": [
+            "#191315",
+            "#2d221c",
+            "#4e3a2a",
+            "#a8481d",
+            "#9c7f52",
+            "#c9b18c",
+            "#e7dcc6"
+          ]
+        },
+        {
+          "name": "Oxidised Slate",
+          "colors": [
+            "#0d1017",
+            "#1a212a",
+            "#2e3a3f",
+            "#2f6f5c",
+            "#5d6763",
+            "#8d9089",
+            "#c2c1b4"
+          ]
+        },
+        {
+          "name": "Kaolin Ledge",
+          "colors": [
+            "#26221f",
+            "#5f5445",
+            "#3c6d9c",
+            "#a3937d",
+            "#cbc2b0",
+            "#e0d8c8",
+            "#efe9dc"
+          ]
+        },
+        {
+          "name": "Nightfall Basalt",
+          "colors": [
+            "#0f1215",
+            "#161e21",
+            "#232c27",
+            "#3b4036",
+            "#7c7967",
+            "#c9a24a",
+            "#ddd6c0"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tally",
+      "name": "Tally",
+      "statement": "Someone kept count. Not of anything I can name now - days of rain, sacks carried up from the water, the number of times a door was opened - only the marks are left, made at the same hour by the same hand until the hand tired. The rows lose the ruled line and find it again, and in one place the counting thickens until it stops being counting at all. The rest of the sheet went on living without them: it was folded, it got wet, it dried in a shape.",
+      "medium": "Generative pigment and iron-gall ink on archival cotton rag",
+      "defaultAspect": 0.75,
+      "palettes": [
+        {
+          "name": "Silt Ledger",
+          "colors": [
+            "#141819",
+            "#2f3a38",
+            "#8c3d21",
+            "#9b9c8d",
+            "#bcb8a5",
+            "#d3cebb"
+          ]
+        },
+        {
+          "name": "Monsoon Count",
+          "colors": [
+            "#121927",
+            "#2b3a5c",
+            "#a2620f",
+            "#a09a84",
+            "#c2bba2",
+            "#dad2bd"
+          ]
+        },
+        {
+          "name": "Salt Register",
+          "colors": [
+            "#212429",
+            "#4b525a",
+            "#9c4b39",
+            "#a9afaa",
+            "#c4c9c3",
+            "#dcdfd9"
+          ]
+        },
+        {
+          "name": "Lamplight Vigil",
+          "colors": [
+            "#080b0f",
+            "#151c24",
+            "#212b35",
+            "#b0552b",
+            "#a7aca2",
+            "#d5d1c4"
+          ]
+        }
+      ]
+    }
+  ],
+  "artworks": [
+    {
+      "slug": "bloom-1",
+      "seriesId": "bloom",
+      "title": "Bloom no. 1",
+      "paletteIndex": 0,
+      "variant": 0,
+      "aspect": 0.75,
+      "seed": "bloom:0",
+      "width": 2700,
+      "height": 3600,
+      "aspectRatio": 0.75,
+      "palette": [
+        {
+          "hex": "#dbd8c9",
+          "weight": 0.5232,
+          "lightness": 0.8795,
+          "chroma": 0.0195,
+          "hue": 97.21
+        },
+        {
+          "hex": "#638390",
+          "weight": 0.12025,
+          "lightness": 0.591,
+          "chroma": 0.0417,
+          "hue": 224.06
+        },
+        {
+          "hex": "#7a9fa9",
+          "weight": 0.11975,
+          "lightness": 0.6789,
+          "chroma": 0.0435,
+          "hue": 214.49
+        },
+        {
+          "hex": "#4b6572",
+          "weight": 0.1074,
+          "lightness": 0.4907,
+          "chroma": 0.0372,
+          "hue": 228.45
+        },
+        {
+          "hex": "#abc1be",
+          "weight": 0.0685,
+          "lightness": 0.7937,
+          "chroma": 0.0251,
+          "hue": 186.63
+        },
+        {
+          "hex": "#233340",
+          "weight": 0.0609,
+          "lightness": 0.3123,
+          "chroma": 0.0315,
+          "hue": 243.54
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFBgL/xAAhEAACAgICAQUAAAAAAAAAAAABAgADBBETMSESFCJBUf/EABYBAQEBAAAAAAAAAAAAAAAAAAMCAP/EABkRAQADAQEAAAAAAAAAAAAAAAACESEBEv/aAAwDAQACEQMRAD8AuDMr4mcHws5xcxMsH0fUz1Oc63NWELI3cvYHFXSNAKTN5xN6dIhCEhaJdhmkkIAB+xao2jIHknRmhdQQdjcQqrX3B+I7ixlgpRrqhW20G+9QhCEV/9k=",
+      "files": [
+        {
+          "file": "bloom-1/bloom-1-full.jpg",
+          "bytes": 355056,
+          "width": 2700,
+          "height": 3600
+        },
+        {
+          "file": "bloom-1/bloom-1-320.avif",
+          "bytes": 7615,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "bloom-1/bloom-1-320.webp",
+          "bytes": 8080,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "bloom-1/bloom-1-320.jpg",
+          "bytes": 16076,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "bloom-1/bloom-1-640.avif",
+          "bytes": 13812,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "bloom-1/bloom-1-640.webp",
+          "bytes": 17740,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "bloom-1/bloom-1-640.jpg",
+          "bytes": 40799,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "bloom-1/bloom-1-960.avif",
+          "bytes": 19517,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "bloom-1/bloom-1-960.webp",
+          "bytes": 28936,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "bloom-1/bloom-1-960.jpg",
+          "bytes": 69728,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "bloom-1/bloom-1-1280.avif",
+          "bytes": 25334,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "bloom-1/bloom-1-1280.webp",
+          "bytes": 41092,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "bloom-1/bloom-1-1280.jpg",
+          "bytes": 102033,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "bloom-1/bloom-1-1920.avif",
+          "bytes": 37432,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "bloom-1/bloom-1-1920.webp",
+          "bytes": 69438,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "bloom-1/bloom-1-1920.jpg",
+          "bytes": 175831,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "bloom-1/bloom-1-2560.avif",
+          "bytes": 49820,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "bloom-1/bloom-1-2560.webp",
+          "bytes": 100304,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "bloom-1/bloom-1-2560.jpg",
+          "bytes": 265391,
+          "width": 2560,
+          "height": 3413
+        }
+      ],
+      "renderMs": 9817
+    },
+    {
+      "slug": "bloom-2",
+      "seriesId": "bloom",
+      "title": "Bloom no. 2",
+      "paletteIndex": 1,
+      "variant": 1,
+      "aspect": 0.75,
+      "seed": "bloom:1",
+      "width": 2700,
+      "height": 3600,
+      "aspectRatio": 0.75,
+      "palette": [
+        {
+          "hex": "#e8dfcb",
+          "weight": 0.5899,
+          "lightness": 0.905,
+          "chroma": 0.0285,
+          "hue": 86.56
+        },
+        {
+          "hex": "#8a6748",
+          "weight": 0.11415,
+          "lightness": 0.5425,
+          "chroma": 0.0633,
+          "hue": 63.17
+        },
+        {
+          "hex": "#a4825f",
+          "weight": 0.114,
+          "lightness": 0.6296,
+          "chroma": 0.0639,
+          "hue": 66.55
+        },
+        {
+          "hex": "#c9b492",
+          "weight": 0.08665,
+          "lightness": 0.7786,
+          "chroma": 0.0517,
+          "hue": 80.16
+        },
+        {
+          "hex": "#654b34",
+          "weight": 0.0581,
+          "lightness": 0.4341,
+          "chroma": 0.0504,
+          "hue": 61.24
+        },
+        {
+          "hex": "#38291c",
+          "weight": 0.0372,
+          "lightness": 0.2946,
+          "chroma": 0.0318,
+          "hue": 59.18
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAUCBAYD/8QAIRAAAgICAgEFAAAAAAAAAAAAAQIAAwQRBSFBEhMiUWH/xAAXAQEBAQEAAAAAAAAAAAAAAAAAAQID/8QAGBEBAAMBAAAAAAAAAAAAAAAAAAERIRL/2gAMAwEAAhEDEQA/ANQBKObyK4toQjct3XLShZvET3Cvkr12dEeZybM6Muu6sOOtwhThV1VhR3CNXCrmXyC6+13X5i6oXNkr6AwH5NSUUqQQDI11VqPigElHWIU5DLWAynYhO2h9QipS4f/Z",
+      "files": [
+        {
+          "file": "bloom-2/bloom-2-full.jpg",
+          "bytes": 312444,
+          "width": 2700,
+          "height": 3600
+        },
+        {
+          "file": "bloom-2/bloom-2-320.avif",
+          "bytes": 6060,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "bloom-2/bloom-2-320.webp",
+          "bytes": 6382,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "bloom-2/bloom-2-320.jpg",
+          "bytes": 13416,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "bloom-2/bloom-2-640.avif",
+          "bytes": 11063,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "bloom-2/bloom-2-640.webp",
+          "bytes": 14468,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "bloom-2/bloom-2-640.jpg",
+          "bytes": 35590,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "bloom-2/bloom-2-960.avif",
+          "bytes": 15997,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "bloom-2/bloom-2-960.webp",
+          "bytes": 24218,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "bloom-2/bloom-2-960.jpg",
+          "bytes": 61576,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "bloom-2/bloom-2-1280.avif",
+          "bytes": 20980,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "bloom-2/bloom-2-1280.webp",
+          "bytes": 35498,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "bloom-2/bloom-2-1280.jpg",
+          "bytes": 90031,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "bloom-2/bloom-2-1920.avif",
+          "bytes": 31834,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "bloom-2/bloom-2-1920.webp",
+          "bytes": 62620,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "bloom-2/bloom-2-1920.jpg",
+          "bytes": 155831,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "bloom-2/bloom-2-2560.avif",
+          "bytes": 42517,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "bloom-2/bloom-2-2560.webp",
+          "bytes": 91020,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "bloom-2/bloom-2-2560.jpg",
+          "bytes": 235568,
+          "width": 2560,
+          "height": 3413
+        }
+      ],
+      "renderMs": 9149
+    },
+    {
+      "slug": "bloom-3",
+      "seriesId": "bloom",
+      "title": "Bloom no. 3",
+      "paletteIndex": 2,
+      "variant": 2,
+      "aspect": 0.75,
+      "seed": "bloom:2",
+      "width": 2700,
+      "height": 3600,
+      "aspectRatio": 0.75,
+      "palette": [
+        {
+          "hex": "#dbdac4",
+          "weight": 0.4336,
+          "lightness": 0.8827,
+          "chroma": 0.0296,
+          "hue": 103.43
+        },
+        {
+          "hex": "#bdcbb0",
+          "weight": 0.3457,
+          "lightness": 0.8229,
+          "chroma": 0.0393,
+          "hue": 129.98
+        },
+        {
+          "hex": "#738764",
+          "weight": 0.07075,
+          "lightness": 0.5977,
+          "chroma": 0.0559,
+          "hue": 131.84
+        },
+        {
+          "hex": "#576747",
+          "weight": 0.0625,
+          "lightness": 0.4921,
+          "chroma": 0.053,
+          "hue": 129.78
+        },
+        {
+          "hex": "#8ba78b",
+          "weight": 0.0534,
+          "lightness": 0.7002,
+          "chroma": 0.0509,
+          "hue": 145.29
+        },
+        {
+          "hex": "#293d2e",
+          "weight": 0.03405,
+          "lightness": 0.3386,
+          "chroma": 0.0371,
+          "hue": 150.82
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIEBQP/xAAfEAABBAIDAQEAAAAAAAAAAAABAAIDEQQxEhMhQTL/xAAWAQEBAQAAAAAAAAAAAAAAAAACAQP/xAAWEQEBAQAAAAAAAAAAAAAAAAAAARH/2gAMAwEAAhEDEQA/AN0ODHaUuf1ZbOrmA4FUyeR39WLDE+XMNA7Wei3MaJ0cDWk3QQusQLYwDsIUNBNMTk9RaeJG1XjwMibbdn6kIHG69Xdv5CoyGtCUoUJ//9k=",
+      "files": [
+        {
+          "file": "bloom-3/bloom-3-full.jpg",
+          "bytes": 304747,
+          "width": 2700,
+          "height": 3600
+        },
+        {
+          "file": "bloom-3/bloom-3-320.avif",
+          "bytes": 5897,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "bloom-3/bloom-3-320.webp",
+          "bytes": 6218,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "bloom-3/bloom-3-320.jpg",
+          "bytes": 13037,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "bloom-3/bloom-3-640.avif",
+          "bytes": 10888,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "bloom-3/bloom-3-640.webp",
+          "bytes": 13956,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "bloom-3/bloom-3-640.jpg",
+          "bytes": 34139,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "bloom-3/bloom-3-960.avif",
+          "bytes": 15753,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "bloom-3/bloom-3-960.webp",
+          "bytes": 23082,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "bloom-3/bloom-3-960.jpg",
+          "bytes": 59039,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "bloom-3/bloom-3-1280.avif",
+          "bytes": 20847,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "bloom-3/bloom-3-1280.webp",
+          "bytes": 33766,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "bloom-3/bloom-3-1280.jpg",
+          "bytes": 86602,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "bloom-3/bloom-3-1920.avif",
+          "bytes": 31041,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "bloom-3/bloom-3-1920.webp",
+          "bytes": 58528,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "bloom-3/bloom-3-1920.jpg",
+          "bytes": 148786,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "bloom-3/bloom-3-2560.avif",
+          "bytes": 41747,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "bloom-3/bloom-3-2560.webp",
+          "bytes": 85264,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "bloom-3/bloom-3-2560.jpg",
+          "bytes": 225738,
+          "width": 2560,
+          "height": 3413
+        }
+      ],
+      "renderMs": 8248
+    },
+    {
+      "slug": "bloom-4",
+      "seriesId": "bloom",
+      "title": "Bloom no. 4",
+      "paletteIndex": 3,
+      "variant": 3,
+      "aspect": 0.75,
+      "seed": "bloom:3",
+      "width": 2700,
+      "height": 3600,
+      "aspectRatio": 0.75,
+      "palette": [
+        {
+          "hex": "#efeae3",
+          "weight": 0.4949,
+          "lightness": 0.9391,
+          "chroma": 0.0112,
+          "hue": 77.09
+        },
+        {
+          "hex": "#e2dcda",
+          "weight": 0.21505,
+          "lightness": 0.8984,
+          "chroma": 0.0069,
+          "hue": 40.57
+        },
+        {
+          "hex": "#c5bbc2",
+          "weight": 0.10605,
+          "lightness": 0.8037,
+          "chroma": 0.0146,
+          "hue": 335.75
+        },
+        {
+          "hex": "#ac9dab",
+          "weight": 0.09285,
+          "lightness": 0.7141,
+          "chroma": 0.0262,
+          "hue": 327.03
+        },
+        {
+          "hex": "#826e7f",
+          "weight": 0.05775,
+          "lightness": 0.5635,
+          "chroma": 0.0348,
+          "hue": 331.91
+        },
+        {
+          "hex": "#47394a",
+          "weight": 0.0334,
+          "lightness": 0.3656,
+          "chroma": 0.0355,
+          "hue": 321.12
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAIDBQQG/8QAIBAAAgIBBAMBAAAAAAAAAAAAAAECAxEEBRIhMUFRIv/EABUBAQEAAAAAAAAAAAAAAAAAAAEA/8QAFREBAQAAAAAAAAAAAAAAAAAAABH/2gAMAwEAAhEDEQA/APULtEdRdKmKai3l4JWblXCX4WTsqshfWpdMCTrCb9gXwvgEmJdpFOXhottlipsdHbx7ZouKx4QldUFZyUVy+lSuAoAH/9k=",
+      "files": [
+        {
+          "file": "bloom-4/bloom-4-full.jpg",
+          "bytes": 250346,
+          "width": 2700,
+          "height": 3600
+        },
+        {
+          "file": "bloom-4/bloom-4-320.avif",
+          "bytes": 4889,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "bloom-4/bloom-4-320.webp",
+          "bytes": 5312,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "bloom-4/bloom-4-320.jpg",
+          "bytes": 10944,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "bloom-4/bloom-4-640.avif",
+          "bytes": 8754,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "bloom-4/bloom-4-640.webp",
+          "bytes": 11740,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "bloom-4/bloom-4-640.jpg",
+          "bytes": 28632,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "bloom-4/bloom-4-960.avif",
+          "bytes": 12282,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "bloom-4/bloom-4-960.webp",
+          "bytes": 19714,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "bloom-4/bloom-4-960.jpg",
+          "bytes": 49135,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "bloom-4/bloom-4-1280.avif",
+          "bytes": 16380,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "bloom-4/bloom-4-1280.webp",
+          "bytes": 29326,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "bloom-4/bloom-4-1280.jpg",
+          "bytes": 72061,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "bloom-4/bloom-4-1920.avif",
+          "bytes": 24422,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "bloom-4/bloom-4-1920.webp",
+          "bytes": 50600,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "bloom-4/bloom-4-1920.jpg",
+          "bytes": 125113,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "bloom-4/bloom-4-2560.avif",
+          "bytes": 32506,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "bloom-4/bloom-4-2560.webp",
+          "bytes": 76966,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "bloom-4/bloom-4-2560.jpg",
+          "bytes": 189732,
+          "width": 2560,
+          "height": 3413
+        }
+      ],
+      "renderMs": 8437
+    },
+    {
+      "slug": "drift-1",
+      "seriesId": "drift",
+      "title": "Drift no. 1",
+      "paletteIndex": 0,
+      "variant": 0,
+      "aspect": 0.75,
+      "seed": "drift:0",
+      "width": 2700,
+      "height": 3600,
+      "aspectRatio": 0.75,
+      "palette": [
+        {
+          "hex": "#0f1d2f",
+          "weight": 0.4796,
+          "lightness": 0.2274,
+          "chroma": 0.041,
+          "hue": 255.9
+        },
+        {
+          "hex": "#162c40",
+          "weight": 0.20885,
+          "lightness": 0.2862,
+          "chroma": 0.0466,
+          "hue": 248.07
+        },
+        {
+          "hex": "#2e4252",
+          "weight": 0.13635,
+          "lightness": 0.3675,
+          "chroma": 0.0375,
+          "hue": 243.29
+        },
+        {
+          "hex": "#4e5a63",
+          "weight": 0.09505,
+          "lightness": 0.46,
+          "chroma": 0.0209,
+          "hue": 239.37
+        },
+        {
+          "hex": "#6f7779",
+          "weight": 0.05665,
+          "lightness": 0.5638,
+          "chroma": 0.01,
+          "hue": 217.23
+        },
+        {
+          "hex": "#949c99",
+          "weight": 0.0235,
+          "lightness": 0.686,
+          "chroma": 0.0104,
+          "hue": 166.24
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAQBAwIFBv/EAB4QAAIDAAMAAwAAAAAAAAAAAAABAgMRBBIhEzFB/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQMA/8QAFhEBAQEAAAAAAAAAAAAAAAAAAAER/9oADAMBAAIRAxEAPwDlCUmW1U9xiPGSaKp6WUs8wC6ynrNoDBHHnGL9HPli3qeGsh9mevUFmmXDdlkXN/oCjb0BD//Z",
+      "files": [
+        {
+          "file": "drift-1/drift-1-full.jpg",
+          "bytes": 835363,
+          "width": 2700,
+          "height": 3600
+        },
+        {
+          "file": "drift-1/drift-1-320.avif",
+          "bytes": 12314,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "drift-1/drift-1-320.webp",
+          "bytes": 12388,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "drift-1/drift-1-320.jpg",
+          "bytes": 21000,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "drift-1/drift-1-640.avif",
+          "bytes": 30634,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "drift-1/drift-1-640.webp",
+          "bytes": 34028,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "drift-1/drift-1-640.jpg",
+          "bytes": 64413,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "drift-1/drift-1-960.avif",
+          "bytes": 54627,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "drift-1/drift-1-960.webp",
+          "bytes": 64850,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "drift-1/drift-1-960.jpg",
+          "bytes": 130404,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "drift-1/drift-1-1280.avif",
+          "bytes": 80074,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "drift-1/drift-1-1280.webp",
+          "bytes": 97836,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "drift-1/drift-1-1280.jpg",
+          "bytes": 211615,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "drift-1/drift-1-1920.avif",
+          "bytes": 131130,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "drift-1/drift-1-1920.webp",
+          "bytes": 178994,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "drift-1/drift-1-1920.jpg",
+          "bytes": 404196,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "drift-1/drift-1-2560.avif",
+          "bytes": 182903,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "drift-1/drift-1-2560.webp",
+          "bytes": 269456,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "drift-1/drift-1-2560.jpg",
+          "bytes": 631978,
+          "width": 2560,
+          "height": 3413
+        }
+      ],
+      "renderMs": 8802
+    },
+    {
+      "slug": "drift-2",
+      "seriesId": "drift",
+      "title": "Drift no. 2",
+      "paletteIndex": 1,
+      "variant": 1,
+      "aspect": 0.75,
+      "seed": "drift:1",
+      "width": 2700,
+      "height": 3600,
+      "aspectRatio": 0.75,
+      "palette": [
+        {
+          "hex": "#201811",
+          "weight": 0.43625,
+          "lightness": 0.2175,
+          "chroma": 0.0178,
+          "hue": 65.11
+        },
+        {
+          "hex": "#2c2115",
+          "weight": 0.24365,
+          "lightness": 0.258,
+          "chroma": 0.0267,
+          "hue": 70.46
+        },
+        {
+          "hex": "#3c2f1e",
+          "weight": 0.15295,
+          "lightness": 0.3155,
+          "chroma": 0.0344,
+          "hue": 75.47
+        },
+        {
+          "hex": "#51432c",
+          "weight": 0.0898,
+          "lightness": 0.392,
+          "chroma": 0.0403,
+          "hue": 80.89
+        },
+        {
+          "hex": "#6f6044",
+          "weight": 0.05615,
+          "lightness": 0.4961,
+          "chroma": 0.0462,
+          "hue": 83.93
+        },
+        {
+          "hex": "#978869",
+          "weight": 0.0212,
+          "lightness": 0.6324,
+          "chroma": 0.0481,
+          "hue": 86.38
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAEDAgQG/8QAHRAAAgIDAAMAAAAAAAAAAAAAAAECEQMSITFBYf/EABYBAQEBAAAAAAAAAAAAAAAAAAECAP/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/APKMEVWN14MNU6JUVAaUWAM64dil7HLB8RDE3uul5Ser6SUnx1QDAxf/2Q==",
+      "files": [
+        {
+          "file": "drift-2/drift-2-full.jpg",
+          "bytes": 751534,
+          "width": 2700,
+          "height": 3600
+        },
+        {
+          "file": "drift-2/drift-2-320.avif",
+          "bytes": 7740,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "drift-2/drift-2-320.webp",
+          "bytes": 8954,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "drift-2/drift-2-320.jpg",
+          "bytes": 16142,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "drift-2/drift-2-640.avif",
+          "bytes": 19313,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "drift-2/drift-2-640.webp",
+          "bytes": 24680,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "drift-2/drift-2-640.jpg",
+          "bytes": 51417,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "drift-2/drift-2-960.avif",
+          "bytes": 37798,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "drift-2/drift-2-960.webp",
+          "bytes": 49744,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "drift-2/drift-2-960.jpg",
+          "bytes": 112057,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "drift-2/drift-2-1280.avif",
+          "bytes": 59153,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "drift-2/drift-2-1280.webp",
+          "bytes": 81358,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "drift-2/drift-2-1280.jpg",
+          "bytes": 189527,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "drift-2/drift-2-1920.avif",
+          "bytes": 103844,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "drift-2/drift-2-1920.webp",
+          "bytes": 156140,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "drift-2/drift-2-1920.jpg",
+          "bytes": 365672,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "drift-2/drift-2-2560.avif",
+          "bytes": 148582,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "drift-2/drift-2-2560.webp",
+          "bytes": 243182,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "drift-2/drift-2-2560.jpg",
+          "bytes": 568207,
+          "width": 2560,
+          "height": 3413
+        }
+      ],
+      "renderMs": 8310
+    },
+    {
+      "slug": "drift-3",
+      "seriesId": "drift",
+      "title": "Drift no. 3",
+      "paletteIndex": 2,
+      "variant": 2,
+      "aspect": 0.75,
+      "seed": "drift:2",
+      "width": 2700,
+      "height": 3600,
+      "aspectRatio": 0.75,
+      "palette": [
+        {
+          "hex": "#101e16",
+          "weight": 0.32315,
+          "lightness": 0.2197,
+          "chroma": 0.0255,
+          "hue": 156.31
+        },
+        {
+          "hex": "#12251a",
+          "weight": 0.3026,
+          "lightness": 0.2444,
+          "chroma": 0.0335,
+          "hue": 156.14
+        },
+        {
+          "hex": "#172e20",
+          "weight": 0.2005,
+          "lightness": 0.2786,
+          "chroma": 0.0399,
+          "hue": 155.33
+        },
+        {
+          "hex": "#243e2c",
+          "weight": 0.0992,
+          "lightness": 0.3373,
+          "chroma": 0.045,
+          "hue": 153.51
+        },
+        {
+          "hex": "#3f5843",
+          "weight": 0.0535,
+          "lightness": 0.4341,
+          "chroma": 0.0462,
+          "hue": 148.11
+        },
+        {
+          "hex": "#6b866f",
+          "weight": 0.02105,
+          "lightness": 0.5914,
+          "chroma": 0.0457,
+          "hue": 148.56
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAECAwQG/8QAHRAAAgICAwEAAAAAAAAAAAAAAAECEQMhBBIxUf/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oADAMBAAIRAxEAPwDyhKCJSIwaBosVqwEqlG+GH1aKRR1cdLqwIio16DPLqboEH//Z",
+      "files": [
+        {
+          "file": "drift-3/drift-3-full.jpg",
+          "bytes": 669835,
+          "width": 2700,
+          "height": 3600
+        },
+        {
+          "file": "drift-3/drift-3-320.avif",
+          "bytes": 4933,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "drift-3/drift-3-320.webp",
+          "bytes": 5258,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "drift-3/drift-3-320.jpg",
+          "bytes": 11545,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "drift-3/drift-3-640.avif",
+          "bytes": 12243,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "drift-3/drift-3-640.webp",
+          "bytes": 14754,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "drift-3/drift-3-640.jpg",
+          "bytes": 38021,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "drift-3/drift-3-960.avif",
+          "bytes": 24303,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "drift-3/drift-3-960.webp",
+          "bytes": 30674,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "drift-3/drift-3-960.jpg",
+          "bytes": 88603,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "drift-3/drift-3-1280.avif",
+          "bytes": 40018,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "drift-3/drift-3-1280.webp",
+          "bytes": 53632,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "drift-3/drift-3-1280.jpg",
+          "bytes": 156666,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "drift-3/drift-3-1920.avif",
+          "bytes": 75934,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "drift-3/drift-3-1920.webp",
+          "bytes": 109482,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "drift-3/drift-3-1920.jpg",
+          "bytes": 314578,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "drift-3/drift-3-2560.avif",
+          "bytes": 114539,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "drift-3/drift-3-2560.webp",
+          "bytes": 177472,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "drift-3/drift-3-2560.jpg",
+          "bytes": 500102,
+          "width": 2560,
+          "height": 3413
+        }
+      ],
+      "renderMs": 8299
+    },
+    {
+      "slug": "drift-4",
+      "seriesId": "drift",
+      "title": "Drift no. 4",
+      "paletteIndex": 3,
+      "variant": 3,
+      "aspect": 0.75,
+      "seed": "drift:3",
+      "width": 2700,
+      "height": 3600,
+      "aspectRatio": 0.75,
+      "palette": [
+        {
+          "hex": "#eee8d8",
+          "weight": 0.5193,
+          "lightness": 0.9304,
+          "chroma": 0.0218,
+          "hue": 88.65
+        },
+        {
+          "hex": "#e6ddc7",
+          "weight": 0.30115,
+          "lightness": 0.8981,
+          "chroma": 0.0311,
+          "hue": 87.76
+        },
+        {
+          "hex": "#d7c7a5",
+          "weight": 0.0799,
+          "lightness": 0.8338,
+          "chroma": 0.0483,
+          "hue": 85.07
+        },
+        {
+          "hex": "#bba37b",
+          "weight": 0.04575,
+          "lightness": 0.7261,
+          "chroma": 0.0611,
+          "hue": 79.61
+        },
+        {
+          "hex": "#95764f",
+          "weight": 0.03695,
+          "lightness": 0.5875,
+          "chroma": 0.0668,
+          "hue": 71.89
+        },
+        {
+          "hex": "#5d432a",
+          "weight": 0.01695,
+          "lightness": 0.4054,
+          "chroma": 0.0529,
+          "hue": 64.06
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAQBAgMG/8QAHRAAAgIDAQEBAAAAAAAAAAAAAAECEQMSMSEyYf/EABcBAAMBAAAAAAAAAAAAAAAAAAABAgP/xAAWEQEBAQAAAAAAAAAAAAAAAAAAEUH/2gAMAwEAAhEDEQA/AOpSLURaj1hvGuozUNQKvPBPqAAwz7y54KrFNy9m3+D0/kjElVk6ZdYJgNWA4K//2Q==",
+      "files": [
+        {
+          "file": "drift-4/drift-4-full.jpg",
+          "bytes": 957174,
+          "width": 2700,
+          "height": 3600
+        },
+        {
+          "file": "drift-4/drift-4-320.avif",
+          "bytes": 8012,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "drift-4/drift-4-320.webp",
+          "bytes": 9412,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "drift-4/drift-4-320.jpg",
+          "bytes": 17049,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "drift-4/drift-4-640.avif",
+          "bytes": 22263,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "drift-4/drift-4-640.webp",
+          "bytes": 28550,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "drift-4/drift-4-640.jpg",
+          "bytes": 59829,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "drift-4/drift-4-960.avif",
+          "bytes": 47860,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "drift-4/drift-4-960.webp",
+          "bytes": 62678,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "drift-4/drift-4-960.jpg",
+          "bytes": 139094,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "drift-4/drift-4-1280.avif",
+          "bytes": 81999,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "drift-4/drift-4-1280.webp",
+          "bytes": 106354,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "drift-4/drift-4-1280.jpg",
+          "bytes": 236202,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "drift-4/drift-4-1920.avif",
+          "bytes": 149567,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "drift-4/drift-4-1920.webp",
+          "bytes": 202868,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "drift-4/drift-4-1920.jpg",
+          "bytes": 465146,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "drift-4/drift-4-2560.avif",
+          "bytes": 213027,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "drift-4/drift-4-2560.webp",
+          "bytes": 322050,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "drift-4/drift-4-2560.jpg",
+          "bytes": 729044,
+          "width": 2560,
+          "height": 3413
+        }
+      ],
+      "renderMs": 9756
+    },
+    {
+      "slug": "jali-1",
+      "seriesId": "jali",
+      "title": "Jali no. 1",
+      "paletteIndex": 0,
+      "variant": 0,
+      "aspect": 0.75,
+      "seed": "jali:0",
+      "width": 2700,
+      "height": 3600,
+      "aspectRatio": 0.75,
+      "palette": [
+        {
+          "hex": "#220f0c",
+          "weight": 0.51155,
+          "lightness": 0.1959,
+          "chroma": 0.0338,
+          "hue": 28.09
+        },
+        {
+          "hex": "#401f0d",
+          "weight": 0.1358,
+          "lightness": 0.2794,
+          "chroma": 0.0583,
+          "hue": 47.05
+        },
+        {
+          "hex": "#985624",
+          "weight": 0.12,
+          "lightness": 0.5208,
+          "chroma": 0.1077,
+          "hue": 54.14
+        },
+        {
+          "hex": "#683614",
+          "weight": 0.11475,
+          "lightness": 0.3912,
+          "chroma": 0.0852,
+          "hue": 51.11
+        },
+        {
+          "hex": "#c6903f",
+          "weight": 0.06055,
+          "lightness": 0.6915,
+          "chroma": 0.1168,
+          "hue": 74.76
+        },
+        {
+          "hex": "#ead5a5",
+          "weight": 0.05735,
+          "lightness": 0.8794,
+          "chroma": 0.0665,
+          "hue": 87.25
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAUGAQT/xAAdEAACAwADAQEAAAAAAAAAAAABAgADEQUSIQQy/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQMC/8QAGhEAAwADAQAAAAAAAAAAAAAAAAECAxETEv/aAAwDAQACEQMRAD8AkpuTa17OBG9fHq1QIHsnVJFpnYmyEfni+uA1k+Qk+qNeBP8AInd/0BH/AMWMOrWrokwpIPhydtbMFBBOxySEUVjckteIVU4M2EkLLHLesYTHNsdo/9k=",
+      "files": [
+        {
+          "file": "jali-1/jali-1-full.jpg",
+          "bytes": 720639,
+          "width": 2700,
+          "height": 3600
+        },
+        {
+          "file": "jali-1/jali-1-320.avif",
+          "bytes": 9215,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "jali-1/jali-1-320.webp",
+          "bytes": 10408,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "jali-1/jali-1-320.jpg",
+          "bytes": 19246,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "jali-1/jali-1-640.avif",
+          "bytes": 25543,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "jali-1/jali-1-640.webp",
+          "bytes": 29254,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "jali-1/jali-1-640.jpg",
+          "bytes": 60473,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "jali-1/jali-1-960.avif",
+          "bytes": 45245,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "jali-1/jali-1-960.webp",
+          "bytes": 54744,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "jali-1/jali-1-960.jpg",
+          "bytes": 119358,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "jali-1/jali-1-1280.avif",
+          "bytes": 65658,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "jali-1/jali-1-1280.webp",
+          "bytes": 82124,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "jali-1/jali-1-1280.jpg",
+          "bytes": 190090,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "jali-1/jali-1-1920.avif",
+          "bytes": 107663,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "jali-1/jali-1-1920.webp",
+          "bytes": 147410,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "jali-1/jali-1-1920.jpg",
+          "bytes": 356211,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "jali-1/jali-1-2560.avif",
+          "bytes": 151409,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "jali-1/jali-1-2560.webp",
+          "bytes": 225234,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "jali-1/jali-1-2560.jpg",
+          "bytes": 546487,
+          "width": 2560,
+          "height": 3413
+        }
+      ],
+      "renderMs": 12721
+    },
+    {
+      "slug": "jali-2",
+      "seriesId": "jali",
+      "title": "Jali no. 2",
+      "paletteIndex": 1,
+      "variant": 1,
+      "aspect": 0.75,
+      "seed": "jali:1",
+      "width": 2700,
+      "height": 3600,
+      "aspectRatio": 0.75,
+      "palette": [
+        {
+          "hex": "#13201f",
+          "weight": 0.4502,
+          "lightness": 0.231,
+          "chroma": 0.0186,
+          "hue": 189.89
+        },
+        {
+          "hex": "#283b37",
+          "weight": 0.21865,
+          "lightness": 0.3351,
+          "chroma": 0.0251,
+          "hue": 180.71
+        },
+        {
+          "hex": "#4d6861",
+          "weight": 0.10025,
+          "lightness": 0.4921,
+          "chroma": 0.0337,
+          "hue": 177.82
+        },
+        {
+          "hex": "#76958d",
+          "weight": 0.08385,
+          "lightness": 0.6438,
+          "chroma": 0.0373,
+          "hue": 177.7
+        },
+        {
+          "hex": "#a2beb6",
+          "weight": 0.0803,
+          "lightness": 0.7774,
+          "chroma": 0.0323,
+          "hue": 177.91
+        },
+        {
+          "hex": "#ceddd8",
+          "weight": 0.06675,
+          "lightness": 0.8855,
+          "chroma": 0.0177,
+          "hue": 172.02
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAwb/xAAeEAACAgIDAQEAAAAAAAAAAAABAgADESEEBRIxFP/EABYBAQEBAAAAAAAAAAAAAAAAAAEAA//EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oADAMBAAIRAxEAPwDnLamWwhwfUz8GdRfwg99oAGpMfgswzWuYs6kEbhGLKGDkEQkVa7si/KYfDCntEp9pYNGRr2P6GOdzB2JzkwUPXclbLGYHUIgvyEVH/9k=",
+      "files": [
+        {
+          "file": "jali-2/jali-2-full.jpg",
+          "bytes": 794897,
+          "width": 2700,
+          "height": 3600
+        },
+        {
+          "file": "jali-2/jali-2-320.avif",
+          "bytes": 14410,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "jali-2/jali-2-320.webp",
+          "bytes": 14774,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "jali-2/jali-2-320.jpg",
+          "bytes": 23901,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "jali-2/jali-2-640.avif",
+          "bytes": 36177,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "jali-2/jali-2-640.webp",
+          "bytes": 39790,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "jali-2/jali-2-640.jpg",
+          "bytes": 73179,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "jali-2/jali-2-960.avif",
+          "bytes": 61801,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "jali-2/jali-2-960.webp",
+          "bytes": 72142,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "jali-2/jali-2-960.jpg",
+          "bytes": 141578,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "jali-2/jali-2-1280.avif",
+          "bytes": 87003,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "jali-2/jali-2-1280.webp",
+          "bytes": 106780,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "jali-2/jali-2-1280.jpg",
+          "bytes": 222884,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "jali-2/jali-2-1920.avif",
+          "bytes": 138839,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "jali-2/jali-2-1920.webp",
+          "bytes": 184384,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "jali-2/jali-2-1920.jpg",
+          "bytes": 408062,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "jali-2/jali-2-2560.avif",
+          "bytes": 192821,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "jali-2/jali-2-2560.webp",
+          "bytes": 270470,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "jali-2/jali-2-2560.jpg",
+          "bytes": 615477,
+          "width": 2560,
+          "height": 3413
+        }
+      ],
+      "renderMs": 13576
+    },
+    {
+      "slug": "jali-3",
+      "seriesId": "jali",
+      "title": "Jali no. 3",
+      "paletteIndex": 2,
+      "variant": 2,
+      "aspect": 0.75,
+      "seed": "jali:2",
+      "width": 2700,
+      "height": 3600,
+      "aspectRatio": 0.75,
+      "palette": [
+        {
+          "hex": "#0f0a0d",
+          "weight": 0.4461,
+          "lightness": 0.1519,
+          "chroma": 0.0123,
+          "hue": 342.26
+        },
+        {
+          "hex": "#250b0e",
+          "weight": 0.19805,
+          "lightness": 0.192,
+          "chroma": 0.0442,
+          "hue": 13.05
+        },
+        {
+          "hex": "#441710",
+          "weight": 0.11835,
+          "lightness": 0.2751,
+          "chroma": 0.0719,
+          "hue": 31.57
+        },
+        {
+          "hex": "#be6614",
+          "weight": 0.1071,
+          "lightness": 0.6012,
+          "chroma": 0.1408,
+          "hue": 55.59
+        },
+        {
+          "hex": "#82360f",
+          "weight": 0.09545,
+          "lightness": 0.4318,
+          "chroma": 0.1152,
+          "hue": 44.07
+        },
+        {
+          "hex": "#e8cd8b",
+          "weight": 0.03495,
+          "lightness": 0.8553,
+          "chroma": 0.0888,
+          "hue": 87.9
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAUBAwIEBv/EAB8QAAEEAgIDAAAAAAAAAAAAAAEAAgMRBBIhMQUTIv/EABUBAQEAAAAAAAAAAAAAAAAAAAMC/8QAGhEAAgMBAQAAAAAAAAAAAAAAAAEDESECE//aAAwDAQACEQMRAD8A5BoJKyAq1MDdncq8Q2KHKh9aKucKmxOeLCE1hw3eptEIQuZWOohRCRYtOPG48ORLqX6ikjb2t3EcWy/JI4SyLLQMbvBq+WKJxZv0hJ5nEyGyhB4p6P6Uf//Z",
+      "files": [
+        {
+          "file": "jali-3/jali-3-full.jpg",
+          "bytes": 660665,
+          "width": 2700,
+          "height": 3600
+        },
+        {
+          "file": "jali-3/jali-3-320.avif",
+          "bytes": 11322,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "jali-3/jali-3-320.webp",
+          "bytes": 12658,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "jali-3/jali-3-320.jpg",
+          "bytes": 23304,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "jali-3/jali-3-640.avif",
+          "bytes": 26830,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "jali-3/jali-3-640.webp",
+          "bytes": 32270,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "jali-3/jali-3-640.jpg",
+          "bytes": 63943,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "jali-3/jali-3-960.avif",
+          "bytes": 43851,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "jali-3/jali-3-960.webp",
+          "bytes": 56186,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "jali-3/jali-3-960.jpg",
+          "bytes": 117534,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "jali-3/jali-3-1280.avif",
+          "bytes": 61766,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "jali-3/jali-3-1280.webp",
+          "bytes": 82928,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "jali-3/jali-3-1280.jpg",
+          "bytes": 181492,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "jali-3/jali-3-1920.avif",
+          "bytes": 98823,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "jali-3/jali-3-1920.webp",
+          "bytes": 143182,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "jali-3/jali-3-1920.jpg",
+          "bytes": 330956,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "jali-3/jali-3-2560.avif",
+          "bytes": 143468,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "jali-3/jali-3-2560.webp",
+          "bytes": 214724,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "jali-3/jali-3-2560.jpg",
+          "bytes": 504367,
+          "width": 2560,
+          "height": 3413
+        }
+      ],
+      "renderMs": 11736
+    },
+    {
+      "slug": "jali-4",
+      "seriesId": "jali",
+      "title": "Jali no. 4",
+      "paletteIndex": 3,
+      "variant": 3,
+      "aspect": 0.75,
+      "seed": "jali:3",
+      "width": 2700,
+      "height": 3600,
+      "aspectRatio": 0.75,
+      "palette": [
+        {
+          "hex": "#acb5a6",
+          "weight": 0.28815,
+          "lightness": 0.7616,
+          "chroma": 0.0239,
+          "hue": 132.35
+        },
+        {
+          "hex": "#ccd1c5",
+          "weight": 0.25145,
+          "lightness": 0.853,
+          "chroma": 0.017,
+          "hue": 124.15
+        },
+        {
+          "hex": "#0b1416",
+          "weight": 0.1656,
+          "lightness": 0.1853,
+          "chroma": 0.0142,
+          "hue": 212.17
+        },
+        {
+          "hex": "#7e8f7f",
+          "weight": 0.1116,
+          "lightness": 0.6322,
+          "chroma": 0.0315,
+          "hue": 146.63
+        },
+        {
+          "hex": "#243331",
+          "weight": 0.1055,
+          "lightness": 0.3073,
+          "chroma": 0.0211,
+          "hue": 184.34
+        },
+        {
+          "hex": "#506259",
+          "weight": 0.0777,
+          "lightness": 0.478,
+          "chroma": 0.026,
+          "hue": 163.6
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAMFBgEE/8QAIBAAAQUAAgIDAAAAAAAAAAAAAQACAwQREiEFIlFhcf/EABUBAQEAAAAAAAAAAAAAAAAAAAEC/8QAFREBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhEDEQA/AOeErSMrlshw6p7lV4LXtJdimoSxSs1h3Akj5OfoDx+0JiKtJI6EFwOovRG08eziILO0fIOqVS5nelXUdqWaNuNGELKxd1B+q8oucJmgE5xTRFsyPG9kohJ+UQX/2Q==",
+      "files": [
+        {
+          "file": "jali-4/jali-4-full.jpg",
+          "bytes": 1018673,
+          "width": 2700,
+          "height": 3600
+        },
+        {
+          "file": "jali-4/jali-4-320.avif",
+          "bytes": 18421,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "jali-4/jali-4-320.webp",
+          "bytes": 20096,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "jali-4/jali-4-320.jpg",
+          "bytes": 29064,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "jali-4/jali-4-640.avif",
+          "bytes": 55484,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "jali-4/jali-4-640.webp",
+          "bytes": 60836,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "jali-4/jali-4-640.jpg",
+          "bytes": 93911,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "jali-4/jali-4-960.avif",
+          "bytes": 95512,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "jali-4/jali-4-960.webp",
+          "bytes": 114982,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "jali-4/jali-4-960.jpg",
+          "bytes": 185849,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "jali-4/jali-4-1280.avif",
+          "bytes": 135011,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "jali-4/jali-4-1280.webp",
+          "bytes": 164774,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "jali-4/jali-4-1280.jpg",
+          "bytes": 293182,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "jali-4/jali-4-1920.avif",
+          "bytes": 208010,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "jali-4/jali-4-1920.webp",
+          "bytes": 279926,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "jali-4/jali-4-1920.jpg",
+          "bytes": 529823,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "jali-4/jali-4-2560.avif",
+          "bytes": 282847,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "jali-4/jali-4-2560.webp",
+          "bytes": 410848,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "jali-4/jali-4-2560.jpg",
+          "bytes": 794039,
+          "width": 2560,
+          "height": 3413
+        }
+      ],
+      "renderMs": 12428
+    },
+    {
+      "slug": "strata-1",
+      "seriesId": "strata",
+      "title": "Strata no. 1",
+      "paletteIndex": 0,
+      "variant": 0,
+      "aspect": 1.32,
+      "seed": "strata:0",
+      "width": 3600,
+      "height": 2727,
+      "aspectRatio": 1.320132,
+      "palette": [
+        {
+          "hex": "#d0ba8a",
+          "weight": 0.278199241365542,
+          "lightness": 0.7951,
+          "chroma": 0.0686,
+          "hue": 86.44
+        },
+        {
+          "hex": "#2a1c0e",
+          "weight": 0.2282890796566181,
+          "lightness": 0.2397,
+          "chroma": 0.033,
+          "hue": 61.97
+        },
+        {
+          "hex": "#ac9065",
+          "weight": 0.13790177680175683,
+          "lightness": 0.6684,
+          "chroma": 0.0673,
+          "hue": 77.11
+        },
+        {
+          "hex": "#71593e",
+          "weight": 0.13291076063086443,
+          "lightness": 0.4811,
+          "chroma": 0.0507,
+          "hue": 69.41
+        },
+        {
+          "hex": "#ded6c2",
+          "weight": 0.12727091235775603,
+          "lightness": 0.8759,
+          "chroma": 0.0279,
+          "hue": 88.16
+        },
+        {
+          "hex": "#846b4c",
+          "weight": 0.09542822918746256,
+          "lightness": 0.5439,
+          "chroma": 0.0549,
+          "hue": 71.68
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAPABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAIGBf/EACAQAAEEAQQDAAAAAAAAAAAAAAEAAgMRFAQSIXFBQlP/xAAVAQEBAAAAAAAAAAAAAAAAAAAAA//EABcRAQEBAQAAAAAAAAAAAAAAAAABESH/2gAMAwEAAhEDEQA/ANVskjRw8HtLu1B9wFLZZAsyPS58gqpX9KGVXipqfzIhTWbN9nITKP/Z",
+      "files": [
+        {
+          "file": "strata-1/strata-1-full.jpg",
+          "bytes": 656698,
+          "width": 3600,
+          "height": 2727
+        },
+        {
+          "file": "strata-1/strata-1-320.avif",
+          "bytes": 3596,
+          "width": 320,
+          "height": 242
+        },
+        {
+          "file": "strata-1/strata-1-320.webp",
+          "bytes": 4674,
+          "width": 320,
+          "height": 242
+        },
+        {
+          "file": "strata-1/strata-1-320.jpg",
+          "bytes": 9501,
+          "width": 320,
+          "height": 242
+        },
+        {
+          "file": "strata-1/strata-1-640.avif",
+          "bytes": 7931,
+          "width": 640,
+          "height": 485
+        },
+        {
+          "file": "strata-1/strata-1-640.webp",
+          "bytes": 11740,
+          "width": 640,
+          "height": 485
+        },
+        {
+          "file": "strata-1/strata-1-640.jpg",
+          "bytes": 26653,
+          "width": 640,
+          "height": 485
+        },
+        {
+          "file": "strata-1/strata-1-960.avif",
+          "bytes": 14187,
+          "width": 960,
+          "height": 727
+        },
+        {
+          "file": "strata-1/strata-1-960.webp",
+          "bytes": 21550,
+          "width": 960,
+          "height": 727
+        },
+        {
+          "file": "strata-1/strata-1-960.jpg",
+          "bytes": 52624,
+          "width": 960,
+          "height": 727
+        },
+        {
+          "file": "strata-1/strata-1-1280.avif",
+          "bytes": 22699,
+          "width": 1280,
+          "height": 970
+        },
+        {
+          "file": "strata-1/strata-1-1280.webp",
+          "bytes": 34838,
+          "width": 1280,
+          "height": 970
+        },
+        {
+          "file": "strata-1/strata-1-1280.jpg",
+          "bytes": 87233,
+          "width": 1280,
+          "height": 970
+        },
+        {
+          "file": "strata-1/strata-1-1920.avif",
+          "bytes": 43094,
+          "width": 1920,
+          "height": 1454
+        },
+        {
+          "file": "strata-1/strata-1-1920.webp",
+          "bytes": 67022,
+          "width": 1920,
+          "height": 1454
+        },
+        {
+          "file": "strata-1/strata-1-1920.jpg",
+          "bytes": 172724,
+          "width": 1920,
+          "height": 1454
+        },
+        {
+          "file": "strata-1/strata-1-2560.avif",
+          "bytes": 65693,
+          "width": 2560,
+          "height": 1939
+        },
+        {
+          "file": "strata-1/strata-1-2560.webp",
+          "bytes": 109060,
+          "width": 2560,
+          "height": 1939
+        },
+        {
+          "file": "strata-1/strata-1-2560.jpg",
+          "bytes": 280499,
+          "width": 2560,
+          "height": 1939
+        }
+      ],
+      "renderMs": 7541
+    },
+    {
+      "slug": "strata-2",
+      "seriesId": "strata",
+      "title": "Strata no. 2",
+      "paletteIndex": 1,
+      "variant": 1,
+      "aspect": 1.32,
+      "seed": "strata:1",
+      "width": 3600,
+      "height": 2727,
+      "aspectRatio": 1.320132,
+      "palette": [
+        {
+          "hex": "#556865",
+          "weight": 0.42942703134358157,
+          "lightness": 0.4999,
+          "chroma": 0.0226,
+          "hue": 184.42
+        },
+        {
+          "hex": "#6a7c77",
+          "weight": 0.21715911359552806,
+          "lightness": 0.5707,
+          "chroma": 0.0225,
+          "hue": 178.03
+        },
+        {
+          "hex": "#485654",
+          "weight": 0.1459373128368936,
+          "lightness": 0.4405,
+          "chroma": 0.0179,
+          "hue": 187
+        },
+        {
+          "hex": "#d4d5cd",
+          "weight": 0.10660810541026153,
+          "lightness": 0.8705,
+          "chroma": 0.0109,
+          "hue": 112.38
+        },
+        {
+          "hex": "#b2b8af",
+          "weight": 0.06628069474945099,
+          "lightness": 0.7748,
+          "chroma": 0.0141,
+          "hue": 131.81
+        },
+        {
+          "hex": "#272c2b",
+          "weight": 0.03458774206428429,
+          "lightness": 0.2871,
+          "chroma": 0.0068,
+          "hue": 193.3
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAPABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAEEAgX/xAAeEAACAgEFAQAAAAAAAAAAAAAAAQIRAwQSITNRkf/EABUBAQEAAAAAAAAAAAAAAAAAAAAC/8QAFREBAQAAAAAAAAAAAAAAAAAAABH/2gAMAwEAAhEDEQA/AHj17Ua2UaWuviSf05yn6O75ERVjzxvrAh3v0AV//9k=",
+      "files": [
+        {
+          "file": "strata-2/strata-2-full.jpg",
+          "bytes": 758388,
+          "width": 3600,
+          "height": 2727
+        },
+        {
+          "file": "strata-2/strata-2-320.avif",
+          "bytes": 2548,
+          "width": 320,
+          "height": 242
+        },
+        {
+          "file": "strata-2/strata-2-320.webp",
+          "bytes": 3594,
+          "width": 320,
+          "height": 242
+        },
+        {
+          "file": "strata-2/strata-2-320.jpg",
+          "bytes": 7575,
+          "width": 320,
+          "height": 242
+        },
+        {
+          "file": "strata-2/strata-2-640.avif",
+          "bytes": 6525,
+          "width": 640,
+          "height": 485
+        },
+        {
+          "file": "strata-2/strata-2-640.webp",
+          "bytes": 10292,
+          "width": 640,
+          "height": 485
+        },
+        {
+          "file": "strata-2/strata-2-640.jpg",
+          "bytes": 24178,
+          "width": 640,
+          "height": 485
+        },
+        {
+          "file": "strata-2/strata-2-960.avif",
+          "bytes": 13663,
+          "width": 960,
+          "height": 727
+        },
+        {
+          "file": "strata-2/strata-2-960.webp",
+          "bytes": 21248,
+          "width": 960,
+          "height": 727
+        },
+        {
+          "file": "strata-2/strata-2-960.jpg",
+          "bytes": 51539,
+          "width": 960,
+          "height": 727
+        },
+        {
+          "file": "strata-2/strata-2-1280.avif",
+          "bytes": 22951,
+          "width": 1280,
+          "height": 970
+        },
+        {
+          "file": "strata-2/strata-2-1280.webp",
+          "bytes": 35472,
+          "width": 1280,
+          "height": 970
+        },
+        {
+          "file": "strata-2/strata-2-1280.jpg",
+          "bytes": 87732,
+          "width": 1280,
+          "height": 970
+        },
+        {
+          "file": "strata-2/strata-2-1920.avif",
+          "bytes": 43421,
+          "width": 1920,
+          "height": 1454
+        },
+        {
+          "file": "strata-2/strata-2-1920.webp",
+          "bytes": 71524,
+          "width": 1920,
+          "height": 1454
+        },
+        {
+          "file": "strata-2/strata-2-1920.jpg",
+          "bytes": 179052,
+          "width": 1920,
+          "height": 1454
+        },
+        {
+          "file": "strata-2/strata-2-2560.avif",
+          "bytes": 68993,
+          "width": 2560,
+          "height": 1939
+        },
+        {
+          "file": "strata-2/strata-2-2560.webp",
+          "bytes": 118158,
+          "width": 2560,
+          "height": 1939
+        },
+        {
+          "file": "strata-2/strata-2-2560.jpg",
+          "bytes": 301990,
+          "width": 2560,
+          "height": 1939
+        }
+      ],
+      "renderMs": 8912
+    },
+    {
+      "slug": "strata-3",
+      "seriesId": "strata",
+      "title": "Strata no. 3",
+      "paletteIndex": 2,
+      "variant": 2,
+      "aspect": 1.32,
+      "seed": "strata:2",
+      "width": 3600,
+      "height": 2727,
+      "aspectRatio": 1.320132,
+      "palette": [
+        {
+          "hex": "#dcd8ce",
+          "weight": 0.4040726691954482,
+          "lightness": 0.8837,
+          "chroma": 0.0141,
+          "hue": 88.23
+        },
+        {
+          "hex": "#cfcabf",
+          "weight": 0.22050309443002594,
+          "lightness": 0.8402,
+          "chroma": 0.0163,
+          "hue": 86.7
+        },
+        {
+          "hex": "#544c40",
+          "weight": 0.16041125973248152,
+          "lightness": 0.4209,
+          "chroma": 0.0223,
+          "hue": 76.46
+        },
+        {
+          "hex": "#241d15",
+          "weight": 0.09597724096626073,
+          "lightness": 0.2375,
+          "chroma": 0.0181,
+          "hue": 72.51
+        },
+        {
+          "hex": "#a79881",
+          "weight": 0.06054102615292473,
+          "lightness": 0.6874,
+          "chroma": 0.0378,
+          "hue": 79.73
+        },
+        {
+          "hex": "#726654",
+          "weight": 0.05849470952285885,
+          "lightness": 0.5166,
+          "chroma": 0.0315,
+          "hue": 76.62
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAPABQDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAUCBAb/xAAgEAACAQMEAwAAAAAAAAAAAAABAgADBBEFBiEiEjEz/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAL/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwB6LlB7BkjcLjhTMsut3APIBlmlrtTHZRIUdNc9vm0IjbcTA48IQP/Z",
+      "files": [
+        {
+          "file": "strata-3/strata-3-full.jpg",
+          "bytes": 648630,
+          "width": 3600,
+          "height": 2727
+        },
+        {
+          "file": "strata-3/strata-3-320.avif",
+          "bytes": 3193,
+          "width": 320,
+          "height": 242
+        },
+        {
+          "file": "strata-3/strata-3-320.webp",
+          "bytes": 4168,
+          "width": 320,
+          "height": 242
+        },
+        {
+          "file": "strata-3/strata-3-320.jpg",
+          "bytes": 8838,
+          "width": 320,
+          "height": 242
+        },
+        {
+          "file": "strata-3/strata-3-640.avif",
+          "bytes": 7856,
+          "width": 640,
+          "height": 485
+        },
+        {
+          "file": "strata-3/strata-3-640.webp",
+          "bytes": 11192,
+          "width": 640,
+          "height": 485
+        },
+        {
+          "file": "strata-3/strata-3-640.jpg",
+          "bytes": 26529,
+          "width": 640,
+          "height": 485
+        },
+        {
+          "file": "strata-3/strata-3-960.avif",
+          "bytes": 14577,
+          "width": 960,
+          "height": 727
+        },
+        {
+          "file": "strata-3/strata-3-960.webp",
+          "bytes": 21718,
+          "width": 960,
+          "height": 727
+        },
+        {
+          "file": "strata-3/strata-3-960.jpg",
+          "bytes": 52208,
+          "width": 960,
+          "height": 727
+        },
+        {
+          "file": "strata-3/strata-3-1280.avif",
+          "bytes": 22668,
+          "width": 1280,
+          "height": 970
+        },
+        {
+          "file": "strata-3/strata-3-1280.webp",
+          "bytes": 34334,
+          "width": 1280,
+          "height": 970
+        },
+        {
+          "file": "strata-3/strata-3-1280.jpg",
+          "bytes": 84056,
+          "width": 1280,
+          "height": 970
+        },
+        {
+          "file": "strata-3/strata-3-1920.avif",
+          "bytes": 40807,
+          "width": 1920,
+          "height": 1454
+        },
+        {
+          "file": "strata-3/strata-3-1920.webp",
+          "bytes": 65088,
+          "width": 1920,
+          "height": 1454
+        },
+        {
+          "file": "strata-3/strata-3-1920.jpg",
+          "bytes": 163346,
+          "width": 1920,
+          "height": 1454
+        },
+        {
+          "file": "strata-3/strata-3-2560.avif",
+          "bytes": 61970,
+          "width": 2560,
+          "height": 1939
+        },
+        {
+          "file": "strata-3/strata-3-2560.webp",
+          "bytes": 101748,
+          "width": 2560,
+          "height": 1939
+        },
+        {
+          "file": "strata-3/strata-3-2560.jpg",
+          "bytes": 267741,
+          "width": 2560,
+          "height": 1939
+        }
+      ],
+      "renderMs": 10039
+    },
+    {
+      "slug": "strata-4",
+      "seriesId": "strata",
+      "title": "Strata no. 4",
+      "paletteIndex": 3,
+      "variant": 3,
+      "aspect": 1.32,
+      "seed": "strata:3",
+      "width": 3600,
+      "height": 2727,
+      "aspectRatio": 1.320132,
+      "palette": [
+        {
+          "hex": "#3e4335",
+          "weight": 0.2622778997803953,
+          "lightness": 0.3732,
+          "chroma": 0.0233,
+          "hue": 124.2
+        },
+        {
+          "hex": "#24271f",
+          "weight": 0.24900179676582151,
+          "lightness": 0.2662,
+          "chroma": 0.0158,
+          "hue": 124.63
+        },
+        {
+          "hex": "#555947",
+          "weight": 0.19629666600119786,
+          "lightness": 0.455,
+          "chroma": 0.0284,
+          "hue": 117.94
+        },
+        {
+          "hex": "#060602",
+          "weight": 0.15527051307646236,
+          "lightness": 0.1205,
+          "chroma": 0.0151,
+          "hue": 109.26
+        },
+        {
+          "hex": "#88886e",
+          "weight": 0.075464164503893,
+          "lightness": 0.6186,
+          "chroma": 0.0374,
+          "hue": 107.08
+        },
+        {
+          "hex": "#c3c0aa",
+          "weight": 0.061688959872229984,
+          "lightness": 0.8046,
+          "chroma": 0.0297,
+          "hue": 99.53
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAPABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAUCBP/EACEQAAIBAgYDAAAAAAAAAAAAAAABAgMSBAURFCIxQlFh/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAL/xAAVEQEBAAAAAAAAAAAAAAAAAAAAEf/aAAwDAQACEQMRAD8A4YY+o9ORqWYT+MhtSXUmLqi6kTBY38/SBFuqvyAg/9k=",
+      "files": [
+        {
+          "file": "strata-4/strata-4-full.jpg",
+          "bytes": 678754,
+          "width": 3600,
+          "height": 2727
+        },
+        {
+          "file": "strata-4/strata-4-320.avif",
+          "bytes": 3701,
+          "width": 320,
+          "height": 242
+        },
+        {
+          "file": "strata-4/strata-4-320.webp",
+          "bytes": 5014,
+          "width": 320,
+          "height": 242
+        },
+        {
+          "file": "strata-4/strata-4-320.jpg",
+          "bytes": 9537,
+          "width": 320,
+          "height": 242
+        },
+        {
+          "file": "strata-4/strata-4-640.avif",
+          "bytes": 8884,
+          "width": 640,
+          "height": 485
+        },
+        {
+          "file": "strata-4/strata-4-640.webp",
+          "bytes": 13920,
+          "width": 640,
+          "height": 485
+        },
+        {
+          "file": "strata-4/strata-4-640.jpg",
+          "bytes": 29496,
+          "width": 640,
+          "height": 485
+        },
+        {
+          "file": "strata-4/strata-4-960.avif",
+          "bytes": 17148,
+          "width": 960,
+          "height": 727
+        },
+        {
+          "file": "strata-4/strata-4-960.webp",
+          "bytes": 26370,
+          "width": 960,
+          "height": 727
+        },
+        {
+          "file": "strata-4/strata-4-960.jpg",
+          "bytes": 60242,
+          "width": 960,
+          "height": 727
+        },
+        {
+          "file": "strata-4/strata-4-1280.avif",
+          "bytes": 28259,
+          "width": 1280,
+          "height": 970
+        },
+        {
+          "file": "strata-4/strata-4-1280.webp",
+          "bytes": 43312,
+          "width": 1280,
+          "height": 970
+        },
+        {
+          "file": "strata-4/strata-4-1280.jpg",
+          "bytes": 99752,
+          "width": 1280,
+          "height": 970
+        },
+        {
+          "file": "strata-4/strata-4-1920.avif",
+          "bytes": 55070,
+          "width": 1920,
+          "height": 1454
+        },
+        {
+          "file": "strata-4/strata-4-1920.webp",
+          "bytes": 81716,
+          "width": 1920,
+          "height": 1454
+        },
+        {
+          "file": "strata-4/strata-4-1920.jpg",
+          "bytes": 197102,
+          "width": 1920,
+          "height": 1454
+        },
+        {
+          "file": "strata-4/strata-4-2560.avif",
+          "bytes": 84512,
+          "width": 2560,
+          "height": 1939
+        },
+        {
+          "file": "strata-4/strata-4-2560.webp",
+          "bytes": 126028,
+          "width": 2560,
+          "height": 1939
+        },
+        {
+          "file": "strata-4/strata-4-2560.jpg",
+          "bytes": 314832,
+          "width": 2560,
+          "height": 1939
+        }
+      ],
+      "renderMs": 8064
+    },
+    {
+      "slug": "tally-1",
+      "seriesId": "tally",
+      "title": "Tally no. 1",
+      "paletteIndex": 0,
+      "variant": 0,
+      "aspect": 0.75,
+      "seed": "tally:0",
+      "width": 2700,
+      "height": 3600,
+      "aspectRatio": 0.75,
+      "palette": [
+        {
+          "hex": "#b6b3a0",
+          "weight": 0.33065,
+          "lightness": 0.7642,
+          "chroma": 0.0272,
+          "hue": 98.9
+        },
+        {
+          "hex": "#a5a290",
+          "weight": 0.2828,
+          "lightness": 0.7093,
+          "chroma": 0.0249,
+          "hue": 100.16
+        },
+        {
+          "hex": "#c5c1ac",
+          "weight": 0.28025,
+          "lightness": 0.8089,
+          "chroma": 0.029,
+          "hue": 97.54
+        },
+        {
+          "hex": "#8e8c7d",
+          "weight": 0.0881,
+          "lightness": 0.638,
+          "chroma": 0.0219,
+          "hue": 102.14
+        },
+        {
+          "hex": "#6c675b",
+          "weight": 0.01315,
+          "lightness": 0.5152,
+          "chroma": 0.019,
+          "hue": 87.13
+        },
+        {
+          "hex": "#383934",
+          "weight": 0.00505,
+          "lightness": 0.3425,
+          "chroma": 0.009,
+          "hue": 119.83
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAMBAgQF/8QAIBAAAgIBAwUAAAAAAAAAAAAAAAECAyEEMVEREhMyQf/EABcBAQEBAQAAAAAAAAAAAAAAAAABAgP/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwDqeXteSbJKcMBGuM1kY4KKwc2mJwyBqaXABC620tys7XyShd3qBV6jp9AzPcCj/9k=",
+      "files": [
+        {
+          "file": "tally-1/tally-1-full.jpg",
+          "bytes": 1187884,
+          "width": 2700,
+          "height": 3600
+        },
+        {
+          "file": "tally-1/tally-1-320.avif",
+          "bytes": 5766,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "tally-1/tally-1-320.webp",
+          "bytes": 6270,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "tally-1/tally-1-320.jpg",
+          "bytes": 11629,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "tally-1/tally-1-640.avif",
+          "bytes": 15142,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "tally-1/tally-1-640.webp",
+          "bytes": 18260,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "tally-1/tally-1-640.jpg",
+          "bytes": 42219,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "tally-1/tally-1-960.avif",
+          "bytes": 28794,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "tally-1/tally-1-960.webp",
+          "bytes": 36922,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "tally-1/tally-1-960.jpg",
+          "bytes": 94299,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "tally-1/tally-1-1280.avif",
+          "bytes": 51843,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "tally-1/tally-1-1280.webp",
+          "bytes": 67432,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "tally-1/tally-1-1280.jpg",
+          "bytes": 170255,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "tally-1/tally-1-1920.avif",
+          "bytes": 128958,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "tally-1/tally-1-1920.webp",
+          "bytes": 178366,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "tally-1/tally-1-1920.jpg",
+          "bytes": 437231,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "tally-1/tally-1-2560.avif",
+          "bytes": 287758,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "tally-1/tally-1-2560.webp",
+          "bytes": 369782,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "tally-1/tally-1-2560.jpg",
+          "bytes": 827870,
+          "width": 2560,
+          "height": 3413
+        }
+      ],
+      "renderMs": 7423
+    },
+    {
+      "slug": "tally-2",
+      "seriesId": "tally",
+      "title": "Tally no. 2",
+      "paletteIndex": 1,
+      "variant": 1,
+      "aspect": 0.75,
+      "seed": "tally:1",
+      "width": 2700,
+      "height": 3600,
+      "aspectRatio": 0.75,
+      "palette": [
+        {
+          "hex": "#c2baa0",
+          "weight": 0.29915,
+          "lightness": 0.7883,
+          "chroma": 0.0361,
+          "hue": 92.1
+        },
+        {
+          "hex": "#b6ae95",
+          "weight": 0.27,
+          "lightness": 0.7495,
+          "chroma": 0.0348,
+          "hue": 91.67
+        },
+        {
+          "hex": "#cfc7ad",
+          "weight": 0.1947,
+          "lightness": 0.8298,
+          "chroma": 0.0362,
+          "hue": 92.12
+        },
+        {
+          "hex": "#a69d89",
+          "weight": 0.14865,
+          "lightness": 0.6982,
+          "chroma": 0.0302,
+          "hue": 87.21
+        },
+        {
+          "hex": "#8c8476",
+          "weight": 0.0784,
+          "lightness": 0.6168,
+          "chroma": 0.0232,
+          "hue": 80.8
+        },
+        {
+          "hex": "#5b544e",
+          "weight": 0.0091,
+          "lightness": 0.4499,
+          "chroma": 0.0134,
+          "hue": 60.14
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEBQH/xAAdEAADAAIDAQEAAAAAAAAAAAAAAQIDERIhQTFR/8QAFwEBAQEBAAAAAAAAAAAAAAAAAAIBA//EABYRAQEBAAAAAAAAAAAAAAAAAAABEf/aAAwDAQACEQMRAD8A1+D8F1TldjFl10dcK5OKi09gNWPSACOciZRFp+mdDfIollWEXquvoEnJ/oGYP//Z",
+      "files": [
+        {
+          "file": "tally-2/tally-2-full.jpg",
+          "bytes": 1266947,
+          "width": 2700,
+          "height": 3600
+        },
+        {
+          "file": "tally-2/tally-2-320.avif",
+          "bytes": 7779,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "tally-2/tally-2-320.webp",
+          "bytes": 8108,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "tally-2/tally-2-320.jpg",
+          "bytes": 14675,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "tally-2/tally-2-640.avif",
+          "bytes": 19773,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "tally-2/tally-2-640.webp",
+          "bytes": 22490,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "tally-2/tally-2-640.jpg",
+          "bytes": 50809,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "tally-2/tally-2-960.avif",
+          "bytes": 36432,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "tally-2/tally-2-960.webp",
+          "bytes": 44678,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "tally-2/tally-2-960.jpg",
+          "bytes": 109409,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "tally-2/tally-2-1280.avif",
+          "bytes": 62853,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "tally-2/tally-2-1280.webp",
+          "bytes": 78916,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "tally-2/tally-2-1280.jpg",
+          "bytes": 191536,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "tally-2/tally-2-1920.avif",
+          "bytes": 153458,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "tally-2/tally-2-1920.webp",
+          "bytes": 195584,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "tally-2/tally-2-1920.jpg",
+          "bytes": 477347,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "tally-2/tally-2-2560.avif",
+          "bytes": 332282,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "tally-2/tally-2-2560.webp",
+          "bytes": 402598,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "tally-2/tally-2-2560.jpg",
+          "bytes": 883315,
+          "width": 2560,
+          "height": 3413
+        }
+      ],
+      "renderMs": 6394
+    },
+    {
+      "slug": "tally-3",
+      "seriesId": "tally",
+      "title": "Tally no. 3",
+      "paletteIndex": 2,
+      "variant": 2,
+      "aspect": 0.75,
+      "seed": "tally:2",
+      "width": 2700,
+      "height": 3600,
+      "aspectRatio": 0.75,
+      "palette": [
+        {
+          "hex": "#c6cbc5",
+          "weight": 0.2577,
+          "lightness": 0.8361,
+          "chroma": 0.0103,
+          "hue": 138.75
+        },
+        {
+          "hex": "#d2d7d0",
+          "weight": 0.2334,
+          "lightness": 0.8726,
+          "chroma": 0.0106,
+          "hue": 135.6
+        },
+        {
+          "hex": "#b8bdb7",
+          "weight": 0.1805,
+          "lightness": 0.7919,
+          "chroma": 0.0098,
+          "hue": 143.36
+        },
+        {
+          "hex": "#a9aea9",
+          "weight": 0.1615,
+          "lightness": 0.7461,
+          "chroma": 0.0085,
+          "hue": 145.74
+        },
+        {
+          "hex": "#939593",
+          "weight": 0.14285,
+          "lightness": 0.6684,
+          "chroma": 0.0046,
+          "hue": 148.02
+        },
+        {
+          "hex": "#565758",
+          "weight": 0.02405,
+          "lightness": 0.4561,
+          "chroma": 0.002,
+          "hue": 251.01
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAMBAgQF/8QAHhAAAwACAgMBAAAAAAAAAAAAAAECAxEhMQQSIjL/xAAVAQEBAAAAAAAAAAAAAAAAAAAAAf/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AO5PYx/krynwTVfLREZbTdMCWnsAE35FN729DcGVepkrsfj4koc7AogIP//Z",
+      "files": [
+        {
+          "file": "tally-3/tally-3-full.jpg",
+          "bytes": 1373415,
+          "width": 2700,
+          "height": 3600
+        },
+        {
+          "file": "tally-3/tally-3-320.avif",
+          "bytes": 8902,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "tally-3/tally-3-320.webp",
+          "bytes": 9190,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "tally-3/tally-3-320.jpg",
+          "bytes": 14944,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "tally-3/tally-3-640.avif",
+          "bytes": 24654,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "tally-3/tally-3-640.webp",
+          "bytes": 27432,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "tally-3/tally-3-640.jpg",
+          "bytes": 53363,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "tally-3/tally-3-960.avif",
+          "bytes": 48440,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "tally-3/tally-3-960.webp",
+          "bytes": 55574,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "tally-3/tally-3-960.jpg",
+          "bytes": 116864,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "tally-3/tally-3-1280.avif",
+          "bytes": 85371,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "tally-3/tally-3-1280.webp",
+          "bytes": 100456,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "tally-3/tally-3-1280.jpg",
+          "bytes": 207351,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "tally-3/tally-3-1920.avif",
+          "bytes": 208019,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "tally-3/tally-3-1920.webp",
+          "bytes": 258364,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "tally-3/tally-3-1920.jpg",
+          "bytes": 519172,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "tally-3/tally-3-2560.avif",
+          "bytes": 437696,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "tally-3/tally-3-2560.webp",
+          "bytes": 519806,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "tally-3/tally-3-2560.jpg",
+          "bytes": 966537,
+          "width": 2560,
+          "height": 3413
+        }
+      ],
+      "renderMs": 7092
+    },
+    {
+      "slug": "tally-4",
+      "seriesId": "tally",
+      "title": "Tally no. 4",
+      "paletteIndex": 3,
+      "variant": 3,
+      "aspect": 0.75,
+      "seed": "tally:3",
+      "width": 2700,
+      "height": 3600,
+      "aspectRatio": 0.75,
+      "palette": [
+        {
+          "hex": "#141b23",
+          "weight": 0.31595,
+          "lightness": 0.2182,
+          "chroma": 0.0196,
+          "hue": 252.05
+        },
+        {
+          "hex": "#1b2129",
+          "weight": 0.28035,
+          "lightness": 0.2459,
+          "chroma": 0.0183,
+          "hue": 258.37
+        },
+        {
+          "hex": "#0d1219",
+          "weight": 0.2474,
+          "lightness": 0.1806,
+          "chroma": 0.0157,
+          "hue": 253.45
+        },
+        {
+          "hex": "#32272b",
+          "weight": 0.11995,
+          "lightness": 0.286,
+          "chroma": 0.018,
+          "hue": 351.49
+        },
+        {
+          "hex": "#5d5954",
+          "weight": 0.01915,
+          "lightness": 0.4658,
+          "chroma": 0.0091,
+          "hue": 70.08
+        },
+        {
+          "hex": "#90887d",
+          "weight": 0.0172,
+          "lightness": 0.6299,
+          "chroma": 0.0183,
+          "hue": 73.73
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAAECAwb/xAAcEAACAgMBAQAAAAAAAAAAAAAAAQIRAxIhE0H/xAAWAQEBAQAAAAAAAAAAAAAAAAABAAL/xAAVEQEBAAAAAAAAAAAAAAAAAAAAEf/aAAwDAQACEQMRAD8A5ZYqV2KpGmq+MiUeGhGQJ4CB6F1mWvUYIMDUuasFASf/2Q==",
+      "files": [
+        {
+          "file": "tally-4/tally-4-full.jpg",
+          "bytes": 843160,
+          "width": 2700,
+          "height": 3600
+        },
+        {
+          "file": "tally-4/tally-4-320.avif",
+          "bytes": 6124,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "tally-4/tally-4-320.webp",
+          "bytes": 6268,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "tally-4/tally-4-320.jpg",
+          "bytes": 10749,
+          "width": 320,
+          "height": 427
+        },
+        {
+          "file": "tally-4/tally-4-640.avif",
+          "bytes": 14721,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "tally-4/tally-4-640.webp",
+          "bytes": 16586,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "tally-4/tally-4-640.jpg",
+          "bytes": 32249,
+          "width": 640,
+          "height": 853
+        },
+        {
+          "file": "tally-4/tally-4-960.avif",
+          "bytes": 25098,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "tally-4/tally-4-960.webp",
+          "bytes": 30078,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "tally-4/tally-4-960.jpg",
+          "bytes": 66208,
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "tally-4/tally-4-1280.avif",
+          "bytes": 40504,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "tally-4/tally-4-1280.webp",
+          "bytes": 48808,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "tally-4/tally-4-1280.jpg",
+          "bytes": 116304,
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "tally-4/tally-4-1920.avif",
+          "bytes": 87928,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "tally-4/tally-4-1920.webp",
+          "bytes": 107908,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "tally-4/tally-4-1920.jpg",
+          "bytes": 281617,
+          "width": 1920,
+          "height": 2560
+        },
+        {
+          "file": "tally-4/tally-4-2560.avif",
+          "bytes": 166330,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "tally-4/tally-4-2560.webp",
+          "bytes": 206110,
+          "width": 2560,
+          "height": 3413
+        },
+        {
+          "file": "tally-4/tally-4-2560.jpg",
+          "bytes": 555897,
+          "width": 2560,
+          "height": 3413
+        }
+      ],
+      "renderMs": 7106
+    }
+  ]
+}

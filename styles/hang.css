@@ -1,0 +1,408 @@
+/* =============================================================================
+   THE HANG.
+
+   Every work on this site is an object on a wall, and every one of them is
+   vertically centred on --centre-line, which never moves between routes or
+   breakpoints. That single fact is what makes the corridor read as walking past
+   work rather than scrolling a grid.
+
+   ---------------------------------------------------------------------------
+   THE ONE EXPRESSION
+   ---------------------------------------------------------------------------
+
+   A plate writes the artwork's REAL SIZE into the DOM as two unitless numbers,
+   and both the corridor and the work page derive the box from the identical
+   expression below. Because the arithmetic matches to the pixel, a
+   cross-document view-transition is a move rather than a smear.
+
+       inline-size: calc(var(--work-w-cm) * var(--plate-cm))
+       block-size:  calc(var(--work-h-cm) * var(--plate-cm))
+
+   Nothing in this file states a pixel height for a work. If a rule here ever
+   needs to know how tall a painting is, it is wrong.
+
+   ---------------------------------------------------------------------------
+   TALLER THAN THE WALL
+   ---------------------------------------------------------------------------
+
+   A 240cm canvas on a laptop does not fit, and shrinking it to fit would be the
+   one unforgivable lie this site could tell. So the wall is cropped, never the
+   artwork: the figure overflows its band, the scale bar sticks to the bottom of
+   the screen so the visitor keeps their reference while they scroll, and a
+   hairline says which way the work continues.
+
+   ---------------------------------------------------------------------------
+   MOTION
+   ---------------------------------------------------------------------------
+
+   Artwork is never faded in from zero, never scaled, never tilted, never
+   parallaxed. It is ILLUMINATED - brightness and contrast come up as the file
+   decodes, exactly as house lights do - and the whole effect is multiplied by
+   --stillness, so in Consignment there is no effect at all. Nothing here needs
+   a prefers-reduced-motion branch: tokens.css already zeroes --stillness and
+   every duration, which takes the illumination to a no-op arithmetically.
+   ========================================================================== */
+
+/* -----------------------------------------------------------------------------
+   The band a plate hangs in. Views may use this, or provide their own
+   full-height container; --centre-line does the work either way.
+
+   IT DELIBERATELY DECLARES NO OVERFLOW, and the view that turns this into a
+   corridor has a real decision to make, not a default to accept:
+
+     `overflow-x: auto` alone promotes the visible y-axis to `auto` as well.
+     The corridor then becomes the vertical scrollport for everything inside it,
+     which pins the sticky scale bar to the top of the work instead of the
+     bottom of the screen, and — worse — traps a canvas taller than the viewport
+     inside a scroller nobody thinks to scroll.
+
+     `overflow-x: auto; overflow-y: clip` keeps a single-axis scroller, but
+     `clip` cuts a work taller than the band at the band's edge and leaves the
+     visitor no way to reach the rest of it. That is cropping the ARTWORK, which
+     is the one thing this site may not do.
+
+   The honest arrangement is a horizontally-scrolling corridor whose band is
+   tall enough for the works in it, with the page itself carrying any vertical
+   overflow. Whichever way it goes, it is the corridor's call and not this
+   file's.
+   -------------------------------------------------------------------------- */
+.hang {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  gap: var(--s-8);
+  min-block-size: 100vh;
+  min-block-size: 100dvh;
+}
+
+/* -----------------------------------------------------------------------------
+   THE PLATE
+   -------------------------------------------------------------------------- */
+.plate {
+  /* --plate-scale is 1 everywhere that matters. It is only ever set on an index
+     row, where relative truth between works is kept and absolute truth is not,
+     and the view that sets it has to say so. */
+  --plate-scale: 1;
+  --plate-cm: calc(var(--cm) * var(--plate-scale));
+  --work-w: calc(var(--work-w-cm) * var(--plate-cm));
+  --work-h: calc(var(--work-h-cm) * var(--plate-cm));
+
+  position: relative;
+  flex: 0 0 auto;
+  inline-size: var(--work-w);
+  margin: 0;
+  /* A new stacking context, so the cast shadow can sit behind the artwork
+     without falling behind the wall itself. */
+  isolation: isolate;
+}
+
+/* Hang mode: a full-height band with the work centred on the line. */
+.plate--hang {
+  block-size: 100vh;
+  block-size: 100dvh;
+}
+
+.plate--hang .plate__figure {
+  position: absolute;
+  inset-block-start: var(--centre-line);
+  inset-inline-start: 0;
+  translate: 0 -50%;
+}
+
+/* Flow mode: the work sits in normal document flow at true size, for a column
+   running its own vertical rhythm. On a viewport narrower than the work, flow
+   mode gives up absolute scale rather than forcing a sideways scroll - which is
+   why the corridor uses hang mode and this one is for asides. */
+.plate--flow {
+  max-inline-size: 100%;
+  margin-block: var(--air) 0;
+}
+
+.plate--flow .plate__figure {
+  max-inline-size: 100%;
+}
+
+/* -----------------------------------------------------------------------------
+   The object itself.
+
+   This is the ONE place on the site where box-shadow is permitted, and it is
+   permitted because a painting on a wall genuinely casts two: a tight dark line
+   where the sheet meets the plaster, and a soft one thrown by the gallery
+   lights. Without both, the work reads as a picture of a picture.
+   -------------------------------------------------------------------------- */
+.plate__figure {
+  position: relative;
+  inline-size: var(--work-w);
+  block-size: var(--work-h);
+  background-color: var(--plate-ground-solid, var(--wall-deep));
+  background-image: var(--plate-ground, none);
+  box-shadow: var(--shadow-contact);
+}
+
+/* The cast shadow, carried by a pseudo-element so it can be dimmed by
+   --stillness. The floor of 0.4 is deliberate: even in Consignment the work
+   must still read as an object, and a shadow is a fact about an object rather
+   than an atmosphere applied to a page. */
+.plate__figure::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  box-shadow: var(--shadow-cast);
+  opacity: calc(0.4 + 0.6 * var(--stillness));
+  pointer-events: none;
+}
+
+.plate__picture {
+  display: block;
+  inline-size: 100%;
+  height: 100%;
+}
+
+.plate__img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  /* The catalogue derives each work's centimetres from its pixel aspect and
+     rounds to whole centimetres, so the box and the file can disagree by well
+     under one percent. `cover` absorbs that invisibly; `contain` would print a
+     hairline of ground along one edge and read as a printing fault. */
+  object-fit: cover;
+  object-position: center;
+}
+
+/* The whole plate as a link. No underline over artwork - the focus ring and the
+   pointer are the affordance, and an underline through a painting is vandalism.
+   The link's accessible name is the image's alt text, which is why no aria-label
+   is written: an aria-label would replace the description rather than add to it. */
+.plate__link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.plate__link:focus-visible {
+  /* reset.css supplies the ring; it only needs to clear the sheet edge here. */
+  outline-offset: 4px;
+}
+
+/* -----------------------------------------------------------------------------
+   Illumination.
+
+   Guarded by (scripting: enabled) so that a page without JavaScript shows the
+   artwork at full brightness immediately, rather than sitting permanently dim
+   waiting for a flag nothing will ever set. In a browser that does not support
+   the `scripting` feature query the block is simply skipped, which fails the
+   same safe way.
+
+   The filter is expressed through --stillness, so at 0 it computes to
+   brightness(1) contrast(1) - not a shorter animation, no animation.
+   -------------------------------------------------------------------------- */
+@media (scripting: enabled) {
+  .plate__img {
+    filter:
+      brightness(calc(1 - 0.26 * var(--stillness)))
+      contrast(calc(1 - 0.06 * var(--stillness)));
+    transition: filter var(--d-lights) var(--ease-hang);
+  }
+
+  .plate[data-loaded] .plate__img {
+    filter: none;
+  }
+}
+
+/* A file that has not been written yet, or failed to load.
+
+   The plate keeps its true size and shows the work's own palette as a ground.
+   The image element stays in the document at zero opacity so its alt text is
+   still in the accessibility tree and a wrapping link still has a name; what a
+   visitor must never get is a broken-image glyph sitting where a painting is. */
+.plate[data-image="absent"] .plate__img {
+  opacity: 0;
+}
+
+/* The description, when there is no image element at all to carry it. */
+.plate__absent {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* -----------------------------------------------------------------------------
+   The rail: everything printed beneath the work.
+
+   Its box begins at the TOP of the artwork and runs past its foot, because a
+   sticky scale bar needs somewhere to travel and a stickily-positioned element
+   may only move within its own containing block. The ::before spacer is what
+   holds the artwork's height open, so the label and the bar sit below the work
+   while the rail itself still spans it.
+
+   Nothing in the rail may intercept a pointer aimed at the artwork.
+   -------------------------------------------------------------------------- */
+.plate__rail {
+  display: flex;
+  flex-direction: column;
+  inline-size: var(--work-w);
+  min-inline-size: 13rem;
+  max-inline-size: var(--rail);
+  pointer-events: none;
+}
+
+.plate--hang .plate__rail {
+  position: absolute;
+  inset-block-start: calc(var(--centre-line) - var(--work-h) / 2);
+  inset-inline-start: 0;
+}
+
+/* The artwork's height, held open so the label hangs below the work rather than
+   over its foot. `order` keeps the "continues above" hairline in front of it. */
+.plate--hang .plate__rail::before {
+  content: "";
+  flex: 0 0 auto;
+  block-size: calc(var(--work-h) + var(--s-4));
+}
+
+.plate--flow .plate__rail {
+  margin-block-start: var(--s-3);
+}
+
+.plate__rail > * {
+  pointer-events: auto;
+}
+
+/* -----------------------------------------------------------------------------
+   The scale bar.
+
+   A hairline of a ROUND number of centimetres - never 37cm - with its own
+   label and the human comparison beside it.
+
+   It goes sticky ONLY on a work the browser has measured as taller than the
+   screen, which is the case where a visitor loses their reference halfway down
+   a canvas. When it is sticky it is backed with the wall colour, because it
+   then rides over the painting and a hairline of --rule-strong over a dark
+   ground is not a measurement anyone can read.
+
+   NOTE FOR VIEWS: for sticky to survive, a horizontal corridor must not become
+   a vertical scroll container. Use `overflow-x: auto` with `overflow-y: visible`
+   or `clip`; `overflow-y: hidden` makes the corridor the sticky element's
+   scrollport and pins the bar to the top of the work instead.
+   -------------------------------------------------------------------------- */
+.plate__scale {
+  padding-block-start: var(--s-3);
+  color: var(--fg-2);
+}
+
+.plate[data-tall] .plate__scale {
+  position: sticky;
+  inset-block-end: var(--s-5);
+  background: var(--wall);
+  padding-block-end: var(--s-2);
+  padding-inline-end: var(--s-3);
+}
+
+.plate__scale-line {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+}
+
+.plate__scale-bar {
+  display: block;
+  flex: 0 0 auto;
+  inline-size: calc(var(--bar-cm) * var(--plate-cm));
+  block-size: 1px;
+  background: var(--rule-strong);
+  position: relative;
+}
+
+/* End ticks, so the bar reads as a measurement and not as a divider. */
+.plate__scale-bar::before,
+.plate__scale-bar::after {
+  content: "";
+  position: absolute;
+  inset-block-start: -3px;
+  inline-size: 1px;
+  block-size: 7px;
+  background: var(--rule-strong);
+}
+
+.plate__scale-bar::before { inset-inline-start: 0; }
+.plate__scale-bar::after { inset-inline-end: 0; }
+
+.plate__scale-label {
+  color: var(--fg-2);
+  white-space: nowrap;
+}
+
+.plate__comparison {
+  margin-block-start: var(--s-1);
+  font-size: var(--t-1);
+  line-height: var(--lh-snug);
+  color: var(--fg-2);
+  letter-spacing: 0.01em;
+  text-wrap: pretty;
+}
+
+/* -----------------------------------------------------------------------------
+   "Continues above".
+
+   Printed only once the browser has measured that the artwork really does run
+   off the screen - the elements ship `hidden`, and only ui/hang.js's
+   mountPlates() reveals them. A page that has not measured never makes the
+   claim.
+
+   Both are aria-hidden and neither takes a pointer event: a crop at the edge of
+   a viewport is a fact about a screen, not about the work, and a screen-reader
+   user has the full dimensions from the label already.
+   -------------------------------------------------------------------------- */
+.plate__continues {
+  font-size: var(--t-1);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--fg-2);
+  padding-block: var(--s-1);
+  pointer-events: none;
+}
+
+.plate__continues--above {
+  order: -1;
+  position: sticky;
+  inset-block-start: var(--s-5);
+  background: var(--wall);
+  border-block-end: 1px solid var(--rule);
+  padding-inline-end: var(--s-3);
+}
+
+.plate__continues--below {
+  margin-block-start: var(--s-2);
+  border-block-start: 1px solid var(--rule);
+}
+
+/* -----------------------------------------------------------------------------
+   Forced colors.
+
+   The user's palette replaces ours, which takes the palette ground and both
+   shadows with it. tokens.css already draws a border round the artwork; here the
+   scale bar and its ticks are pinned to CanvasText so the one measurement on the
+   plate does not disappear.
+   -------------------------------------------------------------------------- */
+@media (forced-colors: active) {
+  .plate__figure {
+    box-shadow: none;
+    border: 1px solid CanvasText;
+  }
+
+  .plate__figure::after { display: none; }
+
+  .plate__scale-bar,
+  .plate__scale-bar::before,
+  .plate__scale-bar::after {
+    background: CanvasText;
+    forced-color-adjust: none;
+  }
+}

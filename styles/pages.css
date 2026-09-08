@@ -1,0 +1,677 @@
+/* =============================================================================
+   THE WRITTEN ROOMS.
+
+   /saksham/  /licences/  /colophon/  /terms/  /privacy/  /shipping/  and the
+   empty wall at 404. These are the rooms with no artwork in them, where the only
+   material is language - so the typography has to do the whole job.
+
+   ONE LAYOUT, USED SIX TIMES
+   ---------------------------------------------------------------------------
+   Every written page is a stack of `.written-section`s, and every section is a
+   two-column grid: a narrow left column carrying the section's number and name,
+   and a measure-limited right column carrying the argument. It is the layout of
+   a museum's didactic panel and of a catalogue essay, and it works for a
+   biography, a licence table and a shipping schedule without modification.
+
+   Under 62rem the label column moves above the body, which is the same
+   information in the same order - so nothing is lost on a phone.
+
+   THE MEASURE IS THE POINT. `.prose` caps at 62ch. Nothing in this file widens
+   it. The one exception is a table, which is as wide as its data and scrolls
+   inside its own box; the page never scrolls sideways.
+   ========================================================================== */
+
+/* The router's own error fallback uses this, and so does anything that needs
+   the page's standard inset without the rest of the furniture. */
+.pad {
+  padding: var(--s-7) var(--gutter) var(--s-8);
+}
+
+.written {
+  padding: var(--s-6) var(--gutter) var(--s-8);
+  /* Wide enough for the label column plus a full measure plus air, and no
+     wider: a 2000px-wide line of 11px type is unreadable. */
+  max-width: 84rem;
+}
+
+/* -----------------------------------------------------------------------------
+   The head of a written page.
+   -------------------------------------------------------------------------- */
+.written__head {
+  padding-bottom: var(--s-5);
+  border-bottom: 1px solid var(--rule-strong);
+}
+
+.written__eyebrow {
+  display: block;
+  margin-bottom: var(--s-4);
+  color: var(--fg-2);
+}
+
+.written__title {
+  /* --t-7 is the page title size and is used exactly once per page. */
+  font-size: var(--t-7);
+  margin-bottom: var(--s-4);
+  max-width: 18ch;
+}
+
+.written__standfirst {
+  font-family: var(--font-display);
+  font-size: var(--t-4);
+  line-height: var(--lh-snug);
+  max-width: 46ch;
+  color: var(--fg);
+  text-wrap: pretty;
+}
+
+.written__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2) var(--s-5);
+  margin-top: var(--s-5);
+  color: var(--fg-2);
+}
+
+/* -----------------------------------------------------------------------------
+   Contents.
+
+   Real anchors to real ids. The router lets `#` links through untouched, so
+   these behave like ordinary in-page links, work without JavaScript once the
+   view is rendered, and can be copied out of the address bar.
+   -------------------------------------------------------------------------- */
+.written-toc {
+  margin-top: var(--s-5);
+}
+
+.written-toc ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2) var(--s-4);
+}
+
+.written-toc a {
+  font-size: var(--t-1);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--fg-2);
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 2px;
+}
+
+.written-toc a:hover {
+  color: var(--fg);
+  border-bottom-color: var(--rule-strong);
+}
+
+/* -----------------------------------------------------------------------------
+   Sections.
+   -------------------------------------------------------------------------- */
+.written-section {
+  display: grid;
+  grid-template-columns: var(--rail) minmax(0, 1fr);
+  gap: 0 var(--s-6);
+
+  margin-top: var(--s-6);
+  padding-top: var(--s-5);
+  border-top: 1px solid var(--rule);
+}
+
+/* The first section sits under the head's own strong rule. */
+.written__head + .written-section {
+  border-top: 0;
+  padding-top: var(--s-6);
+}
+
+.written-section__label {
+  /* Stays with the section while a long passage scrolls past, the way a wall
+     panel stays beside the group of works it describes. Multiplied by nothing:
+     position: sticky is not motion, it is placement. */
+  position: sticky;
+  top: calc(var(--chrome-h) + var(--s-4));
+  align-self: start;
+
+  font-family: var(--font-ui);
+  font-size: var(--t-1);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--fg-2);
+  padding-bottom: var(--s-4);
+}
+
+.written-section__label .num {
+  display: block;
+  color: var(--fg-3);
+  margin-bottom: var(--s-1);
+}
+
+.written-section__body {
+  padding-bottom: var(--s-6);
+  min-width: 0;
+}
+
+/* Sub-heads inside a section. Serif, small, quiet - a change of voice rather
+   than a change of volume. */
+.written-h {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: var(--t-4);
+  line-height: var(--lh-snug);
+  margin-top: var(--s-5);
+  margin-bottom: var(--s-3);
+}
+
+.written-section__body > .written-h:first-child {
+  margin-top: 0;
+}
+
+.written-section__body > * + .prose {
+  margin-top: var(--s-4);
+}
+
+/* A quotation from the artist. Not a decorative pull-quote: it is attributed,
+   and the attribution is part of it. */
+.pull {
+  margin: var(--s-5) 0;
+  padding-left: var(--s-4);
+  border-left: 1px solid var(--accent);
+  font-family: var(--font-display);
+  font-size: var(--t-4);
+  line-height: var(--lh-snug);
+  max-width: 44ch;
+}
+
+.pull footer {
+  margin-top: var(--s-3);
+  font-family: var(--font-ui);
+  font-size: var(--t-1);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--fg-2);
+}
+
+/* -----------------------------------------------------------------------------
+   Fact tables.
+
+   A description list, because that is what it is: term and value. Two columns
+   on a wide screen, stacked pairs on a narrow one, hairline between rows.
+   -------------------------------------------------------------------------- */
+.fact-table {
+  margin-top: var(--s-4);
+  border-top: 1px solid var(--rule);
+}
+
+.fact-table > div {
+  display: grid;
+  grid-template-columns: minmax(9rem, 14rem) minmax(0, 1fr);
+  gap: var(--s-2) var(--s-4);
+  padding: var(--s-3) 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.fact-table dt {
+  font-family: var(--font-ui);
+  font-size: var(--t-1);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--fg-2);
+  line-height: var(--lh-prose);
+}
+
+.fact-table dd {
+  font-size: var(--t-3);
+  color: var(--fg);
+  text-wrap: pretty;
+}
+
+.fact-table dd .note {
+  display: block;
+  margin-top: var(--s-1);
+  font-size: var(--t-2);
+  color: var(--fg-2);
+}
+
+@media (max-width: 40rem) {
+  .fact-table > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* -----------------------------------------------------------------------------
+   Exhibition history.
+
+   Year, then what, then where. The year column is tabular so the dates form a
+   true vertical rule down the left of the list without a rule being drawn.
+   -------------------------------------------------------------------------- */
+.exhibitions {
+  margin-top: var(--s-4);
+  border-top: 1px solid var(--rule);
+}
+
+.exhibitions li {
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr) auto;
+  gap: var(--s-1) var(--s-4);
+  align-items: baseline;
+  padding: var(--s-3) 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.exhibitions__year {
+  font-variant-numeric: tabular-nums lining-nums;
+  font-size: var(--t-2);
+  color: var(--fg-2);
+}
+
+.exhibitions__what {
+  font-size: var(--t-3);
+  text-wrap: pretty;
+}
+
+.exhibitions__what cite {
+  font-family: var(--font-display);
+  font-style: italic;
+}
+
+.exhibitions__where {
+  display: block;
+  font-size: var(--t-2);
+  color: var(--fg-2);
+}
+
+.exhibitions__kind {
+  font-family: var(--font-ui);
+  font-size: var(--t-1);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--fg-3);
+  white-space: nowrap;
+}
+
+@media (max-width: 40rem) {
+  .exhibitions li {
+    grid-template-columns: 4.5rem minmax(0, 1fr);
+  }
+
+  .exhibitions__kind {
+    grid-column: 2;
+  }
+}
+
+/* A plain list where every item is one line of fact - collections, credits. */
+.plain-list {
+  margin-top: var(--s-4);
+  border-top: 1px solid var(--rule);
+}
+
+.plain-list li {
+  padding: var(--s-3) 0;
+  border-bottom: 1px solid var(--rule);
+  font-size: var(--t-3);
+  text-wrap: pretty;
+}
+
+/* -----------------------------------------------------------------------------
+   Data tables - licences, shipping bands, zones.
+
+   Always inside a `.scroll-x` wrapper carrying tabindex="0" and a label, so a
+   keyboard user can scroll a wide table and a screen-reader user is told the
+   region is scrollable. The page itself never moves sideways.
+   -------------------------------------------------------------------------- */
+.table-wrap {
+  margin-top: var(--s-4);
+  /* The box that scrolls needs a visible boundary, or the clipped edge reads as
+     a rendering fault rather than as more content. */
+  border-top: 1px solid var(--rule-strong);
+  border-bottom: 1px solid var(--rule-strong);
+}
+
+.table-wrap > table {
+  min-width: 46rem;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--t-2);
+  text-align: left;
+}
+
+.data-table caption {
+  text-align: left;
+  padding: var(--s-3) 0;
+  font-size: var(--t-2);
+  color: var(--fg-2);
+  max-width: 62ch;
+}
+
+.data-table th,
+.data-table td {
+  padding: var(--s-3) var(--s-4) var(--s-3) 0;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: baseline;
+}
+
+.data-table thead th {
+  font-family: var(--font-ui);
+  font-size: var(--t-1);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--fg-2);
+  border-bottom-color: var(--rule-strong);
+  white-space: nowrap;
+}
+
+.data-table tbody th {
+  font-family: var(--font-display);
+  font-size: var(--t-3);
+  font-weight: 400;
+  color: var(--fg);
+  white-space: nowrap;
+}
+
+.data-table tbody tr:last-child th,
+.data-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+/* The row header stays put while the row scrolls, so a wide table never leaves
+   the reader looking at four numbers with no idea whose they are. */
+.data-table--sticky tbody th,
+.data-table--sticky thead th:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background: var(--bg-0);
+  padding-right: var(--s-4);
+}
+
+.data-table .price {
+  font-size: var(--t-3);
+  white-space: nowrap;
+}
+
+.data-table .note {
+  display: block;
+  margin-top: var(--s-1);
+  color: var(--fg-2);
+}
+
+.data-table td[data-empty] {
+  color: var(--fg-3);
+}
+
+/* The row matching the visitor's own choice, on the shipping page. */
+.data-table tr[aria-current="true"] th,
+.data-table tr[aria-current="true"] td {
+  background: var(--paper);
+}
+
+/* A border rather than an inset shadow: box-shadow is reserved for artwork. */
+.data-table tr[aria-current="true"] th {
+  border-left: 2px solid var(--accent);
+  padding-left: var(--s-3);
+}
+
+/* -----------------------------------------------------------------------------
+   A panel: a worked example, a stated limitation, a summary of terms.
+
+   Paper, not wall. It is a document laid on the wall rather than something
+   painted on it.
+   -------------------------------------------------------------------------- */
+.written-panel {
+  margin-top: var(--s-5);
+  padding: var(--s-4) var(--s-5) var(--s-5);
+  background: var(--paper);
+  border: 1px solid var(--rule);
+}
+
+.written-panel > h3,
+.written-panel > h4 {
+  font-family: var(--font-ui);
+  font-size: var(--t-1);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--fg-2);
+  margin-bottom: var(--s-3);
+}
+
+.written-panel .prose + .prose {
+  margin-top: var(--s-4);
+}
+
+/* The one place a price is set at --t-5: a worked example, where the number is
+   the subject of the paragraph rather than one column of a table. */
+.worked-price {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--s-2) var(--s-4);
+  margin-top: var(--s-4);
+  padding-top: var(--s-4);
+  border-top: 1px solid var(--rule);
+}
+
+.worked-price .price {
+  font-size: var(--t-5);
+  color: var(--fg);
+}
+
+.worked-price .label {
+  color: var(--fg-2);
+}
+
+/* -----------------------------------------------------------------------------
+   A choice offered inside a written page - the shipping zone selector.
+   No motion, no surprise: changing it rewrites numbers that were already there.
+   -------------------------------------------------------------------------- */
+.field-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-2) var(--s-3);
+  margin-top: var(--s-4);
+}
+
+.field-row label {
+  font-family: var(--font-ui);
+  font-size: var(--t-1);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--fg-2);
+}
+
+.field-row select {
+  padding: var(--s-2) var(--s-3);
+  background: var(--paper);
+  color: var(--fg);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius);
+  font-size: var(--t-2);
+}
+
+/* -----------------------------------------------------------------------------
+   Small print. Genuinely small, genuinely readable: 13px at 7.31:1.
+   -------------------------------------------------------------------------- */
+.written-note {
+  margin-top: var(--s-4);
+  font-size: var(--t-2);
+  line-height: var(--lh-prose);
+  color: var(--fg-2);
+  max-width: 68ch;
+}
+
+.written-note strong {
+  color: var(--fg);
+  font-weight: 500;
+}
+
+/* -----------------------------------------------------------------------------
+   Where a written page ends: the next places to go.
+   -------------------------------------------------------------------------- */
+.offer-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 0;
+  margin-top: var(--s-5);
+  border-top: 1px solid var(--rule-strong);
+}
+
+/* A button appears here exactly once, on the empty wall, where one of the three
+   ways on is the command palette rather than a URL. It is a button because it
+   opens a dialog; it looks identical because it is the same offer. */
+.offer-list a,
+.offer-list button {
+  display: block;
+  width: 100%;
+  padding: var(--s-4) var(--s-4) var(--s-5) 0;
+  border-bottom: 1px solid var(--rule);
+  text-decoration: none;
+  color: var(--fg);
+}
+
+.offer-list a:hover .offer-list__title,
+.offer-list button:hover .offer-list__title {
+  color: var(--accent);
+}
+
+.offer-list kbd {
+  font-family: var(--font-mono);
+  font-size: var(--t-1);
+  padding: 0.1em 0.35em;
+  border: 1px solid var(--rule);
+  color: var(--fg-2);
+}
+
+.offer-list__title {
+  display: block;
+  font-family: var(--font-display);
+  font-size: var(--t-4);
+  line-height: var(--lh-snug);
+  transition: color calc(var(--d-micro) * var(--stillness)) var(--ease-quiet);
+}
+
+.offer-list__note {
+  display: block;
+  margin-top: var(--s-2);
+  font-size: var(--t-2);
+  color: var(--fg-2);
+  max-width: 34ch;
+}
+
+/* =============================================================================
+   THE EMPTY WALL - 404.
+
+   Not an apology and not a joke. The plate is drawn at a real size in real
+   centimetres, hung on the same centre line as every work on the site, and the
+   label beside it says plainly that nothing is hung here. The route the visitor
+   asked for is quoted on the label where the medium would be.
+   ========================================================================== */
+.empty-wall {
+  display: grid;
+  grid-template-columns: minmax(0, auto) minmax(0, 22rem);
+  align-items: center;
+  justify-content: center;
+  gap: var(--s-6);
+  padding: var(--s-6) var(--gutter) var(--s-7);
+
+  /* Twice the distance from the bottom of the header to the centre line, so the
+     centre of this block - and therefore the centre of the plate - lands exactly
+     on 48vh, the same line every work on the site hangs on. In the gallery rooms
+     the header is static, so the block begins at --chrome-h. */
+  min-block-size: calc(2 * (var(--centre-line) - var(--chrome-h)));
+}
+
+.empty-wall__plate {
+  /* True scale, through --cm, exactly like a work. A gap on the wall is the size
+     of the thing that is not in it: 120 x 86cm. No multiplier, because a plate
+     drawn larger than its stated dimensions would be the one dishonest object on
+     a site whose whole proposition is that sizes are real. The minimums are a
+     floor for a degenerate --cm, not a design size; at the museum default the
+     real dimensions are larger and win. */
+  inline-size: calc(120 * var(--cm));
+  block-size: calc(86 * var(--cm));
+  min-inline-size: 3rem;
+  min-block-size: 2.25rem;
+  background: var(--wall-deep);
+  border: 1px solid var(--rule);
+}
+
+.empty-wall__label {
+  max-width: 22rem;
+}
+
+.empty-wall__label h1 {
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: var(--t-6);
+  line-height: var(--lh-tight);
+  letter-spacing: -0.015em;
+  margin-bottom: var(--s-3);
+}
+
+.empty-wall__label .prose {
+  font-size: var(--t-3);
+  color: var(--fg-2);
+}
+
+.empty-wall__path {
+  display: block;
+  margin-top: var(--s-3);
+  padding-top: var(--s-3);
+  border-top: 1px solid var(--rule);
+  font-family: var(--font-mono);
+  font-size: var(--t-2);
+  color: var(--fg-2);
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 52rem) {
+  .empty-wall {
+    grid-template-columns: minmax(0, 1fr);
+    justify-content: start;
+    align-content: start;
+    padding-top: var(--s-7);
+    gap: var(--s-5);
+    /* Stacked, the plate cannot sit on the centre line and hold the label
+       beside it; forcing the height would only push the label off the screen. */
+    min-block-size: 0;
+  }
+}
+
+/* =============================================================================
+   Narrow: the label column moves above the body. Same order, same information.
+   ========================================================================== */
+@media (max-width: 62rem) {
+  .written-section {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--s-3);
+  }
+
+  .written-section__label {
+    position: static;
+    padding-bottom: 0;
+  }
+
+  .written-section__label .num {
+    display: inline;
+    margin-inline-end: var(--s-2);
+  }
+
+  .written {
+    padding-top: var(--s-5);
+  }
+}
+
+/* A page title of clamp(3rem, 7vw, 6.5rem) needs its measure trimmed on a phone
+   or one word occupies the whole screen. */
+@media (max-width: 40rem) {
+  .written__title {
+    max-width: none;
+  }
+}

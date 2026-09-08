@@ -1,0 +1,363 @@
+/* =============================================================================
+   Motion.
+
+   Four things live here and nothing else:
+
+     1. THE ATMOSPHERE      the cove gradient and the grain, both multiplied by
+                            var(--stillness) so they are gone at checkout.
+     2. THE HOUSE LIGHTS    the pre-dim state the entrance starts in, before
+                            core/stillness.js raises it.
+     3. THE WALK            the view-transition rules that let a work glide from
+                            the corridor to the wall.
+     4. THE GUARANTEES      reduced motion, forced colours, and the consignment
+                            lock that makes "no spectacle between a collector and
+                            a price" a fact about the CSS.
+
+   Imported third, after tokens and reset and before every component sheet, so a
+   component can always override a house animation if it has a reason to. The
+   guarantees at the bottom of this file are the exception: they must win.
+
+   NO IMAGE FILES. The grain is an inline SVG turbulence filter carried in a
+   data: URI. It is around 320 bytes, it is cached with this stylesheet, and it
+   costs exactly zero extra requests.
+   ========================================================================== */
+
+/* -----------------------------------------------------------------------------
+   THE ATMOSPHERE
+
+   Injected into the document by core/stillness.js rather than written into
+   index.html, because it is presentation with no content and no meaning: it is
+   aria-hidden, inert, and its absence changes nothing a screen reader hears.
+
+   z-index: -1 puts it above the body's own background box and below every piece
+   of content in normal flow. A positioned layer at z-index 0 would paint ON TOP
+   of the page text, which is the usual way this technique goes wrong.
+   -------------------------------------------------------------------------- */
+/* WHERE THE GROUND IS PAINTED, and why these two lines are here.
+
+   CSS paints a stacking context in a fixed order: the root's background first,
+   then negative-z-index descendants, then the in-flow block backgrounds, then
+   the text. `body` is an in-flow block, so its OWN background is painted after
+   every negative-z-index descendant - which means a z-index: -1 layer inside
+   body is covered by body's background and never seen at all.
+
+   The fix is to paint the ground on the root, where it becomes the canvas
+   background and is painted beneath everything, and to let body be clear. The
+   invariant reset.css is protecting - that this page always states its own
+   ground and never borrows the host's - is fully preserved: it has simply moved
+   up one element. index.html's inline critical CSS already paints the same
+   colour on html for the first frame, so nothing changes visually either.
+
+   This is the only declaration in this file that touches an element another
+   stylesheet owns, and it is here rather than in reset.css because the reason
+   for it belongs to the atmosphere. */
+html { background-color: var(--bg-0); }
+body { background-color: transparent; }
+
+.atmos {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  user-select: none;
+  /* Size, layout, style and paint containment. The layer can never influence
+     the page's layout and can never paint outside itself, so the browser is
+     free to skip it entirely when it is not visible. */
+  contain: strict;
+}
+
+/* The cove.
+
+   A gallery is not lit evenly: the wall is brightest along the hanging line and
+   falls away into the corners. That gradient is the single thing that makes a
+   flat browser window read as a room, and it is centred on --centre-line so it
+   moves with the hang rather than with the viewport's midpoint.
+
+   Its opacity IS --stillness, undiluted. In the galleries the wall plane is
+   fully present; at consignment the gradient is gone and what remains is
+   --bg-0 at maximum contrast. */
+.atmos__cove {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(
+      140% 92% at 50% var(--centre-line),
+      var(--wall) 0%,
+      var(--wall) 34%,
+      var(--wall-deep) 100%
+    );
+  opacity: var(--stillness);
+  transition: opacity var(--d-fold) var(--ease-quiet);
+}
+
+/* The grain.
+
+   Fractal noise, desaturated, tiled, blended in soft-light so it darkens the
+   lights and lifts the darks by a hair rather than laying grey dust over
+   everything. baseFrequency 0.82 puts the noise close to one cycle per pixel,
+   which is what reads as film grain rather than as texture.
+
+   The inset of -120px means the drift below never exposes an untextured edge. */
+.atmos__grain {
+  position: absolute;
+  inset: -120px;
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='200'%20height='200'%3E%3Cfilter%20id='n'%20x='0'%20y='0'%20width='100%25'%20height='100%25'%3E%3CfeTurbulence%20type='fractalNoise'%20baseFrequency='0.82'%20numOctaves='3'%20stitchTiles='stitch'/%3E%3CfeColorMatrix%20type='saturate'%20values='0'/%3E%3C/filter%3E%3Crect%20width='200'%20height='200'%20filter='url(%23n)'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  opacity: calc(var(--stillness) * 0.062);
+  mix-blend-mode: soft-light;
+}
+
+/* Ambient drift.
+
+   Static grain reads as a dirty screen; grain that moves reads as light. It
+   steps rather than slides - a continuously interpolated background-position
+   would be a repaint every frame for no visible gain, while eight discrete
+   positions over five and a half seconds is eight repaints in five seconds.
+
+   Only in the galleries. --stillness is 1 exactly there and nowhere else, so
+   the price list and the checkout carry a still grain or none at all. Written
+   as an attribute selector rather than a style query so that it works in every
+   browser; the style query below is the belt to this pair of braces. */
+:root[data-room="gallery"] .atmos__grain {
+  animation: grain-drift 5.6s steps(1, end) infinite;
+}
+
+/* Paused by core/stillness.js when the tab is hidden or the layer is off
+   screen. An animation nobody can see is a battery bill nobody agreed to. */
+:root[data-ambient="paused"] .atmos__grain {
+  animation-play-state: paused;
+}
+
+@keyframes grain-drift {
+  0%    { background-position:   0px   0px; }
+  12.5% { background-position: -37px  19px; }
+  25%   { background-position:  23px -41px; }
+  37.5% { background-position: -19px -27px; }
+  50%   { background-position:  41px  13px; }
+  62.5% { background-position: -29px  37px; }
+  75%   { background-position:  17px -13px; }
+  87.5% { background-position: -41px -31px; }
+  100%  { background-position:   0px   0px; }
+}
+
+/* At --stillness 0 the atmosphere must cost nothing, not merely look like
+   nothing. A style query is the only way to branch on the scalar itself; where
+   it is unsupported the [data-stillness] mirror written by core/stillness.js
+   does the same job with an attribute. */
+@container style(--stillness: 0) {
+  .atmos__cove,
+  .atmos__grain { display: none; }
+}
+
+:root[data-stillness="0"] .atmos__cove,
+:root[data-stillness="0"] .atmos__grain,
+:root[data-room="consignment"] .atmos__cove,
+:root[data-room="consignment"] .atmos__grain {
+  display: none;
+}
+
+/* -----------------------------------------------------------------------------
+   THE HOUSE LIGHTS
+
+   The wall comes up once, on first arrival at the entrance, over --d-lights.
+
+   This declares only the STARTING state. The rise itself is a Web Animations
+   API animation driven by core/stillness.js, because it has to be interruptible
+   at any point mid-flight and accelerated to finish within --d-micro - and
+   retargeting a running CSS transition without a visible jump is considerably
+   harder than calling updatePlaybackRate on an animation object.
+
+   Note what is NOT here: no opacity, no cover, no scrim, no spinner. The page
+   is laid out, selectable, scrollable and clickable on the first frame. A
+   filter changes how the pixels are lit and nothing else. This is illumination,
+   not loading.
+
+   The chrome is deliberately left lit. The signage in a gallery is on before
+   you arrive; it is the wall that comes up. */
+:root[data-lights="dim"] #view,
+:root[data-lights="dim"] .atmos {
+  filter: brightness(0.55) contrast(0.9) saturate(0.92);
+}
+
+/* -----------------------------------------------------------------------------
+   ILLUMINATION
+
+   The only sanctioned way to bring a work onto the page. Work is never faded in
+   from zero and never scaled, rotated, tilted or parallaxed: it is lit. A
+   painting that fades up from nothing looks like a slow image load; a painting
+   that brightens looks like someone found the switch.
+
+   Applied by adding data-illuminate to the figure. The `both` fill means the
+   starting state applies before the animation begins, so there is no flash of
+   the fully-lit frame first.
+   -------------------------------------------------------------------------- */
+[data-illuminate] {
+  animation: illuminate var(--d-walk) var(--ease-hang) both;
+}
+
+@keyframes illuminate {
+  from { filter: brightness(0.7) contrast(0.93); }
+  to   { filter: none; }
+}
+
+/* -----------------------------------------------------------------------------
+   PRICE SWAPS
+
+   A price that changes must cross-fade over --d-ui. It must never count up:
+   rolling digits turn a number into a slot machine, and this site's entire
+   claim is that the number is stated plainly and at rest.
+
+   Two states, so a caller can fade the old block out and the new one in without
+   measuring anything. Both are opacity only - no movement, no scale.
+   -------------------------------------------------------------------------- */
+[data-price-swap="out"] {
+  animation: price-swap-out var(--d-ui) var(--ease-quiet) both;
+}
+
+[data-price-swap="in"] {
+  animation: price-swap-in var(--d-ui) var(--ease-quiet) both;
+}
+
+@keyframes price-swap-out { from { opacity: 1; } to { opacity: 0; } }
+@keyframes price-swap-in  { from { opacity: 0; } to { opacity: 1; } }
+
+/* -----------------------------------------------------------------------------
+   THE WALK TO THE WALL
+
+   Tier 1 of core/transition.js. The router wraps each navigation in
+   startViewTransition; core/transition.js gives the corridor plate and the wall
+   plate the same view-transition-name, and the browser then owns the geometry.
+
+   The default treatment for a matched pair is a cross-fade between two snapshots
+   inside a morphing box. That is wrong here twice over: the two snapshots are
+   the same painting, so the cross-fade is a dissolve of an image into itself
+   (which reads as a flicker), and a dissolve is a fade, which work does not do.
+
+   So the pair is stripped back to the group animation alone. `animation: none`
+   on the old and new images, `isolation: auto` on the pair so nothing is
+   composited in an isolated group, and both snapshots sized to fill the group
+   box with object-fit: cover. What is left is one rectangle travelling from
+   where the work hung in the corridor to where it hangs on the wall, at the
+   size arithmetic already decided - both views compute their height from the
+   same --work-h-cm expression, so the destination geometry is exact rather than
+   something the animation is guessing at.
+   -------------------------------------------------------------------------- */
+::view-transition-group(root) {
+  animation-duration: var(--d-fold);
+  animation-timing-function: var(--ease-quiet);
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: var(--d-fold);
+  animation-timing-function: var(--ease-quiet);
+}
+
+::view-transition-group(work-plate),
+::view-transition-group(work-label) {
+  animation-duration: var(--d-walk);
+  animation-timing-function: var(--ease-hang);
+}
+
+::view-transition-image-pair(work-plate),
+::view-transition-image-pair(work-label) {
+  isolation: auto;
+}
+
+::view-transition-old(work-plate),
+::view-transition-new(work-plate) {
+  animation: none;
+  mix-blend-mode: normal;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* The label is text rather than a painting, so it is allowed to cross-fade
+   while it travels; stretching a line of type with object-fit: cover would
+   distort the letterforms. */
+::view-transition-old(work-label),
+::view-transition-new(work-label) {
+  mix-blend-mode: normal;
+  height: 100%;
+  object-fit: fill;
+}
+
+/* -----------------------------------------------------------------------------
+   THE GUARANTEES
+
+   Everything below this line exists to make a promise unbreakable by any
+   component written later.
+   -------------------------------------------------------------------------- */
+
+/* Consignment is silent.
+
+   --stillness is already 0 here, so every animation that reads the scalar is
+   already dead. This closes the remaining door: a component that hard-codes a
+   transition, or an animation added in six months by someone who has not read
+   this file, still cannot move anything on the checkout.
+
+   !important is used in exactly two places on this site: the reduced-motion
+   block in tokens.css, and here. Both are stated laws of the project rather
+   than one component's local opinion, which is the only justification that has
+   ever been good enough for it.
+
+   Durations go to zero rather than `animation: none` so that an animation
+   written with `both` fill still applies its end state - killing the animation
+   outright would leave an element stuck at its unstyled starting values. */
+:root[data-room="consignment"] *,
+:root[data-room="consignment"] *::before,
+:root[data-room="consignment"] *::after {
+  animation-duration: 0s !important;
+  animation-delay: 0s !important;
+  transition-duration: 0s !important;
+  transition-delay: 0s !important;
+}
+
+/* Reduced motion.
+
+   tokens.css already zeroes every duration token and the scalar itself. Two
+   things it cannot reach are the view-transition pseudo-elements, which are
+   generated outside the document tree and so are untouched by a `*` selector,
+   and the house lights, which are driven from script. The first is handled
+   here; the second is handled by core/stillness.js refusing to run at all. */
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+
+  .atmos__grain { display: none; }
+
+  [data-illuminate] { animation: none; }
+}
+
+/* Increased contrast drops the atmosphere along with the softened greys:
+   texture over type is the first thing to go when someone has asked for
+   legibility. */
+@media (prefers-contrast: more) {
+  .atmos { display: none; }
+}
+
+/* Forced colours replaces the palette wholesale. A gradient and a noise field
+   have nothing to contribute to a page painted in the user's own two colours,
+   and blend modes there produce genuinely unpredictable results. */
+@media (forced-colors: active) {
+  .atmos { display: none; }
+
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none;
+  }
+}
+
+/* Nothing atmospheric survives onto paper. print.css is imported last and owns
+   the page geometry; this is only the part of that job which belongs here. */
+@media print {
+  .atmos { display: none; }
+
+  [data-illuminate],
+  [data-price-swap] { animation: none; }
+}

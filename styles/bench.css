@@ -1,0 +1,1089 @@
+/* =============================================================================
+   THE PRINT BENCH — /works/:slug/print/
+
+   The ruler, the loupe, the proof, the tabs and the download studio.
+
+   Three rules this file keeps, because the rest of the site depends on them:
+
+     1. Every colour is a token. There is not one literal below.
+     2. Every atmospheric duration is multiplied by --stillness, so the bench
+        (0.4) is calmer than the galleries and consignment (0) is inert. A
+        reduced-motion preference zeroes the scalar in tokens.css, and nothing
+        here can put the motion back.
+     3. --radius is 0 and stays 0, and box-shadow appears on exactly one thing:
+        the artwork plate, which is a physical object hanging on a wall.
+
+   The two pointer surfaces — the ruler track and the loupe stage — carry
+   `touch-action: none`, without which a touch drag scrolls the page instead of
+   sizing the work.
+   ========================================================================== */
+
+.bench {
+  padding: var(--s-6) var(--gutter) var(--s-8);
+  max-width: 96rem;
+  margin-inline: auto;
+}
+
+/* -----------------------------------------------------------------------------
+   Head
+   -------------------------------------------------------------------------- */
+.bench__head {
+  display: grid;
+  gap: var(--s-2);
+  padding-bottom: var(--s-4);
+  border-bottom: 1px solid var(--rule);
+}
+
+.bench__title {
+  font-size: var(--t-7);
+  margin: 0;
+}
+
+.bench__meta,
+.bench__links {
+  color: var(--fg-2);
+}
+
+.bench__links {
+  font-size: var(--t-2);
+}
+
+/* -----------------------------------------------------------------------------
+   The ladder — the whole price list, at rest, before anything is touched.
+   -------------------------------------------------------------------------- */
+.bench__ladder {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  gap: var(--s-4) var(--s-5);
+  margin: var(--s-5) 0 var(--s-6);
+  padding: var(--s-4) 0;
+  border-block: 1px solid var(--rule);
+}
+
+.bench__ladder-item {
+  display: grid;
+  gap: var(--s-1);
+  align-content: start;
+}
+
+.bench__ladder-item dt {
+  color: var(--fg-2);
+}
+
+.bench__ladder-item dd {
+  margin: 0;
+}
+
+.bench__ladder-item .price {
+  font-size: var(--t-5);
+  color: var(--fg);
+}
+
+/* -----------------------------------------------------------------------------
+   Body
+   -------------------------------------------------------------------------- */
+.bench__body {
+  display: grid;
+  gap: var(--s-6);
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@media (min-width: 64rem) {
+  .bench__body {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: var(--s-7);
+    align-items: start;
+  }
+
+  .bench__view {
+    position: sticky;
+    top: 0;
+    align-self: start;
+  }
+}
+
+/* -----------------------------------------------------------------------------
+   The hang.
+
+   The block is exactly two centre-lines tall and its contents are centred, so
+   the midline of the work falls on --centre-line measured from the top of the
+   block — the same distance on every route and at every breakpoint. That is the
+   whole trick: nothing here computes a position, it just uses the one number.
+   -------------------------------------------------------------------------- */
+.bench__hang {
+  position: relative;
+  height: calc(var(--centre-line) * 2);
+  min-height: 18rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s-5);
+  background:
+    linear-gradient(
+      to bottom,
+      var(--wall) 0%,
+      color-mix(in oklab, var(--wall) calc(100% - 12% * var(--stillness)), var(--wall-deep)) 62%,
+      var(--wall-deep) 100%
+    );
+}
+
+/* The visitor, 170cm, for scale. Positioned so the eyeline lands near the
+   hanging line, which is where a museum puts it. */
+.bench__human {
+  align-self: flex-start;
+  margin-top: calc(var(--centre-line) - 15 * var(--cm));
+  height: calc(170 * var(--cm));
+  width: auto;
+  flex: none;
+  fill: var(--rule-strong);
+  opacity: 0.85;
+}
+
+.bench__plate {
+  position: relative;
+  flex: none;
+  width: calc(var(--w, 40) * var(--cm));
+  height: calc(var(--h, 50) * var(--cm));
+  min-width: 2px;
+  min-height: 2px;
+  margin: 0;
+  background:
+    linear-gradient(140deg, var(--wash-a, var(--wall-deep)), var(--wash-b, var(--rule)) 55%, var(--wash-c, var(--wall-deep)));
+  /* The only box-shadow on the page. It is here because a painting is an object
+     with a millimetre of standoff from the wall, and the contact shadow is what
+     tells the eye that. */
+  box-shadow: var(--shadow-contact), var(--shadow-cast);
+  transition: width calc(var(--d-fold) * var(--stillness)) var(--ease-hang),
+              height calc(var(--d-fold) * var(--stillness)) var(--ease-hang);
+}
+
+.bench__plate-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* Work is illuminated, never faded in from nothing. */
+  filter: brightness(calc(0.94 + 0.06 * var(--stillness))) contrast(1.02);
+}
+
+.bench__plate[data-image="missing"] .bench__plate-img {
+  display: none;
+}
+
+.bench__scalebar {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  margin-top: var(--s-4);
+  color: var(--fg-2);
+}
+
+.bench__scalebar span {
+  display: block;
+  height: 0.5rem;
+  border: 1px solid var(--rule-strong);
+  border-top: 0;
+  min-width: 1px;
+}
+
+.bench__size {
+  margin-top: var(--s-2);
+  color: var(--fg-2);
+}
+
+/* =============================================================================
+   THE RULER
+   ========================================================================== */
+.ruler {
+  display: grid;
+  gap: var(--s-1);
+  margin: var(--s-3) 0 var(--s-4);
+  user-select: none;
+}
+
+.ruler__scale {
+  position: relative;
+  height: 1.9rem;
+  margin-inline: 1.25rem;
+}
+
+.ruler__tick {
+  position: absolute;
+  bottom: 0;
+  width: 1px;
+  height: 0.4rem;
+  background: var(--rule);
+  transform: translateX(-0.5px);
+}
+
+.ruler__tick--major {
+  height: 0.85rem;
+  background: var(--rule-strong);
+}
+
+.ruler__tick-label {
+  position: absolute;
+  top: 0;
+  transform: translateX(-50%);
+  font-size: var(--t-1);
+  letter-spacing: 0.06em;
+  color: var(--fg-3);
+  white-space: nowrap;
+}
+
+.ruler__track {
+  position: relative;
+  height: 2.75rem;                 /* a 44px pointer target, not a hairline */
+  margin-inline: 1.25rem;
+  border-top: 1px solid var(--rule-strong);
+  touch-action: none;              /* a touch drag sizes the work, not the page */
+  cursor: ew-resize;
+}
+
+.ruler[data-mode="original"] .ruler__track {
+  cursor: not-allowed;
+}
+
+.ruler__fill {
+  position: absolute;
+  inset-block-start: -1px;
+  inset-inline-start: 0;
+  height: 1px;
+  background: var(--accent);
+}
+
+.ruler__detents {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.ruler__detent {
+  position: absolute;
+  top: 0;
+  width: 1px;
+  height: 0.7rem;
+  background: var(--rule-strong);
+  transform: translateX(-0.5px);
+}
+
+.ruler__detent[data-current="true"] {
+  background: var(--accent);
+  width: 2px;
+  height: 1rem;
+}
+
+.ruler__detent[data-disabled="true"] {
+  background: var(--rule);
+  height: 0.35rem;
+}
+
+.ruler__detent-label {
+  position: absolute;
+  top: 1rem;
+  transform: translateX(-50%);
+  font-size: var(--t-1);
+  color: var(--fg-3);
+  white-space: nowrap;
+}
+
+.ruler__detent-label[data-disabled="true"] {
+  text-decoration: line-through;
+}
+
+.ruler__handle {
+  position: absolute;
+  top: -0.85rem;
+  left: 0;
+  width: 2.75rem;
+  height: 3.6rem;
+  margin-inline-start: -1.375rem;   /* centre the 44px target on the value */
+  display: grid;
+  justify-items: center;
+  cursor: grab;
+}
+
+.ruler[data-dragging] .ruler__handle {
+  cursor: grabbing;
+}
+
+.ruler__handle[data-snapping="true"],
+.ruler__fill[data-snapping="true"] {
+  /* The one place --ease-detent is used on this site. */
+  transition: left calc(var(--d-detent) * var(--stillness)) var(--ease-detent),
+              width calc(var(--d-detent) * var(--stillness)) var(--ease-detent);
+}
+
+.ruler__blade {
+  grid-area: 1 / 1;
+  align-self: start;
+  width: 2px;
+  height: 1.7rem;
+  background: var(--accent);
+}
+
+.ruler[data-mode="original"] .ruler__blade {
+  background: var(--fg-3);
+}
+
+.ruler[data-between="true"] .ruler__blade {
+  background: var(--fg-3);
+}
+
+.ruler__bubble {
+  grid-area: 1 / 1;
+  align-self: end;
+  justify-self: center;
+  white-space: nowrap;
+  font-size: var(--t-1);
+  letter-spacing: 0.08em;
+  color: var(--fg);
+  background: var(--paper);
+  border: 1px solid var(--rule-strong);
+  padding: 0.1rem var(--s-2);
+  pointer-events: none;
+}
+
+.ruler__handle[data-edge="start"] .ruler__bubble { transform: translateX(28%); }
+.ruler__handle[data-edge="end"] .ruler__bubble { transform: translateX(-28%); }
+
+.ruler__note {
+  margin-inline: 1.25rem;
+  color: var(--fg-3);
+  text-transform: none;
+  letter-spacing: 0.04em;
+}
+
+/* =============================================================================
+   THE LOUPE
+   ========================================================================== */
+.loupe {
+  margin: var(--s-5) 0 0;
+  display: grid;
+  gap: var(--s-3);
+}
+
+.loupe__frame {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 6.5rem;
+  gap: var(--s-3);
+  align-items: start;
+}
+
+.loupe__stage {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  background: var(--wall-deep);
+  border: 1px solid var(--rule);
+  overflow: hidden;
+  cursor: grab;
+  touch-action: none;
+}
+
+.loupe__stage[data-dragging] { cursor: grabbing; }
+
+.loupe__canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.loupe__crosshair {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  width: var(--s-4);
+  height: var(--s-4);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  background:
+    linear-gradient(var(--paper), var(--paper)) center / 100% 1px no-repeat,
+    linear-gradient(var(--paper), var(--paper)) center / 1px 100% no-repeat;
+  opacity: calc(0.35 + 0.25 * var(--stillness));
+  mix-blend-mode: difference;
+}
+
+.loupe__nav {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  border: 1px solid var(--rule);
+  background: var(--wall-deep);
+  padding: 0;
+}
+
+.loupe__nav-image {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0.75;
+}
+
+.loupe__nav-rect {
+  position: absolute;
+  border: 1px solid var(--accent);
+  min-width: 2px;
+  min-height: 2px;
+  pointer-events: none;
+}
+
+.loupe__unavailable {
+  grid-column: 1 / -1;
+  border: 1px solid var(--rule);
+  padding: var(--s-4);
+  background: var(--paper);
+}
+
+.loupe__caption-block {
+  display: grid;
+  gap: var(--s-1);
+}
+
+.loupe__caption {
+  font-size: var(--t-3);
+  color: var(--fg);
+}
+
+.loupe__detail,
+.loupe__position {
+  color: var(--fg-3);
+  text-transform: none;
+  letter-spacing: 0.04em;
+}
+
+.loupe__toggle {
+  justify-self: start;
+  margin-top: var(--s-2);
+  border: 1px solid var(--rule-strong);
+  padding: var(--s-2) var(--s-3);
+  color: var(--fg);
+  background: var(--paper);
+}
+
+.loupe__toggle[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* =============================================================================
+   THE PROOF
+   ========================================================================== */
+.proof {
+  margin: var(--s-4) 0 0;
+  display: grid;
+  gap: var(--s-3);
+}
+
+.proof__frame {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 5.5rem;
+  gap: var(--s-3);
+  align-items: start;
+}
+
+.proof__stage {
+  --split: 50%;
+  position: relative;
+  border: 1px solid var(--rule);
+  background: var(--wall-deep);
+  overflow: hidden;
+  touch-action: none;
+  min-height: 8rem;
+  aspect-ratio: 1 / 1;
+}
+
+.proof__canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  image-rendering: auto;
+}
+
+.proof__canvas--good {
+  clip-path: inset(0 0 0 var(--split));
+}
+
+.proof__divider {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--split);
+  width: 2.5rem;
+  margin-inline-start: -1.25rem;
+  cursor: ew-resize;
+  display: grid;
+  justify-items: center;
+}
+
+.proof__divider::before {
+  content: "";
+  width: 1px;
+  height: 100%;
+  background: var(--paper);
+  mix-blend-mode: difference;
+}
+
+.proof__tag {
+  position: absolute;
+  bottom: 0;
+  font-size: var(--t-1);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--fg);
+  background: var(--paper);
+  padding: 0.15rem var(--s-2);
+  pointer-events: none;
+}
+
+.proof__tag--left { left: 0; }
+.proof__tag--right { right: 0; }
+
+.proof__nav {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  border: 1px solid var(--rule);
+  background: var(--wall-deep);
+  padding: 0;
+}
+
+.proof__nav-image {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0.75;
+}
+
+.proof__nav-rect {
+  position: absolute;
+  inset: 0;
+  border: 1px solid var(--accent);
+  pointer-events: none;
+  opacity: 0;
+}
+
+.proof__caption {
+  display: grid;
+  gap: var(--s-3);
+}
+
+.proof__status {
+  color: var(--fg-2);
+  text-transform: none;
+  letter-spacing: 0.04em;
+}
+
+.proof__metrics {
+  display: grid;
+  gap: var(--s-2);
+  border-block: 1px solid var(--rule);
+  padding: var(--s-3) 0;
+}
+
+.proof__row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--s-2);
+  align-items: baseline;
+  font-size: var(--t-2);
+}
+
+.proof__row--head {
+  color: var(--fg-2);
+  font-size: var(--t-1);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.proof__row-label { color: var(--fg-2); }
+.proof__row-left { color: var(--fg-2); }
+.proof__row-right { color: var(--fg); }
+
+.proof__row-note {
+  grid-column: 1 / -1;
+  font-size: var(--t-1);
+  color: var(--fg-3);
+  line-height: var(--lh-snug);
+}
+
+.proof__explain {
+  font-size: var(--t-2);
+  color: var(--fg-2);
+}
+
+.proof__method {
+  color: var(--fg-3);
+  text-transform: none;
+  letter-spacing: 0.04em;
+  line-height: var(--lh-snug);
+}
+
+.proof[data-state="working"] .proof__stage {
+  /* Illumination, not motion: the panel dims while it is thinking. */
+  filter: brightness(0.82);
+  transition: filter calc(var(--d-ui) * var(--stillness)) var(--ease-quiet);
+}
+
+/* =============================================================================
+   TABS
+   ========================================================================== */
+.tabs {
+  display: flex;
+  gap: var(--s-4);
+  border-bottom: 1px solid var(--rule);
+  margin-bottom: var(--s-5);
+}
+
+.tabs__tab {
+  position: relative;
+  padding: var(--s-3) 0 var(--s-3);
+  font-family: var(--font-ui);
+  font-size: var(--t-1);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: var(--fg-3);
+  background: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+}
+
+.tabs__tab[aria-selected="true"] {
+  color: var(--fg);
+  border-bottom-color: var(--accent);
+}
+
+.tabs__tab:hover {
+  color: var(--fg);
+}
+
+/* =============================================================================
+   PANELS AND FIELDS
+   ========================================================================== */
+.panel {
+  display: grid;
+  gap: var(--s-5);
+}
+
+.field {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: var(--s-3);
+}
+
+.field > legend {
+  padding: 0;
+  color: var(--fg-2);
+  font-family: var(--font-ui);
+  font-size: var(--t-1);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.option {
+  display: grid;
+  grid-template-columns: 1.1rem minmax(0, 1fr);
+  gap: var(--s-3);
+  align-items: start;
+  padding: var(--s-2) 0;
+  border-top: 1px solid var(--rule);
+  cursor: pointer;
+}
+
+.option:first-of-type {
+  border-top: 0;
+}
+
+.option input {
+  margin: 0.25rem 0 0;
+  accent-color: var(--accent);
+}
+
+.option__body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0 var(--s-3);
+}
+
+.option__name {
+  font-size: var(--t-3);
+  color: var(--fg-2);
+}
+
+.option__price {
+  color: var(--fg-2);
+  text-align: end;
+}
+
+.option__blurb,
+.option__limit {
+  grid-column: 1 / -1;
+  font-size: var(--t-2);
+  color: var(--fg-3);
+  line-height: var(--lh-snug);
+}
+
+.option__limit {
+  text-transform: none;
+  letter-spacing: 0.04em;
+}
+
+.option input:checked + .option__body .option__name {
+  color: var(--fg);
+}
+
+.option--unavailable {
+  cursor: not-allowed;
+}
+
+.option--unavailable .option__name,
+.option--unavailable .option__blurb {
+  color: var(--fg-3);
+}
+
+/* -----------------------------------------------------------------------------
+   Licence terms — plain English, at rest, never behind a disclosure.
+   -------------------------------------------------------------------------- */
+.terms {
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  padding: var(--s-3) var(--s-4);
+  display: grid;
+  gap: var(--s-2);
+}
+
+.terms__list {
+  display: grid;
+  gap: var(--s-1);
+  font-size: var(--t-2);
+  color: var(--fg-2);
+  list-style: none;
+  padding: 0;
+}
+
+.terms__list li {
+  padding-inline-start: var(--s-3);
+  position: relative;
+}
+
+.terms__list li::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0.62em;
+  width: var(--s-2);
+  height: 1px;
+  background: var(--rule-strong);
+}
+
+/* -----------------------------------------------------------------------------
+   The three linked inputs
+   -------------------------------------------------------------------------- */
+.linked {
+  border: 1px solid var(--rule);
+  padding: var(--s-4);
+  display: grid;
+  gap: var(--s-3);
+}
+
+.linked__row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+  gap: var(--s-3);
+}
+
+.linked__item {
+  display: grid;
+  gap: var(--s-1);
+}
+
+.linked__item input {
+  width: 100%;
+  padding: var(--s-2) var(--s-3);
+  border: 1px solid var(--rule-strong);
+  background: var(--paper);
+  color: var(--fg);
+  font-size: var(--t-3);
+}
+
+.quality {
+  font-size: var(--t-2);
+  color: var(--fg-2);
+  margin: 0;
+}
+
+.quality[data-grade="excellent"],
+.quality[data-grade="good"] { color: var(--ok); }
+.quality[data-grade="marginal"] { color: var(--fg-2); }
+.quality[data-grade="insufficient"] { color: var(--err); }
+
+.slider {
+  display: grid;
+  gap: var(--s-2);
+}
+
+.slider input[type="range"] {
+  width: 100%;
+  accent-color: var(--accent);
+}
+
+.estimate {
+  color: var(--fg-3);
+  text-transform: none;
+  letter-spacing: 0.04em;
+  line-height: var(--lh-snug);
+}
+
+/* -----------------------------------------------------------------------------
+   The price block
+   -------------------------------------------------------------------------- */
+.stat {
+  border-top: 1px solid var(--rule-strong);
+  padding-top: var(--s-3);
+  display: grid;
+  gap: var(--s-2);
+}
+
+.stat .label {
+  color: var(--fg-2);
+}
+
+.price--lead {
+  font-size: var(--t-6);
+  line-height: var(--lh-tight);
+  color: var(--fg);
+  /* Prices cross-fade; digits never count up. */
+  transition: opacity calc(var(--d-ui) * var(--stillness)) var(--ease-quiet);
+}
+
+.breakdown {
+  display: grid;
+  gap: var(--s-1);
+  margin: var(--s-2) 0 0;
+  font-size: var(--t-2);
+}
+
+.breakdown > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--s-3);
+  color: var(--fg-3);
+}
+
+.breakdown dt,
+.breakdown dd {
+  margin: 0;
+}
+
+.alert {
+  border-inline-start: 2px solid var(--err);
+  padding: var(--s-2) var(--s-3);
+  margin: 0;
+  color: var(--err);
+  font-size: var(--t-2);
+  background: var(--paper);
+}
+
+.fineprint {
+  color: var(--fg-3);
+  text-transform: none;
+  letter-spacing: 0.04em;
+  line-height: var(--lh-snug);
+  margin: 0;
+}
+
+/* -----------------------------------------------------------------------------
+   Calls to action
+   -------------------------------------------------------------------------- */
+.cta {
+  justify-self: start;
+  display: inline-block;
+  padding: var(--s-3) var(--s-5);
+  border: 1px solid var(--fg);
+  background: var(--fg);
+  color: var(--bg-0);
+  font-family: var(--font-ui);
+  font-size: var(--t-1);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background calc(var(--d-micro) * var(--stillness)) var(--ease-quiet),
+              color calc(var(--d-micro) * var(--stillness)) var(--ease-quiet);
+}
+
+.cta:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--bg-0);
+}
+
+.cta[disabled] {
+  background: transparent;
+  border-color: var(--rule-strong);
+  color: var(--fg-3);
+  cursor: not-allowed;
+}
+
+.cta--quiet {
+  background: transparent;
+  border-color: var(--rule-strong);
+  color: var(--fg);
+}
+
+.cta--quiet:hover {
+  background: transparent;
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* =============================================================================
+   THE STUDIO — rendering, with real stages rather than a decorative bar
+   ========================================================================== */
+.studio,
+.proof-block {
+  border-top: 1px solid var(--rule);
+  padding-top: var(--s-4);
+  display: grid;
+  gap: var(--s-3);
+}
+
+.studio__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-3);
+}
+
+.studio__status {
+  color: var(--fg-2);
+  text-transform: none;
+  letter-spacing: 0.04em;
+  line-height: var(--lh-snug);
+  min-height: 1.4em;
+}
+
+.stages {
+  display: grid;
+  gap: var(--s-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stages__item {
+  display: grid;
+  grid-template-columns: 1rem minmax(0, 1fr);
+  gap: var(--s-3);
+  align-items: baseline;
+  font-size: var(--t-2);
+  color: var(--fg-3);
+}
+
+.stages__mark {
+  width: 0.5rem;
+  height: 0.5rem;
+  border: 1px solid var(--rule-strong);
+  align-self: center;
+}
+
+.stages__item[data-state="running"] {
+  color: var(--fg);
+}
+
+.stages__item[data-state="running"] .stages__mark {
+  border-color: var(--accent);
+  background: var(--accent);
+}
+
+.stages__item[data-state="done"] {
+  color: var(--fg-2);
+}
+
+.stages__item[data-state="done"] .stages__mark {
+  background: var(--rule-strong);
+  border-color: var(--rule-strong);
+}
+
+.stages__name {
+  color: inherit;
+}
+
+.stages__detail {
+  grid-column: 2;
+  color: var(--fg-3);
+  text-transform: none;
+  letter-spacing: 0.04em;
+  line-height: var(--lh-snug);
+}
+
+/* =============================================================================
+   Missing work
+   ========================================================================== */
+.bench--missing {
+  padding: var(--s-8) var(--gutter);
+  display: grid;
+  gap: var(--s-4);
+}
+
+/* =============================================================================
+   Narrow screens
+   ========================================================================== */
+@media (max-width: 40rem) {
+  .loupe__frame,
+  .proof__frame {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .loupe__nav,
+  .proof__nav {
+    width: 6rem;
+    aspect-ratio: 3 / 4;
+  }
+
+  .tabs {
+    gap: var(--s-3);
+  }
+}
+
+/* =============================================================================
+   Forced colours.
+
+   The palette is replaced by the user's own. What must survive is the structure
+   that was carrying meaning in colour: which detent is current, which stage is
+   running, and where the comparison divider is.
+   ========================================================================== */
+@media (forced-colors: active) {
+  .ruler__blade,
+  .ruler__detent[data-current="true"],
+  .ruler__fill {
+    background: Highlight;
+    forced-color-adjust: none;
+  }
+
+  .stages__item[data-state="running"] .stages__mark {
+    background: Highlight;
+    forced-color-adjust: none;
+  }
+
+  .proof__divider::before {
+    background: CanvasText;
+    mix-blend-mode: normal;
+    forced-color-adjust: none;
+  }
+
+  .bench__plate {
+    border: 1px solid CanvasText;
+  }
+
+  .tabs__tab[aria-selected="true"] {
+    border-bottom-color: Highlight;
+  }
+}

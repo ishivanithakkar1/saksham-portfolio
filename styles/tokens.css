@@ -1,0 +1,329 @@
+/* =============================================================================
+   CENTRE LINE — design tokens
+   =============================================================================
+
+   The single source of truth for every colour, size, space and duration on this
+   site. Colour literals are not permitted anywhere else; if a value is needed
+   twice it belongs here.
+
+   THEME STRUCTURE — the order below is deliberate and must not be rearranged.
+
+     :root                                   complete LIGHT palette, every token
+     @media (prefers-color-scheme: dark)     dark overrides, guarded so an
+       :root:not([data-theme="light"])       explicit light choice still wins
+     :root[data-theme="dark"]                the same dark overrides again, so
+                                             the manual toggle wins in both
+                                             directions
+
+   No colour may have its ONLY definition inside a media query or a [data-theme]
+   block. A page that inherits a missing token renders transparent, and a
+   transparent artifact borrows whatever ground the host paints behind it.
+
+   DARK IS THE PRIMARY, AUTHORED THEME. The work here carries deep values; on a
+   pale ground the eye adapts to the page and the artwork's shadows crush to mud.
+   Light mode is fully authored, and is the default for print.
+   ========================================================================== */
+
+:root {
+  /* --- Light: "Daylight Room" ------------------------------------------- */
+  --bg-0: #f1efea;          /* page ground, plaster */
+  --wall: #f1efea;          /* wall plane; the cove gradient separates it */
+  --wall-deep: #e4e0d7;     /* cove falloff, sheet-thickness edge */
+  --paper: #fbfaf8;         /* labels, forms, certificate, ledger rows */
+
+  --fg: #14130f;            /* primary ink            16.14:1 on --bg-0 */
+  --fg-2: #55524a;          /* captions, didactic      7.31:1 */
+  --fg-3: #7c776c;          /* disabled / em-dash      4.62:1 — only >= 19px */
+
+  --rule: #d3cfc4;          /* hairlines (decorative) */
+  --rule-strong: #a9a396;   /* header rules, active tick   3.02:1 */
+
+  --accent: #8a1e12;        /* acquisition rule, active detent   8.42:1 */
+  --accent-alt: #4a463e;    /* substitute when a work clashes    8.90:1 */
+
+  --focus-in: #1f4fd8;      /* focus ring inner        5.31:1 */
+  --focus-out: #fbfaf8;     /* focus ring outer */
+
+  --ok: #2f6b4f;            /* validated field         5.14:1 */
+  --err: #8a2b1f;           /* error text              7.63:1 */
+
+  --shadow-contact: 0 1px 2px rgb(20 19 15 / 18%);
+  --shadow-cast: 0 18px 42px -12px rgb(20 19 15 / 22%);
+
+  color-scheme: light dark;
+
+  /* --- Type -------------------------------------------------------------
+     The design calls for self-hosted Newsreader and Inter. Neither is bundled:
+     the site ships with zero external requests and no binary assets beyond the
+     artwork, and shipping unlicensed font files would be worse than using a
+     good stack. These are the metric-matched fallbacks from the spec, promoted
+     to first choice. Dropping the real faces in later means adding two
+     @font-face rules and prepending two family names — nothing else changes,
+     because the size-adjust values below already match their metrics.        */
+  --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, ui-serif, serif;
+  --font-ui: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --font-system: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --t-1: 0.6875rem;   /* 11px — didactic label, nav, accession, ticks */
+  --t-2: 0.8125rem;   /* 13px — catalogue table, footnotes */
+  --t-3: 0.9375rem;   /* 15px — body, forms, curatorial note */
+  --t-4: 1.1875rem;   /* 19px — lede, sub-heads */
+  --t-5: 1.5rem;      /* 24px — price */
+  --t-6: 2.125rem;    /* 34px — totals, room titles */
+  --t-7: clamp(3rem, 7vw, 6.5rem);  /* page title only, once per page */
+
+  --lh-tight: 1.02;
+  --lh-snug: 1.28;
+  --lh-prose: 1.62;
+
+  /* --- Space ------------------------------------------------------------ */
+  --s-1: 0.25rem;   /* 4  */
+  --s-2: 0.5rem;    /* 8  */
+  --s-3: 0.75rem;   /* 12 */
+  --s-4: 1.25rem;   /* 20 */
+  --s-5: 2rem;      /* 32 */
+  --s-6: 3.25rem;   /* 52 */
+  --s-7: 5.25rem;   /* 84 */
+  --s-8: 8.5rem;    /* 136 */
+
+  --gutter: clamp(1.25rem, 6vw, 8.25rem);
+  --rail: 17.5rem;          /* right rail: dimensions, material, price */
+
+  /* --- Hang geometry ----------------------------------------------------
+     The museum hangs on a 152cm centre line. This is that line, and it never
+     moves — not between routes, not between breakpoints. It is what makes the
+     corridor read as walking past work rather than scrolling a grid.        */
+  --centre-line: 48vh;
+  --air: 22vh;              /* minimum empty wall above and below a hung work */
+
+  /* THE UNIT. One number governs the entire museum: it converts a real
+     centimetre of artwork into CSS pixels. A 30cm etching is genuinely a
+     small thing next to a 240cm canvas because both are sized through this.
+     Overridden at runtime by scale.js when the visitor calibrates their own
+     wall.
+
+     The preferred value is viewport-relative so the room scales with the
+     window while every work stays in correct proportion to every other. The
+     bounds keep it sane on extremes: on a very short window a 200cm canvas
+     would otherwise vanish, and on a very tall one it would overflow so far
+     that the composition is lost.
+
+     Sanity check at a 900px-tall viewport: 0.24vh = 2.16px/cm, so the largest
+     work in the catalogue (200cm) is 432px tall and the smallest (38cm) is
+     82px. That is the intended relationship - one fills the wall, the other is
+     a small thing you lean toward - and it leaves room for the 22vh of air
+     above and below.
+
+     These numbers were wrong at first (a 0.62px ceiling rendered every canvas
+     at thumbnail size) and were fixed by measuring a real render. */
+  --cm: clamp(0.6px, 0.24vh, 2.6px);
+
+  /* --- Motion ----------------------------------------------------------- */
+  --ease-hang: cubic-bezier(0.16, 1, 0.30, 1);      /* arrivals: fast, long settle */
+  --ease-quiet: cubic-bezier(0.65, 0, 0.35, 1);     /* anything reversible */
+  --ease-detent: cubic-bezier(0.34, 1.26, 0.64, 1); /* ONLY the edition snap */
+
+  --d-micro: 120ms;
+  --d-ui: 180ms;
+  --d-fold: 420ms;
+  --d-walk: 620ms;
+  --d-lights: 900ms;
+  --d-detent: 240ms;
+
+  /* Radius is zero everywhere. A museum has no rounded corners. */
+  --radius: 0;
+}
+
+/* -----------------------------------------------------------------------------
+   Dark — "After Hours". The authored default.
+   Guarded with :not([data-theme="light"]) so an explicit light choice survives a
+   dark system preference.
+   -------------------------------------------------------------------------- */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg-0: #0b0b0d;
+    --wall: #131210;        /* warm basalt, top of the cove gradient */
+    --wall-deep: #0b0b0d;
+    --paper: #1a1917;
+
+    --fg: #e8e4dc;          /* 15.51:1 on --bg-0 */
+    --fg-2: #a9a399;        /*  7.85:1 */
+    --fg-3: #7e786d;        /*  4.51:1 — only >= 19px */
+
+    --rule: #2b2926;
+    --rule-strong: #4a4740;
+
+    --accent: #d9583c;      /*  5.07:1 */
+    --accent-alt: #b9b3a6;  /*  8.60:1 */
+
+    --focus-in: #e4c378;    /*  9.94:1 */
+    --focus-out: #0b0b0d;
+
+    --ok: #6fbf9a;
+    --err: #e4796b;
+
+    --shadow-contact: 0 1px 2px rgb(0 0 0 / 55%);
+    --shadow-cast: 0 22px 52px -14px rgb(0 0 0 / 62%);
+  }
+}
+
+/* The manual toggle. Identical values, higher specificity, so choosing dark on a
+   light system works exactly as well as the reverse. */
+:root[data-theme="dark"] {
+  --bg-0: #0b0b0d;
+  --wall: #131210;
+  --wall-deep: #0b0b0d;
+  --paper: #1a1917;
+
+  --fg: #e8e4dc;
+  --fg-2: #a9a399;
+  --fg-3: #7e786d;
+
+  --rule: #2b2926;
+  --rule-strong: #4a4740;
+
+  --accent: #d9583c;
+  --accent-alt: #b9b3a6;
+
+  --focus-in: #e4c378;
+  --focus-out: #0b0b0d;
+
+  --ok: #6fbf9a;
+  --err: #e4796b;
+
+  --shadow-contact: 0 1px 2px rgb(0 0 0 / 55%);
+  --shadow-cast: 0 22px 52px -14px rgb(0 0 0 / 62%);
+}
+
+/* -----------------------------------------------------------------------------
+   The stillness scalar.
+
+   One registered custom property, inherited, that falls from 1 in the galleries
+   to exactly 0 at checkout. Everything atmospheric multiplies by it: grain
+   opacity, the cove gradient, transition durations. At --stillness: 0 the page
+   is inert, maximum contrast, no motion, no texture.
+
+   This is the mechanism that makes "spectacle can never sit between a collector
+   and a price" a property of the CSS rather than a promise in a document.
+
+   @property is what makes it interpolable and type-checked; without the
+   registration it would be an untyped string and could not be animated.
+   -------------------------------------------------------------------------- */
+@property --stillness {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 1;
+}
+
+/**
+ * --cm is registered for a reason that is easy to miss.
+ *
+ * An UNREGISTERED custom property is stored as a token stream, so
+ * getComputedStyle(el).getPropertyValue('--cm') hands back the literal text
+ * "clamp(0.6px, 0.24vh, 2.6px)" rather than a length. scale.js parseFloat()s
+ * that, gets NaN, and quietly falls back to a fabricated number - so wall
+ * calibration, the scale bar and the "fits my wall" filter were all computing
+ * against a figure that had nothing to do with what was on screen.
+ *
+ * Registering it with a <length> syntax makes the cascade resolve the clamp, and
+ * getPropertyValue returns the used value in pixels, which is what every caller
+ * already assumed it was getting.
+ */
+@property --cm {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 1px;
+}
+
+:root {
+  --stillness: 1;
+}
+
+/* Galleries keep their atmosphere; the commercial rooms shed it, monotonically. */
+:root[data-room="gallery"] { --stillness: 1; }
+:root[data-room="catalogue"] { --stillness: 0.55; }
+:root[data-room="bench"] { --stillness: 0.4; }
+:root[data-room="collection"] { --stillness: 0.25; }
+:root[data-room="consignment"] { --stillness: 0; }
+
+/* -----------------------------------------------------------------------------
+   Reduced motion. Authoritative: it zeroes the scalar as well as the durations,
+   so an animation that reads --stillness cannot reintroduce movement.
+
+   !important is banned everywhere else on this site and permitted only here,
+   because a user's stated accessibility preference must beat any component's
+   local opinion.
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  /* `:root[data-room]` and not just `:root`.
+     The room table above sets --stillness with a (0,2,0) selector. A plain
+     `:root` here is (0,1,0), and a media query adds NO specificity - so on every
+     page the router has labelled with a room, which is every page, the room's
+     value won and a visitor who had asked for reduced motion still got the
+     grain, the cove gradient and the animations. The preference lost silently to
+     an implementation detail. Matching the room selector's specificity is what
+     makes the request actually authoritative. */
+  :root,
+  :root[data-room] {
+    --stillness: 0;
+    --d-micro: 0ms;
+    --d-ui: 0ms;
+    --d-fold: 0ms;
+    --d-walk: 0ms;
+    --d-lights: 0ms;
+    --d-detent: 0ms;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* -----------------------------------------------------------------------------
+   Increased contrast. Drops the softened greys and the atmosphere together.
+   -------------------------------------------------------------------------- */
+@media (prefers-contrast: more) {
+  /* Same specificity note as the reduced-motion block above. */
+  :root,
+  :root[data-room] {
+    --fg-2: var(--fg);
+    --fg-3: var(--fg);
+    --rule: var(--rule-strong);
+    --stillness: 0;
+  }
+}
+
+/* -----------------------------------------------------------------------------
+   Windows High Contrast / forced-colors.
+
+   The browser replaces our palette with the user's own. Fighting it is both
+   futile and rude; the job here is to make sure the structural hairlines and the
+   artwork frames survive, since they carry meaning that colour alone was
+   conveying.
+   -------------------------------------------------------------------------- */
+@media (forced-colors: active) {
+  :root,
+  :root[data-room] {
+    --rule: CanvasText;
+    --rule-strong: CanvasText;
+    --stillness: 0;
+  }
+
+  figure.work img,
+  .plate img {
+    /* Forced colors strips backgrounds; keep a real border so a work still reads
+       as an object rather than floating loose on the page. */
+    border: 1px solid CanvasText;
+  }
+
+  :focus-visible {
+    outline: 3px solid Highlight;
+    outline-offset: 2px;
+  }
+}

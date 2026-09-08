@@ -1,0 +1,32 @@
+# Dependencies. Only the build-time art tooling has any, and they are
+# reinstallable with `npm install` inside tools/artgen.
+node_modules/
+
+# Scratch output from the artwork iteration loop.
+tools/artgen/_preview/
+
+# Screenshots and browser-test profiles from tools/shot.mjs.
+_shots/
+
+# The 16-bit archival masters.
+#
+# These are 40-90MB EACH and the site never loads them - the Download Studio
+# resamples from the full-resolution JPEG. They are written only when you pass
+# --archival to the renderer, and they belong in a studio archive, not in a
+# repository. Committing them once would put them in the history permanently.
+assets/artwork/**/*-master.png
+
+# Editors and operating systems.
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+
+# Logs and local env.
+*.log
+npm-debug.log*
+.env
+.env.local

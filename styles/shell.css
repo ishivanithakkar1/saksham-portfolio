@@ -1,0 +1,377 @@
+/* =============================================================================
+   THE CHROME.
+
+   Four persistent things and one hairline. That is the entire budget:
+
+     1. the wordmark            2. the nav (Works, Price list, Commissions)
+     3. the index button        4. the collection count
+
+   plus the hairline beneath the header, the footer's secondary nav, and the
+   noscript notice. Nothing else is allowed to live here, because everything that
+   lives here competes with the work for the rest of the visit.
+
+   TWO MECHANISMS, BOTH DECLARATIVE
+   ---------------------------------------------------------------------------
+   The router writes one attribute, [data-room], onto :root. It is the only
+   signal the chrome gets about where the visitor is, so both of the chrome's
+   route-dependent behaviours are expressed as tokens keyed on that attribute,
+   set once in a single table below and consumed in exactly one place each:
+
+     --chrome-position   sticky in the reading and commercial rooms, static in
+                         the galleries. A sticky bar would sit over a canvas
+                         hung on the centre line at 48vh; in a gallery the
+                         header is part of the entrance to the room and is meant
+                         to scroll away and leave the visitor alone with the
+                         work.
+
+     --footer-display    none wherever a single work is on the wall - the
+                         gallery rooms and the bench (/works/:slug/ and
+                         /works/:slug/print/). A row of legal links under a
+                         painting is the exact opposite of the proposition. The
+                         written and commercial rooms get the footer back.
+
+   A route that needs to differ from its room can set either property on :root
+   from its own stylesheet; that is the supported override, and it is why these
+   are custom properties rather than two hard-coded display rules.
+
+   Z-INDEX. Three values exist on this site: the skip link at 100 (reset.css),
+   the chrome at 40, and dialogs above both. Nothing else gets a stacking
+   context from this file.
+   ========================================================================== */
+
+:root {
+  /* Deliberately short. At 48vh the centre line is a long way below this even
+     on a laptop in landscape, and the header never grows past two rows. */
+  --chrome-h: 3.25rem;
+  --chrome-position: sticky;
+  --footer-display: flex;
+}
+
+/* The room table. The only place either token is written. */
+:root[data-room="gallery"],
+:root[data-room="bench"] {
+  --chrome-position: static;
+  --footer-display: none;
+}
+
+/* -----------------------------------------------------------------------------
+   Page frame.
+
+   Column layout so the footer sits at the bottom of a short page instead of
+   floating halfway up it. `min-width: 0` on the outlet is not optional: without
+   it a flex item refuses to shrink below its content, and one wide table would
+   push the whole document sideways - which the body is forbidden to do.
+   -------------------------------------------------------------------------- */
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+#view {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+/* -----------------------------------------------------------------------------
+   Header
+   -------------------------------------------------------------------------- */
+.chrome {
+  position: var(--chrome-position);
+  top: 0;
+  z-index: 40;
+
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--s-2) var(--s-5);
+
+  min-height: var(--chrome-h);
+  padding: var(--s-3) var(--gutter);
+
+  /* Opaque, always. A translucent bar over a work would tint the work, and the
+     one thing this site may not do is change the colour of a painting. */
+  background: var(--bg-0);
+  border-bottom: 1px solid var(--rule);
+}
+
+/* The wordmark. Not a logo: the artist's name, set as a label. */
+.chrome__mark {
+  margin-inline-end: auto;
+  font-family: var(--font-ui);
+  font-size: var(--t-1);
+  font-weight: 500;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--fg);
+  white-space: nowrap;
+}
+
+.chrome__mark:hover {
+  color: var(--accent);
+}
+
+.chrome__nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--s-2) var(--s-4);
+}
+
+/* Every item in the bar is the same 11px tracked type, at the same weight, in
+   the same colour. "Walk the wall" and "Price list" carry equal weight, and the
+   chrome is where that promise is either kept or broken. */
+.chrome__nav a,
+.chrome__index {
+  font-family: var(--font-ui);
+  font-size: var(--t-1);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--fg-2);
+  white-space: nowrap;
+  padding-block: var(--s-1);
+
+  /* Reserve the underline's space so hovering never reflows the bar. */
+  border-bottom: 1px solid transparent;
+  transition: color calc(var(--d-micro) * var(--stillness)) var(--ease-quiet),
+              border-color calc(var(--d-micro) * var(--stillness)) var(--ease-quiet);
+}
+
+.chrome__nav a:hover,
+.chrome__index:hover {
+  color: var(--fg);
+  border-bottom-color: var(--rule-strong);
+}
+
+.chrome__nav a:focus-visible,
+.chrome__index:focus-visible {
+  color: var(--fg);
+}
+
+/* The router does not set this today; the style exists so that whichever view
+   does set it gets the right answer, and so the current room is legible to
+   someone who navigated here by keyboard. */
+.chrome__nav a[aria-current="page"] {
+  color: var(--fg);
+  border-bottom-color: var(--accent);
+}
+
+/* The index button. A button, not a link, because it opens a dialog. */
+.chrome__index {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+}
+
+.chrome__index kbd {
+  font-family: var(--font-mono);
+  font-size: var(--t-1);
+  letter-spacing: 0;
+  line-height: 1;
+  padding: 0.2em 0.4em;
+  color: var(--fg-3);
+  border: 1px solid var(--rule);
+}
+
+/* No physical keyboard, no keyboard hint. It is already aria-hidden, so this
+   removes a decoration rather than information. */
+@media (max-width: 48rem), (pointer: coarse) {
+  .chrome__index kbd { display: none; }
+}
+
+/* The collection count. Hidden by app.js at zero (via the `hidden` property),
+   so an empty collection is a word rather than a nagging badge. The
+   visually-hidden label carries the count to assistive technology either way. */
+.chrome__collection .num {
+  margin-inline-start: var(--s-1);
+  padding: 0 0.4em;
+  font-size: var(--t-1);
+  color: var(--fg);
+  border: 1px solid var(--rule-strong);
+}
+
+/* A collection with something in it is worth the ink of the house colour. */
+.chrome__collection:has(.num:not([hidden])) {
+  color: var(--fg);
+}
+
+.chrome__collection:has(.num:not([hidden])) .num {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* -----------------------------------------------------------------------------
+   The skip link.
+
+   reset.css owns its geometry and its focus behaviour. The only thing left is
+   making sure it reads as a control rather than as a stray line of text once it
+   drops into view, and that nothing in this file can cover it: the chrome is at
+   z-index 40 and the link is at 100.
+   -------------------------------------------------------------------------- */
+.skip-link:focus,
+.skip-link:focus-visible {
+  border-color: var(--accent);
+  text-decoration: none;
+}
+
+/* -----------------------------------------------------------------------------
+   Footer.
+
+   Secondary navigation and the studio address. Present in the rooms where the
+   visitor is reading or buying; absent where a work is hung.
+   -------------------------------------------------------------------------- */
+.colophon-bar {
+  display: var(--footer-display);
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--s-3) var(--s-6);
+
+  margin-top: var(--s-8);
+  padding: var(--s-5) var(--gutter) var(--s-6);
+  border-top: 1px solid var(--rule);
+}
+
+.colophon-bar nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2) var(--s-4);
+}
+
+.colophon-bar a {
+  font-family: var(--font-ui);
+  font-size: var(--t-1);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--fg-2);
+  border-bottom: 1px solid transparent;
+}
+
+.colophon-bar a:hover {
+  color: var(--fg);
+  border-bottom-color: var(--rule-strong);
+}
+
+.colophon-bar p {
+  margin: 0;
+  color: var(--fg-2);
+}
+
+/* The address line's mailto keeps its underline: it leaves the site. */
+.colophon-bar p a {
+  text-transform: none;
+  letter-spacing: 0.02em;
+  font-size: var(--t-1);
+  text-decoration: underline;
+  color: var(--fg-2);
+}
+
+/* -----------------------------------------------------------------------------
+   No JavaScript.
+
+   The one screen on this site that is pure HTML. It gets the full page, because
+   it is the whole page.
+   -------------------------------------------------------------------------- */
+.noscript {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: var(--s-8) var(--gutter);
+}
+
+.noscript h1 {
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: var(--t-6);
+  line-height: var(--lh-tight);
+  letter-spacing: -0.015em;
+  margin-bottom: var(--s-5);
+  padding-bottom: var(--s-4);
+  border-bottom: 1px solid var(--rule);
+}
+
+.noscript p {
+  font-size: var(--t-3);
+  line-height: var(--lh-prose);
+  max-width: 62ch;
+  color: var(--fg-2);
+}
+
+.noscript p + p {
+  margin-top: var(--s-4);
+}
+
+.noscript a {
+  color: var(--fg);
+}
+
+/* -----------------------------------------------------------------------------
+   Narrow viewports.
+
+   The bar keeps every item - nothing is hidden behind a hamburger, because five
+   short words fit on two rows and a menu button would put the price list one
+   interaction further away than the entrance promises.
+   -------------------------------------------------------------------------- */
+@media (max-width: 34rem) {
+  .chrome {
+    gap: var(--s-2) var(--s-3);
+    padding-block: var(--s-2);
+  }
+
+  .chrome__mark {
+    /* Full width on its own row; the nav then gets the whole second row. */
+    margin-inline-end: 0;
+    flex: 1 0 100%;
+  }
+
+  .chrome__nav {
+    gap: var(--s-2) var(--s-3);
+  }
+
+  .colophon-bar {
+    margin-top: var(--s-7);
+  }
+}
+
+/* -----------------------------------------------------------------------------
+   Defensive: let the chrome wrap all the way down.
+
+   .chrome__nav already sets flex-wrap: wrap, and it works. This adds the one
+   thing that would stop it working on a viewport narrower than any browser here
+   can be made to simulate: a flex item's min-width defaults to `auto`, meaning
+   its own content size, so a flex item can refuse to shrink below the width of
+   its children laid in a row - and an item that cannot shrink never becomes
+   narrow enough for those children to wrap. min-inline-size: 0 releases that
+   floor.
+
+   Measured, not assumed: at 500px the nav is 440px wide holding 339px of items,
+   so it does not currently need this. It is here because the failure mode is
+   invisible until it happens and costs one line to prevent.
+
+   (Headless Chrome will not lay out below about 500px, so a narrower viewport
+   cannot be verified with the screenshot harness - see tools/shot.mjs.)
+   -------------------------------------------------------------------------- */
+.chrome__nav {
+  min-inline-size: 0;
+}
+
+@media (max-width: 34rem) {
+  .chrome__nav {
+    /* On the narrowest screens the five items want two rows. Give them one that
+       reads as deliberate rather than as a broken line, and keep the two doors
+       the entrance promised - Works and Price list - on the first row. */
+    inline-size: 100%;
+    row-gap: var(--s-2);
+  }
+}
+
+/* Long didactic strings - medium, materials, dimensions - are set as one line of
+   tracked capitals and will happily run off a narrow screen. They are prose, not
+   a table; let them wrap. */
+.chrome,
+.chrome__mark {
+  min-inline-size: 0;
+}

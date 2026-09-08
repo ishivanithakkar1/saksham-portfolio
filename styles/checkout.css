@@ -1,0 +1,1048 @@
+/* =============================================================================
+   The collection and the consignment.
+
+   Two commercial rooms, and they are deliberately not the same temperature.
+
+   -----------------------------------------------------------------------------
+   THE STILLNESS GRADIENT IS THE DESIGN
+   -----------------------------------------------------------------------------
+   --stillness is 0.25 in the collection and exactly 0 in the consignment, and
+   this file reads it for three things rather than hard-coding two separate
+   visual treatments that could drift apart:
+
+     --panel    a paper tint behind the ledger and the settings. It fades with
+                stillness, so the collection has a faint sheet under its figures
+                and the checkout has none — the page is simply the ground.
+
+     --hair     the hairline colour, which moves the OTHER way. As the
+                atmosphere drops out the rules get stronger, until at checkout
+                every division on the page is drawn at --rule-strong. Less
+                texture, more structure.
+
+     --motion   every transition duration, multiplied by stillness. In the
+                consignment it evaluates to 0ms, so nothing here can animate
+                even if a later edit asks it to. The prohibition is arithmetic
+                rather than a code review.
+
+   So the consignment being plainer than the galleries is not a second set of
+   rules. It is the same rules, evaluated at a different point on one scalar.
+
+   -----------------------------------------------------------------------------
+   NAMING: cx- AND SCOPED, BOTH
+   -----------------------------------------------------------------------------
+   Ten stylesheets are being written into one cascade, and `.field`, `.ledger`,
+   `.step`, `.steps`, `.notice`, `.review` and `.door` were all already taken by
+   other views. Two defences, because one was not enough:
+
+   1. Every class this unit owns carries a `cx-` prefix. Scoping alone only wins
+      the properties this file also declares; a foreign `.steps { ... }` rule
+      still applies everything this file happens NOT to set. That is not
+      hypothetical — commissions.css's `.steps` broke the step bar on the
+      payment route before the rename, and certificate.css redefines reset.css's
+      `.accession` type utility as a page block with 84px of padding, which
+      inflated every row that borrowed it.
+
+   2. Every rule is additionally scoped to .collection, .consign, or
+      :is(.collection, .consign), so nothing here can reach another view even if
+      a name is duplicated later.
+
+   The shared type utilities from reset.css — .label .title .price .prose .mono
+   .num .visually-hidden — are used as intended and deliberately NOT prefixed.
+   `.accession` is avoided; `.num` gives the same tabular figures without the
+   collision.
+   ========================================================================== */
+
+.collection,
+.consign {
+  --panel: color-mix(in oklab, var(--paper) calc(var(--stillness) * 70%), var(--bg-0));
+  --hair: color-mix(in oklab, var(--rule-strong) calc((1 - var(--stillness)) * 100%), var(--rule));
+  --motion: calc(var(--d-ui) * var(--stillness));
+
+  padding-inline: var(--gutter);
+  padding-block-end: var(--s-8);
+}
+
+/* =============================================================================
+   THE COLLECTION
+   ========================================================================== */
+
+/* The head is sized so the first accession's plate lands on --centre-line: it
+   ends half a plate-band plus the row's padding above it. The register begins
+   on the same line the corridor hangs on, which is what keeps the two rooms
+   feeling like one building.
+
+   --centre-line is measured from the top of the VIEWPORT, and this block starts
+   below the header, so --chrome-h comes off it — the same correction pages.css
+   makes. Exact whenever the first row is at its minimum height, which it is
+   whenever the row's text fits the band. */
+.collection__head {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-block-size: calc(var(--centre-line) - var(--chrome-h, 3.25rem) - 3.5rem - var(--s-4));
+  padding-block: var(--s-6) var(--s-4);
+  max-inline-size: 44rem;
+}
+
+.collection__title,
+.consign__title {
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: var(--t-7);
+  line-height: var(--lh-tight);
+  letter-spacing: -0.02em;
+  margin-block-start: var(--s-2);
+}
+
+.collection__lede {
+  color: var(--fg-2);
+  margin-block-start: var(--s-4);
+}
+
+.collection__notice,
+.consign__notice {
+  border-block-start: 2px solid var(--accent);
+  padding-block: var(--s-3);
+  margin-block-end: var(--s-5);
+  font-size: var(--t-3);
+  color: var(--fg);
+  max-inline-size: 52ch;
+}
+
+.collection__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) var(--rail);
+  gap: var(--s-6) var(--s-7);
+  align-items: start;
+}
+
+/* --- the accession row ---------------------------------------------------- */
+
+.collection .cx-accessions {
+  border-block-start: 1px solid var(--hair, var(--rule));
+}
+
+.collection .cx-accession-row {
+  display: grid;
+  grid-template-columns: 2.25rem 7rem minmax(9rem, 1fr) auto auto auto;
+  grid-template-areas:
+    "no plate body each qty line"
+    "no plate act  each qty line";
+  gap: var(--s-1) var(--s-4);
+  align-items: center;
+  padding-block: var(--s-4);
+  border-block-end: 1px solid var(--hair, var(--rule));
+}
+
+.collection .cx-accession-row__no {
+  grid-area: no;
+  align-self: start;
+  font-family: var(--font-mono);
+  font-size: var(--t-1);
+  color: var(--fg-3);
+  padding-block-start: 0.2em;
+}
+
+.collection .cx-accession-row__body { grid-area: body; }
+.collection .cx-accession-row__each { grid-area: each; text-align: end; }
+.collection .cx-accession-row__qty  { grid-area: qty; }
+.collection .cx-accession-row__line { grid-area: line; text-align: end; }
+.collection .cx-accession-row__act  { grid-area: act; align-self: start; }
+
+.collection .cx-accession-row__kind { color: var(--fg-3); }
+
+.collection .cx-accession-row__title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: var(--t-4);
+  line-height: var(--lh-snug);
+  margin-block: var(--s-1);
+}
+
+.collection .cx-accession-row__title a {
+  text-decoration: none;
+  border-block-end: 1px solid transparent;
+}
+
+.collection .cx-accession-row__title a:hover {
+  border-block-end-color: var(--rule-strong);
+}
+
+.collection .cx-accession-row__year {
+  color: var(--fg-3);
+  font-size: var(--t-3);
+}
+
+.collection .cx-accession-row__desc {
+  font-size: var(--t-2);
+  color: var(--fg-2);
+  line-height: var(--lh-snug);
+  text-wrap: pretty;
+}
+
+.collection .cx-accession-row__each .price { font-size: var(--t-3); }
+.collection .cx-accession-row__line .price { font-size: var(--t-5); }
+
+.collection .cx-accession-row .label {
+  display: block;
+  margin-block-end: var(--s-1);
+}
+
+/* --- the plate ------------------------------------------------------------
+   Sized from the work's real centimetres through --cm, so the works in the list
+   are true in size RELATIVE TO EACH OTHER — a 200cm canvas is plainly a bigger
+   object than a 44cm study. Capped at the band height, because a register row
+   cannot be two metres tall; true absolute scale is the corridor's job, and
+   every row prints its centimetres so nothing is implied that is not stated.
+
+   box-shadow appears here and nowhere else in this file. A plate is artwork,
+   and --shadow-contact is the sheet lifting off the wall. */
+.collection .cx-plate-strip {
+  grid-area: plate;
+  justify-self: center;
+  align-self: center;
+  aspect-ratio: var(--w-cm) / var(--h-cm);
+  block-size: min(calc(var(--h-cm) * var(--cm) * 0.62), 7rem);
+  max-inline-size: 7rem;
+  background-color: var(--wall-deep);
+  background-size: cover;
+  background-position: center;
+  box-shadow: var(--shadow-contact);
+  position: relative;
+  overflow: hidden;
+}
+
+.collection .cx-plate-strip__img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+
+/* --- quantity ------------------------------------------------------------- */
+
+.collection .cx-qty__stepper {
+  display: inline-grid;
+  grid-auto-flow: column;
+  align-items: stretch;
+  border: 1px solid var(--hair, var(--rule));
+}
+
+.collection .cx-qty__btn {
+  inline-size: 2.25rem;
+  block-size: 2.25rem;
+  display: grid;
+  place-items: center;
+  font-size: var(--t-3);
+  color: var(--fg);
+  transition: background-color var(--motion) var(--ease-quiet);
+}
+
+.collection .cx-qty__btn:hover { background: var(--wall-deep); }
+
+/* aria-disabled rather than disabled: the control keeps its place in the tab
+   order and explains the ceiling out loud, instead of silently disappearing
+   from under a keyboard user's fingers. */
+.collection .cx-qty__btn[aria-disabled="true"] {
+  color: var(--fg-3);
+  cursor: default;
+}
+
+.collection .cx-qty__input {
+  inline-size: 3.25rem;
+  text-align: center;
+  border: 0;
+  border-inline: 1px solid var(--hair, var(--rule));
+  background: transparent;
+  color: var(--fg);
+  font-size: var(--t-3);
+  padding-block: 0;
+}
+
+.collection .cx-qty__fixed {
+  font-size: var(--t-3);
+  color: var(--fg);
+  padding-block: 0.35rem;
+}
+
+.collection .cx-qty__note {
+  font-size: var(--t-1);
+  color: var(--fg-3);
+  margin-block-start: var(--s-1);
+  max-inline-size: 12rem;
+  line-height: var(--lh-snug);
+}
+
+/* --- foot and settings ---------------------------------------------------- */
+
+.collection__foot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-4);
+  justify-content: space-between;
+  align-items: baseline;
+  padding-block: var(--s-4);
+}
+
+.collection__count {
+  font-size: var(--t-1);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--fg-3);
+}
+
+.collection__settings {
+  background: var(--panel, var(--bg-0));
+  border: 1px solid var(--hair, var(--rule));
+  padding: var(--s-5);
+  margin-block-start: var(--s-5);
+  display: grid;
+  gap: var(--s-5);
+  max-inline-size: 34rem;
+}
+
+.collection__settings > h2 { color: var(--fg-3); }
+
+/* --- undo ----------------------------------------------------------------- */
+
+.collection__undo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-4);
+  align-items: baseline;
+  justify-content: space-between;
+  border: 1px solid var(--rule-strong);
+  background: var(--panel, var(--bg-0));
+  padding: var(--s-3) var(--s-4);
+  margin-block-end: var(--s-4);
+  font-size: var(--t-2);
+}
+
+/* =============================================================================
+   THE LEDGER  —  shared by both rooms
+   ========================================================================== */
+
+:is(.collection, .consign) .cx-ledger,
+:is(.collection, .consign) .cx-consign-summary {
+  background: var(--panel, var(--bg-0));
+  border: 1px solid var(--hair, var(--rule));
+  border-block-start: 2px solid var(--fg);
+  padding: var(--s-5) var(--s-4);
+  position: sticky;
+  top: var(--s-5);
+}
+
+:is(.collection, .consign) .cx-ledger > h2,
+:is(.collection, .consign) .cx-consign-summary > h2 {
+  color: var(--fg-3);
+  margin-block-end: var(--s-4);
+}
+
+:is(.collection, .consign) .cx-consign-summary__lines {
+  display: grid;
+  gap: var(--s-3);
+  padding-block-end: var(--s-4);
+  margin-block-end: var(--s-3);
+  border-block-end: 1px solid var(--hair, var(--rule));
+}
+
+:is(.collection, .consign) .cx-consign-summary__lines li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--s-3);
+  align-items: baseline;
+  font-size: var(--t-2);
+}
+
+:is(.collection, .consign) .cx-consign-summary__what .label {
+  display: block;
+  font-size: var(--t-1);
+  color: var(--fg-3);
+}
+
+:is(.collection, .consign) .cx-ledger__lines {
+  display: grid;
+  gap: var(--s-3);
+}
+
+:is(.collection, .consign) .cx-ledger__row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--s-3);
+  align-items: baseline;
+  font-size: var(--t-2);
+}
+
+:is(.collection, .consign) .cx-ledger__row dt { color: var(--fg-2); }
+
+:is(.collection, .consign) .cx-ledger__row dd {
+  margin: 0;
+  color: var(--fg);
+}
+
+:is(.collection, .consign) .cx-ledger__sub {
+  display: block;
+  font-size: var(--t-1);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--fg-3);
+}
+
+:is(.collection, .consign) .cx-ledger__row--credit dd { color: var(--ok); }
+
+:is(.collection, .consign) .cx-ledger__total {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--s-3);
+  margin-block-start: var(--s-4);
+  padding-block-start: var(--s-4);
+  border-block-start: 1px solid var(--rule-strong);
+}
+
+:is(.collection, .consign) .cx-ledger__figure {
+  font-size: var(--t-6);
+  line-height: 1;
+}
+
+:is(.collection, .consign) .cx-ledger__caveat {
+  font-size: var(--t-1);
+  line-height: var(--lh-snug);
+  color: var(--fg-2);
+  margin-block-start: var(--s-3);
+}
+
+:is(.collection, .consign) .cx-ledger__caveat--strong {
+  color: var(--fg);
+  border-block-start: 1px solid var(--hair, var(--rule));
+  padding-block-start: var(--s-3);
+}
+
+:is(.collection, .consign) .cx-ledger__nudge {
+  font-size: var(--t-2);
+  line-height: var(--lh-snug);
+  color: var(--fg);
+  border-inline-start: 2px solid var(--accent);
+  padding-inline-start: var(--s-3);
+  margin-block-start: var(--s-4);
+}
+
+/* =============================================================================
+   THE EMPTY ROOM
+
+   Two doors in identical eleven-pixel tracked type: romance and commerce at
+   equal weight, which is the site's first discipline stated in a stylesheet.
+   ========================================================================== */
+
+:is(.collection, .consign) .collection__empty {
+  max-inline-size: 48rem;
+  padding-block: var(--s-6) var(--s-8);
+}
+
+:is(.collection, .consign) .collection__empty-title {
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: var(--t-6);
+  margin-block: var(--s-3) var(--s-4);
+}
+
+:is(.collection, .consign) .cx-doors {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  margin-block-start: var(--s-6);
+  border-block-start: 1px solid var(--rule-strong);
+}
+
+:is(.collection, .consign) .cx-door {
+  display: block;
+  padding: var(--s-5) var(--s-4) var(--s-5) 0;
+  text-decoration: none;
+  border-block-end: 1px solid var(--hair, var(--rule));
+  transition: background-color var(--motion) var(--ease-quiet);
+}
+
+:is(.collection, .consign) .cx-doors > li + li .cx-door {
+  padding-inline-start: var(--s-5);
+  border-inline-start: 1px solid var(--hair, var(--rule));
+}
+
+:is(.collection, .consign) .cx-door:hover { background: var(--wall-deep); }
+
+:is(.collection, .consign) .cx-door__name {
+  display: block;
+  font-size: var(--t-1);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: var(--fg);
+}
+
+:is(.collection, .consign) .cx-door__note {
+  display: block;
+  margin-block-start: var(--s-2);
+  font-size: var(--t-2);
+  color: var(--fg-2);
+  line-height: var(--lh-snug);
+}
+
+/* =============================================================================
+   THE CONSIGNMENT
+
+   --stillness is 0 here, so --panel resolves to the page ground, --hair to
+   --rule-strong and --motion to 0ms. Nothing below asks for that specially; it
+   falls out of the three declarations at the top of this file.
+   ========================================================================== */
+
+.consign__head {
+  padding-block: var(--s-6) var(--s-5);
+  border-block-end: 1px solid var(--hair, var(--rule));
+  max-inline-size: 64rem;
+}
+
+.consign__title {
+  font-size: var(--t-6);
+  margin-block: var(--s-2) var(--s-5);
+}
+
+/* --- progress ------------------------------------------------------------- */
+
+.consign .cx-steps__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2) var(--s-5);
+}
+
+.consign .cx-steps__item {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s-2);
+  font-size: var(--t-1);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--fg-3);
+}
+
+.consign .cx-steps__no {
+  font-family: var(--font-mono);
+  font-size: var(--t-1);
+}
+
+.consign .cx-steps__item[data-state="done"] { color: var(--fg-2); }
+
+.consign .cx-steps__item[data-state="current"] {
+  color: var(--fg);
+  font-weight: 600;
+}
+
+/* The current step is marked structurally as well as by colour: a rule under it
+   survives forced-colors and does not ask anyone to tell two greys apart. */
+.consign .cx-steps__item[data-state="current"] .cx-steps__label {
+  border-block-end: 2px solid var(--accent);
+  padding-block-end: 2px;
+}
+
+.consign a.cx-steps__label {
+  color: inherit;
+  text-decoration-line: underline;
+  text-decoration-color: var(--rule-strong);
+}
+
+/* --- layout --------------------------------------------------------------- */
+
+.consign__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) var(--rail);
+  gap: var(--s-6) var(--s-7);
+  align-items: start;
+  padding-block-start: var(--s-6);
+}
+
+.consign__main { max-inline-size: 40rem; }
+
+.consign .cx-step__heading {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: var(--t-4);
+  margin-block-end: var(--s-3);
+}
+
+.consign .cx-step__lede {
+  color: var(--fg-2);
+  margin-block-end: var(--s-6);
+}
+
+.consign .cx-step__aside {
+  font-size: var(--t-2);
+  line-height: var(--lh-prose);
+  color: var(--fg-2);
+  border-block-start: 1px solid var(--hair, var(--rule));
+  padding-block-start: var(--s-3);
+  margin-block-start: var(--s-5);
+  max-inline-size: 60ch;
+}
+
+/* =============================================================================
+   FIELDS  —  shared by both rooms
+   ========================================================================== */
+
+:is(.collection, .consign) .cx-field {
+  display: grid;
+  gap: var(--s-2);
+  margin-block-end: var(--s-5);
+}
+
+:is(.collection, .consign) .cx-field label {
+  font-size: var(--t-1);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: var(--fg);
+}
+
+:is(.collection, .consign) .cx-field__opt {
+  text-transform: none;
+  letter-spacing: 0;
+  color: var(--fg-3);
+  font-weight: 400;
+}
+
+:is(.collection, .consign) .cx-field__hint {
+  font-size: var(--t-2);
+  line-height: var(--lh-snug);
+  color: var(--fg-2);
+  max-inline-size: 58ch;
+}
+
+:is(.collection, .consign) .cx-field__input,
+.collection__settings select,
+.collection__settings input {
+  font: inherit;
+  font-size: var(--t-3);
+  color: var(--fg);
+  background: var(--bg-0);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius);
+  padding: var(--s-3);
+  inline-size: 100%;
+  max-inline-size: 30rem;
+}
+
+:is(.collection, .consign) textarea.cx-field__input {
+  resize: vertical;
+  line-height: var(--lh-prose);
+}
+
+/* An error is drawn with a thickened rule as well as a colour, because a red
+   border on its own is invisible to a good share of the people who hit it. */
+:is(.collection, .consign) .cx-field--invalid .cx-field__input {
+  border-color: var(--err);
+  border-inline-start-width: 3px;
+}
+
+:is(.collection, .consign) .cx-field__err {
+  font-size: var(--t-2);
+  line-height: var(--lh-snug);
+  color: var(--err);
+  font-weight: 500;
+  max-inline-size: 58ch;
+}
+
+/* Empty means nothing is wrong. Taking it out of the box model also takes it
+   out of the accessibility tree, which is what a blank description should do. */
+:is(.collection, .consign) .cx-field__err:empty,
+:is(.collection, .consign) .cx-field__msg:empty { display: none; }
+
+:is(.collection, .consign) .cx-field__msg {
+  font-size: var(--t-2);
+  color: var(--ok);
+}
+
+:is(.collection, .consign) .cx-field__msg--err { color: var(--err); }
+
+:is(.collection, .consign) .cx-field__row {
+  display: flex;
+  gap: var(--s-2);
+  align-items: stretch;
+  flex-wrap: wrap;
+}
+
+:is(.collection, .consign) .cx-field__row input { flex: 1 1 10rem; }
+
+:is(.collection, .consign) .cx-field--check {
+  grid-template-columns: auto 1fr;
+  align-items: start;
+  column-gap: var(--s-3);
+  border-block-start: 1px solid var(--hair, var(--rule));
+  padding-block-start: var(--s-5);
+  margin-block-start: var(--s-6);
+}
+
+:is(.collection, .consign) .cx-field__check {
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  margin: 0.15rem 0 0;
+  accent-color: var(--accent);
+}
+
+:is(.collection, .consign) .cx-field--check label {
+  grid-column: 2;
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: var(--t-3);
+  font-weight: 400;
+  line-height: var(--lh-prose);
+}
+
+:is(.collection, .consign) .cx-field--check .cx-field__hint,
+:is(.collection, .consign) .cx-field--check .cx-field__err { grid-column: 2; }
+
+/* --- review --------------------------------------------------------------- */
+
+.consign .cx-review {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: var(--s-5);
+  border-block: 1px solid var(--hair, var(--rule));
+  padding-block: var(--s-5);
+  margin-block-end: var(--s-6);
+}
+
+.consign .cx-review__block h3 {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--s-3);
+  color: var(--fg-3);
+  margin-block-end: var(--s-3);
+}
+
+.consign .cx-review__block p {
+  font-size: var(--t-3);
+  line-height: var(--lh-snug);
+}
+
+.consign .cx-review__quiet {
+  color: var(--fg-2);
+  font-size: var(--t-2);
+  margin-block-start: var(--s-2);
+}
+
+.consign .cx-review__change {
+  font-size: var(--t-1);
+  letter-spacing: 0.14em;
+}
+
+.consign .cx-review__lines-h {
+  color: var(--fg-3);
+  margin-block-end: var(--s-3);
+}
+
+.consign .cx-review__table {
+  inline-size: 100%;
+  border-collapse: collapse;
+  font-size: var(--t-2);
+}
+
+.consign .cx-review__table th,
+.consign .cx-review__table td {
+  text-align: start;
+  padding: var(--s-3) var(--s-2);
+  border-block-end: 1px solid var(--hair, var(--rule));
+  vertical-align: top;
+}
+
+.consign .cx-review__table thead th {
+  font-size: var(--t-1);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--fg-3);
+  font-weight: 500;
+  border-block-end-color: var(--rule-strong);
+}
+
+.consign .cx-review__table tbody th { font-weight: 500; }
+.consign .cx-review__desc { color: var(--fg-2); }
+.consign .cx-review__kind { display: block; color: var(--fg-3); }
+.consign .cx-ta-r { text-align: end; }
+
+/* --- payment --------------------------------------------------------------
+   The loudest thing on the route, deliberately. A checkout that cannot charge
+   a card has to say so where the pay button is, not in a footnote. */
+
+.consign .cx-notice--loud {
+  border: 2px solid var(--accent);
+  padding: var(--s-4);
+  margin-block-end: var(--s-6);
+  display: grid;
+  gap: var(--s-3);
+  font-size: var(--t-3);
+  line-height: var(--lh-prose);
+}
+
+.consign .cx-notice__head {
+  font-size: var(--t-1);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.consign .cx-outcomes {
+  border: 1px solid var(--hair, var(--rule));
+  padding: var(--s-4);
+  margin-block-end: var(--s-5);
+}
+
+.consign .cx-outcomes legend {
+  font-size: var(--t-1);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 500;
+  padding-inline: var(--s-2);
+}
+
+.consign .cx-outcomes__list {
+  display: grid;
+  gap: var(--s-3);
+  margin-block-start: var(--s-3);
+}
+
+.consign .cx-outcomes__item {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--s-3);
+  align-items: start;
+  padding-block-end: var(--s-3);
+  border-block-end: 1px solid var(--hair, var(--rule));
+}
+
+.consign .cx-outcomes__item:last-child {
+  border-block-end: 0;
+  padding-block-end: 0;
+}
+
+.consign .cx-outcomes__item input {
+  inline-size: 1.15rem;
+  block-size: 1.15rem;
+  margin: 0.2rem 0 0;
+  accent-color: var(--accent);
+}
+
+.consign .cx-outcomes__name {
+  display: block;
+  font-size: var(--t-3);
+  color: var(--fg);
+}
+
+.consign .cx-outcomes__note,
+.consign .cx-outcomes__card {
+  display: block;
+  font-size: var(--t-2);
+  color: var(--fg-2);
+  line-height: var(--lh-snug);
+}
+
+.consign .cx-outcomes__card {
+  color: var(--fg-3);
+  margin-block-start: var(--s-1);
+}
+
+.consign .cx-pay-status {
+  font-size: var(--t-3);
+  color: var(--fg);
+  margin-block-start: var(--s-4);
+}
+
+.consign .cx-pay-status:empty { display: none; }
+
+.consign [data-pay-error] {
+  font-size: var(--t-3);
+  color: var(--err);
+  font-weight: 500;
+  margin-block-start: var(--s-3);
+  border-inline-start: 3px solid var(--err);
+  padding-inline-start: var(--s-3);
+  max-inline-size: 58ch;
+}
+
+.consign [data-pay-error]:empty { display: none; }
+
+/* --- confirmation --------------------------------------------------------- */
+
+.consign .cx-confirm__ref {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  border-block: 1px solid var(--rule-strong);
+  padding-block: var(--s-4);
+  margin-block-end: var(--s-5);
+}
+
+.consign .cx-confirm__id {
+  font-size: var(--t-6);
+  letter-spacing: 0.06em;
+}
+
+/* =============================================================================
+   BUTTONS  —  shared by both rooms
+   ========================================================================== */
+
+:is(.collection, .consign) .cx-button {
+  display: inline-block;
+  font-size: var(--t-1);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 500;
+  padding: var(--s-3) var(--s-4);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--fg);
+  text-decoration: none;
+  text-align: center;
+  transition: background-color var(--motion) var(--ease-quiet);
+}
+
+:is(.collection, .consign) .cx-button:hover { background: var(--wall-deep); }
+
+:is(.collection, .consign) .cx-button--primary {
+  background: var(--fg);
+  color: var(--bg-0);
+  border-color: var(--fg);
+}
+
+:is(.collection, .consign) .cx-button--primary:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--bg-0);
+}
+
+:is(.collection, .consign) .cx-button--primary:disabled {
+  background: var(--fg-3);
+  border-color: var(--fg-3);
+  color: var(--bg-0);
+  cursor: progress;
+}
+
+:is(.collection, .consign) .cx-ledger .cx-button--primary {
+  display: block;
+  inline-size: 100%;
+  margin-block-start: var(--s-5);
+}
+
+.consign .cx-step__nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-4);
+  margin-block-start: var(--s-6);
+  padding-block-start: var(--s-5);
+  border-block-start: 1px solid var(--hair, var(--rule));
+}
+
+.consign .cx-step__back {
+  font-size: var(--t-1);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--fg-2);
+}
+
+/* A button that reads as text. Underlined, because colour alone is not a link
+   and these sit among ordinary prose. */
+:is(.collection, .consign) .cx-linkish {
+  font-size: var(--t-1);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--fg-2);
+  text-decoration: underline;
+  text-decoration-color: var(--rule-strong);
+  text-underline-offset: 0.3em;
+}
+
+:is(.collection, .consign) .cx-linkish:hover {
+  color: var(--fg);
+  text-decoration-color: var(--accent);
+}
+
+/* =============================================================================
+   NARROW
+
+   The summary moves ABOVE the form rather than below it. A total that sits
+   under a five-field form on a phone is a total nobody sees until they have
+   already committed, and "the order summary is visible at every step" has to
+   survive the breakpoint or it was never true.
+   ========================================================================== */
+
+@media (max-width: 62rem) {
+  .collection__grid,
+  .consign__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--s-5);
+  }
+
+  .consign__rail { order: -1; }
+
+  :is(.collection, .consign) .cx-ledger,
+  :is(.collection, .consign) .cx-consign-summary { position: static; }
+
+  .collection .cx-accession-row {
+    grid-template-columns: 6.5rem minmax(0, 1fr);
+    grid-template-areas:
+      "no    no"
+      "plate body"
+      "plate each"
+      "qty   line"
+      "act   act";
+    column-gap: var(--s-4);
+    row-gap: var(--s-3);
+    align-items: start;
+  }
+
+  .collection .cx-accession-row__each,
+  .collection .cx-accession-row__line { text-align: start; }
+
+  .collection .cx-accession-row__no { padding-block-start: 0; }
+
+  :is(.collection, .consign) .cx-doors > li + li .cx-door {
+    padding-inline-start: 0;
+    border-inline-start: 0;
+  }
+}
+
+@media (max-width: 34rem) {
+  .collection .cx-accession-row {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "no" "plate" "body" "each" "qty" "line" "act";
+  }
+
+  .collection .cx-plate-strip { justify-self: start; }
+}
+
+/* =============================================================================
+   FORCED COLOURS
+
+   The palette is replaced by the user's own, so the tints stop carrying
+   information. Everything that was doing a job with colour is redrawn as a
+   border.
+   ========================================================================== */
+
+@media (forced-colors: active) {
+  .collection__settings,
+  .collection__undo,
+  :is(.collection, .consign) .cx-ledger,
+  :is(.collection, .consign) .cx-consign-summary,
+  .consign .cx-outcomes,
+  .consign .cx-notice--loud {
+    border: 1px solid CanvasText;
+  }
+
+  :is(.collection, .consign) .cx-button--primary {
+    border: 2px solid ButtonText;
+  }
+
+  :is(.collection, .consign) .cx-field--invalid .cx-field__input {
+    border: 2px dashed CanvasText;
+  }
+
+  .consign .cx-steps__item[data-state="current"] .cx-steps__label {
+    border-block-end: 2px solid Highlight;
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "saksham",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Saksham - artist portfolio, print shop, commission studio and download studio. A dependency-free static site.",
+  "scripts": {
+    "start": "node serve.js",
+    "dev": "node serve.js",
+    "test": "node tools/test.mjs",
+    "art": "node tools/artgen/render.js",
+    "art:preview": "node tools/artgen/render.js --preview",
+    "art:check": "node tools/artgen/render.js --check",
+    "catalogue": "node tools/catalogue.mjs",
+    "sitemap": "node tools/sitemap.mjs",
+    "build": "node tools/artgen/render.js && node tools/catalogue.mjs && node tools/sitemap.mjs",
+    "test:browser": "node tools/browser-test.mjs",
+    "shots": "node tools/shot.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

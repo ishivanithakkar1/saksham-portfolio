@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en" data-room="gallery">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Saksham</title>
+<meta name="description" content="Paintings and works on paper by Saksham. Originals, editions and licensed files, shown at true scale with the price on the label.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b0b0d" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f1efea" media="(prefers-color-scheme: light)">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Saksham">
+<meta property="og:title" content="Saksham">
+<meta property="og:description" content="Paintings and works on paper, shown at true scale with the price on the label.">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230b0b0d'/><rect x='9' y='6' width='14' height='18' fill='none' stroke='%23d9583c' stroke-width='1.5'/><line x1='4' y1='15' x2='28' y2='15' stroke='%23e8e4dc' stroke-width='0.75'/></svg>">
+<link rel="canonical" href="/">
+
+<!--
+  Critical CSS, inline.
+
+  These are the only rules needed to paint the shell correctly on the first
+  frame. Everything else arrives through styles/index.css, which is a normal
+  blocking stylesheet - deferring it would trade a flash of unstyled content for
+  a few milliseconds, a bad bargain on a site whose entire proposition is that
+  the presentation is considered.
+
+  What is inline here is the minimum that prevents a visible wrong-coloured
+  flash: the ground, the ink, and the fact that the page is dark by default.
+-->
+<style>
+  :root{color-scheme:light dark;--bg-0:#f1efea;--fg:#14130f}
+  @media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg-0:#0b0b0d;--fg:#e8e4dc}}
+  :root[data-theme=dark]{--bg-0:#0b0b0d;--fg:#e8e4dc}
+  html{background:var(--bg-0)}
+  body{margin:0;background:var(--bg-0);color:var(--fg);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+  #view:empty::after{content:"";display:block;min-height:60vh}
+</style>
+
+<link rel="stylesheet" href="/styles/index.css">
+<link rel="manifest" href="/site.webmanifest">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Saksham",
+  "jobTitle": "Visual artist",
+  "description": "Contemporary abstract painter working in ink, acrylic and mixed media on paper and canvas.",
+  "url": "/"
+}
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#view">Skip to content</a>
+
+<!--
+  The chrome budget is exactly four persistent things: the wordmark, three nav
+  items plus the index, one hairline, and the collection count. Anything else
+  competes with the work.
+-->
+<header class="chrome" role="banner">
+  <a class="chrome__mark" href="/" aria-label="Saksham, home">Saksham</a>
+
+  <nav class="chrome__nav" aria-label="Main">
+    <a href="/works/">Works</a>
+    <a href="/catalogue/">Price list</a>
+    <a href="/commissions/">Commissions</a>
+    <button type="button" class="chrome__index" data-open-index aria-keyshortcuts="Meta+K Control+K">
+      Index <kbd aria-hidden="true">⌘K</kbd>
+    </button>
+    <a href="/collection/" class="chrome__collection" data-collection-link>
+      Collection <span class="num" data-collection-count aria-hidden="true">0</span>
+      <span class="visually-hidden" data-collection-label>, empty</span>
+    </a>
+  </nav>
+</header>
+
+<main id="view" tabindex="-1"></main>
+
+<footer class="colophon-bar" role="contentinfo" data-footer>
+  <nav aria-label="Secondary">
+    <a href="/saksham/">The artist</a>
+    <a href="/licences/">Licences</a>
+    <a href="/colophon/">Colophon</a>
+    <a href="/shipping/">Shipping</a>
+    <a href="/provenance/">Provenance lookup</a>
+    <a href="/terms/">Terms</a>
+    <a href="/privacy/">Privacy</a>
+  </nav>
+  <p class="label">Studio, Bengaluru — <a href="mailto:studio@saksham.example">studio@saksham.example</a></p>
+</footer>
+
+<!--
+  No-JavaScript fallback.
+
+  This site renders its views in the browser, so without JavaScript there is no
+  catalogue to show. Saying so plainly, with a working email address, is a great
+  deal better than an apparently blank page - and it is the honest limitation of
+  a client-rendered site, stated where it matters.
+-->
+<noscript>
+  <div class="noscript">
+    <h1>Saksham</h1>
+    <p>This catalogue is rendered in your browser, so it needs JavaScript to show
+      the work. Nothing is tracked and nothing is loaded from anywhere else.</p>
+    <p>If you would rather not enable it, please write to
+      <a href="mailto:studio@saksham.example">studio@saksham.example</a> and the
+      studio will send a PDF catalogue with current prices.</p>
+  </div>
+</noscript>
+
+<script type="module" src="/scripts/app.js"></script>
+</body>
+</html>

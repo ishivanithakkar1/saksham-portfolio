@@ -1,0 +1,77 @@
+================================================================================
+NOTICE — PLEASE READ FIRST
+================================================================================
+
+"Saksham" IS A FICTIONAL ARTIST.
+
+This repository is a demonstration project. The artist does not exist. The
+biography, exhibition history, collections, press mentions, studio address and
+email address on this site are invented, and the artworks are generated
+procedurally by the code in tools/artgen/ rather than painted by anyone.
+
+Nothing here is a record of a real person, a real gallery, a real exhibition or
+a real sale. No payment is ever taken: the checkout is simulated end to end.
+
+If you reuse this project, replace the invented identity with a real one before
+putting it in front of anybody. Presenting a fabricated artist biography or
+exhibition history as genuine would mislead buyers, and is not something this
+project's licence permits (see the third clause below).
+
+================================================================================
+SOURCE CODE — MIT License
+================================================================================
+
+Copyright (c) 2026 the repository owner
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+"Source code" here means everything in this repository EXCEPT the contents of
+assets/, which is covered separately below.
+
+================================================================================
+GENERATED ARTWORK — assets/
+================================================================================
+
+The images under assets/ are the output of the generative engine in
+tools/artgen/. They are covered by the same MIT terms as the code that produced
+them, with one exception, which exists to prevent a specific harm rather than to
+restrict reuse:
+
+    These images may not be presented as the work of a named human artist who
+    did not make them, nor sold or offered for sale as original hand-made
+    artworks.
+
+Generate your own from a different seed, or replace them with photographs of
+real work. The renderer is deterministic, so
+`cd tools/artgen && node render.js` reproduces this exact set, and changing the
+seeds in tools/artgen/catalogue.json produces a different one.
+
+================================================================================
+A NOTE ON THE COMMERCE CODE
+================================================================================
+
+Prices in this project are computed in the browser. Anything computed in a
+browser can be edited in a browser. If you build a real shop on this code you
+MUST recompute every price on a server at checkout and refuse to charge the
+figure the client sent. The same applies to gating downloads: a static site
+cannot do it, and this one does not pretend otherwise.
+
+This is stated in the code, in the site's own colophon, and in the README. It is
+repeated here because it is the one mistake that would actually cost somebody
+money.

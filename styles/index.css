@@ -1,0 +1,40 @@
+/* =============================================================================
+   The stylesheet manifest.
+
+   One import list, in cascade order, so that specificity never has to be used to
+   win an argument that ordering should have settled. Each file below is owned by
+   exactly one area of the site and nothing outside it writes to that file.
+
+   @import in a plain stylesheet costs a request per file and they are discovered
+   serially. That is a real cost and it is accepted deliberately: the site has no
+   build step, and legible, separately-owned files are worth more here than the
+   handful of milliseconds a bundler would save. Every file is small, all are
+   cached together after the first visit, and the service worker precaches the
+   whole set.
+   ========================================================================== */
+
+/* Foundations — every other file depends on these. */
+@import url("tokens.css");
+@import url("reset.css");
+@import url("motion.css");
+
+/* Persistent chrome: header, nav, footer, the noscript notice. */
+@import url("shell.css");
+
+/* The hang: centre line, true scale, plates, wall labels. */
+@import url("hang.css");
+@import url("label.css");
+
+/* Views. */
+@import url("works.css");
+@import url("work.css");
+@import url("bench.css");
+@import url("catalogue.css");
+@import url("palette.css");
+@import url("commissions.css");
+@import url("checkout.css");
+@import url("certificate.css");
+@import url("pages.css");
+
+/* Print last, so it can override anything. */
+@import url("print.css");
