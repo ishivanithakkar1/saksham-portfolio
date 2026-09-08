@@ -107,15 +107,15 @@ export const PRICE_LADDER = [
  * the UI must say so wherever a converted figure appears.
  */
 export const CURRENCIES = {
-  USD: { code: 'USD', symbol: '$', minorPerMajor: 100, rate: 1, base: true, locale: 'en-US' },
-  INR: { code: 'INR', symbol: '₹', minorPerMajor: 100, rate: 83.2, locale: 'en-IN' },
-  EUR: { code: 'EUR', symbol: '€', minorPerMajor: 100, rate: 0.92, locale: 'de-DE' },
-  GBP: { code: 'GBP', symbol: '£', minorPerMajor: 100, rate: 0.79, locale: 'en-GB' },
-  AUD: { code: 'AUD', symbol: 'A$', minorPerMajor: 100, rate: 1.52, locale: 'en-AU' },
-  CAD: { code: 'CAD', symbol: 'C$', minorPerMajor: 100, rate: 1.36, locale: 'en-CA' },
+  INR: { code: 'INR', symbol: '₹', minorPerMajor: 100, rate: 1, base: true, locale: 'en-IN' },
+  USD: { code: 'USD', symbol: '$', minorPerMajor: 100, rate: 0.012, locale: 'en-US' },
+  EUR: { code: 'EUR', symbol: '€', minorPerMajor: 100, rate: 0.011, locale: 'de-DE' },
+  GBP: { code: 'GBP', symbol: '£', minorPerMajor: 100, rate: 0.0095, locale: 'en-GB' },
+  AUD: { code: 'AUD', symbol: 'A$', minorPerMajor: 100, rate: 0.018, locale: 'en-AU' },
+  CAD: { code: 'CAD', symbol: 'C$', minorPerMajor: 100, rate: 0.016, locale: 'en-CA' },
 };
 
-export const BASE_CURRENCY = 'USD';
+export const BASE_CURRENCY = 'INR';
 
 /** Convert an amount in base minor units into another currency's minor units. */
 export function convert(minor, to) {

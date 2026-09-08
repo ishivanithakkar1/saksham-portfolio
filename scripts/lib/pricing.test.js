@@ -77,12 +77,12 @@ test('very large amounts round to a whole major unit', () => {
 });
 
 test('currency conversion and formatting behave', () => {
-  assert.equal(P.convert(10000, 'USD'), 10000, 'base currency is unchanged');
-  assert.ok(P.convert(10000, 'INR') > 10000, 'INR should be a larger number');
+  assert.equal(P.convert(10000, 'INR'), 10000, 'base currency is unchanged');
+  assert.ok(P.convert(10000, 'USD') < 10000, 'USD should be a smaller number');
   assert.throws(() => P.convert(100, 'XYZ'), /Unknown currency/);
 
-  assert.equal(P.formatMoney(4900, 'USD'), '$49');
-  assert.equal(P.formatMoney(4950, 'USD'), '$49.50', 'fractional amounts keep their decimals');
+  assert.equal(P.formatMoney(4900, 'INR'), '₹49');
+  assert.equal(P.formatMoney(4950, 'INR'), '₹49.50', 'fractional amounts keep their decimals');
   // Indian grouping is 1,00,000 rather than 100,000.
   const inr = P.formatMoney(10000000, 'INR');
   assert.ok(inr.includes('1,00,000'), `expected Indian digit grouping, got ${inr}`);

@@ -1,6 +1,5 @@
 {
   "_comment": "The editorial layer. Authored by hand; merged with assets/artwork/manifest.json by tools/catalogue.mjs into data/catalogue.js. Everything here is a decision rather than a measurement, which is why it lives outside the generated file and is never overwritten by a build. Saksham is a constructed artist and the history below is invented for a demonstration site; /colophon/ says so plainly.",
-
   "artist": {
     "name": "Saksham",
     "born": "1987, Guwahati, Assam",
@@ -8,15 +7,24 @@
     "studio": "A former letterpress works off Wheeler Road, Cooke Town, Bengaluru",
     "email": "studio@saksham.example",
     "representation": "The studio sells directly. There is no gallery commission on anything listed here.",
-
     "statement": "I am painting how a place is remembered rather than how it looked. Memory of a place arrives as water, as light through a screen, as the same small mark made ten thousand times.",
-
     "training": [
-      { "year": "2006-2010", "what": "Painting", "where": "Trained in Baroda; four years, mostly drawing" },
-      { "year": "2010-2011", "what": "Apprenticeship", "where": "Stone lithography, in the workshop of a printer in Vadodara" },
-      { "year": "2011-2014", "what": "Documentation", "where": "Measured drawings for the Stepwell and Screen Survey, Gujarat and Rajasthan" }
+      {
+        "year": "2006-2010",
+        "what": "Painting",
+        "where": "Trained in Baroda; four years, mostly drawing"
+      },
+      {
+        "year": "2010-2011",
+        "what": "Apprenticeship",
+        "where": "Stone lithography, in the workshop of a printer in Vadodara"
+      },
+      {
+        "year": "2011-2014",
+        "what": "Documentation",
+        "where": "Measured drawings for the Stepwell and Screen Survey, Gujarat and Rajasthan"
+      }
     ],
-
     "materials": [
       "Lamp black and bone black, ground by hand in gum arabic",
       "Natural indigo, madder lake, raw and burnt sienna, nickel azo yellow",
@@ -24,7 +32,6 @@
       "310gsm mould-made cotton rag, torn to size, never trimmed",
       "A cut bamboo reed, a ruling pen, and one 3mm flat brush that has been rebound twice"
     ],
-
     "bio": [
       "Saksham was born in Guwahati in 1987, four streets from the Brahmaputra, in a house that took water into its ground floor in three of his first ten years. The river is not a subject in the work and never has been. What the work keeps of it is the behaviour of silt: the way a thing carried in moving water is set down in bands, sorted by weight, and read afterwards as a record of how fast the water was going.",
       "He trained as a painter in Baroda between 2006 and 2010, drawing more than painting, and stayed a further year in a lithography workshop grinding stones and pulling other people's editions. He has said that the year at the press taught him more about painting than the four before it, because a stone forgives nothing and a proof tells you the truth about a mark within ninety seconds.",
@@ -33,7 +40,6 @@
       "The five bodies of work are one argument approached five times. Drift is silt in moving water and rain against a dark window, at a scale you stand in front of rather than look at. Strata takes the same accumulation and stops it, so the horizon becomes a stack of time you can count. Jali is the screen and the light that comes through it. Bloom is what pigment does when it meets wet paper and is then left alone, which is the only part of the process he does not control. Tally is a ledger.",
       "The ledger is literal. His grandfather recorded the morning rainfall in a school exercise book every day for forty-one years, in a hand that got smaller as the pages ran out, and did not stop when the gauge broke; he wrote the word 'nil' instead. Saksham has the book. The Tally works are not reproductions of it and contain no numbers. They are made the way it was made: one small mark, added to yesterday's, at the same time each day, until the sheet is a record of duration rather than an image of anything."
     ],
-
     "sections": [
       {
         "id": "river",
@@ -84,23 +90,99 @@
         ]
       }
     ],
-
     "exhibitions": [
-      { "year": 2025, "title": "Slow Water", "venue": "Vault Nine", "city": "Bengaluru", "kind": "solo" },
-      { "year": 2024, "title": "The Rain Ledger", "venue": "Museum of Water and Weather", "city": "Guwahati", "kind": "solo" },
-      { "year": 2024, "title": "Drawing at Length", "venue": "Rukmini House", "city": "Chennai", "kind": "group" },
-      { "year": 2023, "title": "Threshold Drawings", "venue": "Ferry Road Projects", "city": "Guwahati", "kind": "solo" },
-      { "year": 2023, "title": "Twelve Ways of Counting", "venue": "Salon Sept", "city": "Lisbon", "kind": "group" },
-      { "year": 2022, "title": "Screens", "venue": "Bhandar", "city": "Mumbai", "kind": "two-person" },
-      { "year": 2021, "title": "Monsoon Studies", "venue": "Ochre Line", "city": "Bengaluru", "kind": "solo" },
-      { "year": 2020, "title": "Paper Work", "venue": "Vault Nine", "city": "Bengaluru", "kind": "group" },
-      { "year": 2019, "title": "Silt", "venue": "Ochre Line", "city": "Bengaluru", "kind": "solo" },
-      { "year": 2018, "title": "The Long Room", "venue": "Rukmini House", "city": "Chennai", "kind": "group" },
-      { "year": 2017, "title": "New Drawing from the South", "venue": "Bhandar", "city": "Mumbai", "kind": "group" },
-      { "year": 2016, "title": "First Wall", "venue": "Ferry Road Projects", "city": "Guwahati", "kind": "solo" },
-      { "year": 2013, "title": "Field Notes: the Stepwell and Screen Survey", "venue": "Institute of Water Architecture", "city": "Ahmedabad", "kind": "group" }
+      {
+        "year": 2025,
+        "title": "Slow Water",
+        "venue": "Vault Nine",
+        "city": "Bengaluru",
+        "kind": "solo"
+      },
+      {
+        "year": 2024,
+        "title": "The Rain Ledger",
+        "venue": "Museum of Water and Weather",
+        "city": "Guwahati",
+        "kind": "solo"
+      },
+      {
+        "year": 2024,
+        "title": "Drawing at Length",
+        "venue": "Rukmini House",
+        "city": "Chennai",
+        "kind": "group"
+      },
+      {
+        "year": 2023,
+        "title": "Threshold Drawings",
+        "venue": "Ferry Road Projects",
+        "city": "Guwahati",
+        "kind": "solo"
+      },
+      {
+        "year": 2023,
+        "title": "Twelve Ways of Counting",
+        "venue": "Salon Sept",
+        "city": "Lisbon",
+        "kind": "group"
+      },
+      {
+        "year": 2022,
+        "title": "Screens",
+        "venue": "Bhandar",
+        "city": "Mumbai",
+        "kind": "two-person"
+      },
+      {
+        "year": 2021,
+        "title": "Monsoon Studies",
+        "venue": "Ochre Line",
+        "city": "Bengaluru",
+        "kind": "solo"
+      },
+      {
+        "year": 2020,
+        "title": "Paper Work",
+        "venue": "Vault Nine",
+        "city": "Bengaluru",
+        "kind": "group"
+      },
+      {
+        "year": 2019,
+        "title": "Silt",
+        "venue": "Ochre Line",
+        "city": "Bengaluru",
+        "kind": "solo"
+      },
+      {
+        "year": 2018,
+        "title": "The Long Room",
+        "venue": "Rukmini House",
+        "city": "Chennai",
+        "kind": "group"
+      },
+      {
+        "year": 2017,
+        "title": "New Drawing from the South",
+        "venue": "Bhandar",
+        "city": "Mumbai",
+        "kind": "group"
+      },
+      {
+        "year": 2016,
+        "title": "First Wall",
+        "venue": "Ferry Road Projects",
+        "city": "Guwahati",
+        "kind": "solo"
+      },
+      {
+        "year": 2013,
+        "title": "Field Notes: the Stepwell and Screen Survey",
+        "venue": "Institute of Water Architecture",
+        "city": "Ahmedabad",
+        "kind": "group"
+      }
     ],
-
     "collections": [
       "Museum of Water and Weather, Guwahati",
       "The Aranya Collection, Bengaluru",
@@ -109,58 +191,420 @@
       "Institute of Water Architecture, Ahmedabad",
       "Private collections in Mumbai, Bengaluru, Colombo, Lisbon, Amsterdam and Chicago"
     ],
-
     "press": [
-      { "year": 2025, "publication": "Fold Quarterly", "title": "Nothing happens quickly: Saksham's slow water" },
-      { "year": 2024, "publication": "The Ochre Review", "title": "A ledger of rain, kept in paint" },
-      { "year": 2023, "publication": "Grain: A Journal of Drawing", "title": "Interview: on repetition, and on not stopping" },
-      { "year": 2022, "publication": "Broadsheet South", "title": "Screens, thresholds and the geometry of remembering" },
-      { "year": 2021, "publication": "Fold Quarterly", "title": "Fifteen painters under forty" }
+      {
+        "year": 2025,
+        "publication": "Fold Quarterly",
+        "title": "Nothing happens quickly: Saksham's slow water"
+      },
+      {
+        "year": 2024,
+        "publication": "The Ochre Review",
+        "title": "A ledger of rain, kept in paint"
+      },
+      {
+        "year": 2023,
+        "publication": "Grain: A Journal of Drawing",
+        "title": "Interview: on repetition, and on not stopping"
+      },
+      {
+        "year": 2022,
+        "publication": "Broadsheet South",
+        "title": "Screens, thresholds and the geometry of remembering"
+      },
+      {
+        "year": 2021,
+        "publication": "Fold Quarterly",
+        "title": "Fifteen painters under forty"
+      }
     ]
   },
-
   "rooms": [
     {
-      "slug": "on-paper",
-      "name": "On paper",
-      "kind": "material",
-      "note": "Everything made on 310gsm mould-made cotton rag, torn to size against a steel rule so the deckle on all four edges is the work's own. Two bodies of work that are usually shown apart, hung together because the paper is doing the same thing in both.",
-      "scaleNote": "Small. Read close, at arm's length.",
-      "works": ["bloom-1", "bloom-2", "bloom-3", "bloom-4", "tally-1", "tally-2", "tally-3", "tally-4"]
+      "slug": "pencil-portrait",
+      "name": "Pencil Portraits",
+      "kind": "series",
+      "note": "Graphite and pencil portraits — each line a decision about what to leave in and what to leave out. The face rendered not as it is but as it is remembered: the expression held, the light caught, the angle chosen.",
+      "scaleNote": "Pencil Portraits at true scale.",
+      "works": [
+        "pencil-portrait-1",
+        "pencil-portrait-2",
+        "pencil-portrait-3",
+        "pencil-portrait-4",
+        "pencil-portrait-5"
+      ]
     },
     {
-      "slug": "after-dark",
-      "name": "After dark",
-      "kind": "mood",
-      "note": "The works built on lamp black, where the light is something that arrives rather than something that is there. Hung as a group because they are almost impossible to photograph and are best seen with the room lights down.",
-      "scaleNote": "Mixed scale, hung on one line.",
-      "works": ["drift-1", "drift-3", "jali-2", "strata-2", "tally-4"]
+      "slug": "pen-portrait",
+      "name": "Pen Portraits",
+      "kind": "series",
+      "note": "Ball-point and ink pen portraits — the irreversibility of ink is its discipline. Every stroke commits.",
+      "scaleNote": "Pen Portraits at true scale.",
+      "works": [
+        "pen-portrait-1",
+        "pen-portrait-2"
+      ]
     },
     {
-      "slug": "the-range",
-      "name": "The range",
-      "kind": "scale",
-      "note": "One work from each body of work, in descending size: 200cm of canvas down to a 38cm sheet. The point of the room is the drop. A photograph makes these five look like siblings; at true scale they are not the same kind of object at all.",
-      "scaleNote": "200cm to 38cm on the long edge, in that order.",
-      "works": ["drift-2", "strata-1", "jali-3", "bloom-2", "tally-1"]
+      "slug": "pen-art",
+      "name": "Pen Art",
+      "kind": "series",
+      "note": "Pen and ink works that move beyond portraiture — skulls, eagles, figures, and symbols drawn in a single committed medium. The pen does not forgive.",
+      "scaleNote": "Pen Art at true scale.",
+      "works": [
+        "pen-art-1",
+        "pen-art-2",
+        "pen-art-3",
+        "pen-art-4",
+        "pen-art-5",
+        "pen-art-6",
+        "pen-art-7",
+        "pen-art-8"
+      ]
+    },
+    {
+      "slug": "canvas-painting",
+      "name": "Canvas Paintings",
+      "kind": "series",
+      "note": "Acrylic paintings on canvas — colour, texture, and form built up in layers. From monochrome portraits to vibrant character studies.",
+      "scaleNote": "Canvas Paintings at true scale.",
+      "works": [
+        "canvas-painting-1",
+        "canvas-painting-2",
+        "canvas-painting-3",
+        "canvas-painting-4"
+      ]
+    },
+    {
+      "slug": "anime-art",
+      "name": "Anime & Character Art",
+      "kind": "series",
+      "note": "Detailed character studies drawn from anime and manga — rendered with the same rigour as any other subject. The source material is popular; the draughtsmanship is not.",
+      "scaleNote": "Anime & Character Art at true scale.",
+      "works": [
+        "anime-art-1",
+        "anime-art-2"
+      ]
+    },
+    {
+      "slug": "other-art",
+      "name": "Other Works",
+      "kind": "series",
+      "note": "Works that resist a single category — glitch effects, mixed media, and experimental pieces.",
+      "scaleNote": "Other Works at true scale.",
+      "works": [
+        "other-art-1"
+      ]
     }
   ],
-
   "works": {
-    "drift-2": {
-      "note": "Made standing, at the dark end of the studio, over the 2021 monsoon. The lower third was repainted eleven times; what is there now is the eleventh, over the ghost of the other ten."
+    "pencil-portrait-1": {
+      "title": "Mother's Day Portrait",
+      "year": 2026,
+      "note": "Not just a sketch, a little piece of my heart on paper for the woman who means everything.",
+      "dimensionsCm": {
+        "width": 53,
+        "height": 70
+      },
+      "originalMinor": 380000,
+      "originalAvailable": true,
+      "rooms": [
+        "pencil-portrait"
+      ]
     },
-    "strata-1": {
-      "note": "The bands are not measured. They were laid in over four months at whatever height the previous band had dried to, which is why they narrow towards the top."
+    "canvas-painting-1": {
+      "title": "Mahashivratri",
+      "year": 2026,
+      "note": "A devotional work made for Mahashivratri. Shivoham.",
+      "dimensionsCm": {
+        "width": 53,
+        "height": 70
+      },
+      "originalMinor": 550000,
+      "originalAvailable": true,
+      "rooms": [
+        "canvas-painting"
+      ]
     },
-    "jali-3": {
-      "note": "From a measured drawing of a screen in a stepwell at Adalaj, made in 2012 at 1:20. The module is the drawing's; the light is not."
+    "canvas-painting-2": {
+      "title": "Shree Jalaram Bapa",
+      "year": 2025,
+      "note": "Acrylic monochrome canvas painting of Shree Jalaram Bapa. Commission work.",
+      "dimensionsCm": {
+        "width": 80,
+        "height": 54
+      },
+      "originalMinor": 550000,
+      "originalAvailable": true,
+      "rooms": [
+        "canvas-painting"
+      ]
     },
-    "bloom-2": {
-      "note": "One wash, left alone. The tidemark is where it stopped moving, and it is the only part of the sheet the artist did not decide."
+    "pen-portrait-1": {
+      "title": "Jake Gyllenhaal",
+      "year": 2024,
+      "note": "Pen sketch portrait. Ball-point on paper.",
+      "dimensionsCm": {
+        "width": 70,
+        "height": 70
+      },
+      "originalMinor": 380000,
+      "originalAvailable": true,
+      "rooms": [
+        "pen-portrait"
+      ]
     },
-    "tally-1": {
-      "note": "One mark a day for the length of a monsoon, made at the same time each morning. There are no numbers in it."
+    "canvas-painting-3": {
+      "title": "Jaguar",
+      "year": 2024,
+      "note": "Acrylic canvas painting of a jaguar. Bold and graphic.",
+      "dimensionsCm": {
+        "width": 56,
+        "height": 70
+      },
+      "originalMinor": 550000,
+      "originalAvailable": true,
+      "rooms": [
+        "canvas-painting"
+      ]
+    },
+    "canvas-painting-4": {
+      "title": "Itachi — Amaterasu",
+      "year": 2024,
+      "note": "Canvas painting of Itachi Uchiha invoking Amaterasu.",
+      "dimensionsCm": {
+        "width": 61,
+        "height": 70
+      },
+      "originalMinor": 550000,
+      "originalAvailable": true,
+      "rooms": [
+        "canvas-painting"
+      ]
+    },
+    "pencil-portrait-2": {
+      "title": "Shri Ram",
+      "year": 2024,
+      "note": "Graphite portrait made at the time of Pran Pratishtha, Ayodhya 2024.",
+      "dimensionsCm": {
+        "width": 56,
+        "height": 70
+      },
+      "originalMinor": 380000,
+      "originalAvailable": true,
+      "rooms": [
+        "pencil-portrait"
+      ]
+    },
+    "pencil-portrait-3": {
+      "title": "Eminem",
+      "year": 2022,
+      "note": "Graphite portrait with full progress documentation.",
+      "dimensionsCm": {
+        "width": 70,
+        "height": 70
+      },
+      "originalMinor": 380000,
+      "originalAvailable": true,
+      "rooms": [
+        "pencil-portrait"
+      ]
+    },
+    "pen-portrait-2": {
+      "title": "Post Malone",
+      "year": 2021,
+      "note": "Portrait of Post Malone — vector-style pen work.",
+      "dimensionsCm": {
+        "width": 70,
+        "height": 70
+      },
+      "originalMinor": 380000,
+      "originalAvailable": true,
+      "rooms": [
+        "pen-portrait"
+      ]
+    },
+    "anime-art-1": {
+      "title": "Boruto — Jougan",
+      "year": 2021,
+      "note": "Boruto: Naruto Next Generations. The Jougan eye, rendered in fine detail.",
+      "dimensionsCm": {
+        "width": 80,
+        "height": 60
+      },
+      "originalMinor": 380000,
+      "originalAvailable": true,
+      "rooms": [
+        "anime-art"
+      ]
+    },
+    "pen-art-1": {
+      "title": "Bob Marley — Skull",
+      "year": 2020,
+      "note": "\"God sent me on earth. He sent me to do something, and nobody can stop me.\" — Bob Marley. Skull portrait in white pen.",
+      "dimensionsCm": {
+        "width": 56,
+        "height": 70
+      },
+      "originalMinor": 380000,
+      "originalAvailable": true,
+      "rooms": [
+        "pen-art"
+      ]
+    },
+    "pencil-portrait-4": {
+      "title": "Benedict Cumberbatch",
+      "year": 2021,
+      "note": "Benedict Cumberbatch as Sherlock Holmes. Graphite on paper.",
+      "dimensionsCm": {
+        "width": 56,
+        "height": 70
+      },
+      "originalMinor": 380000,
+      "originalAvailable": true,
+      "rooms": [
+        "pencil-portrait"
+      ]
+    },
+    "pen-art-2": {
+      "title": "Study Comparison",
+      "year": 2020,
+      "note": "Multiple pen works presented together — a study in style and approach.",
+      "dimensionsCm": {
+        "width": 56,
+        "height": 70
+      },
+      "originalMinor": 380000,
+      "originalAvailable": true,
+      "rooms": [
+        "pen-art"
+      ]
+    },
+    "anime-art-2": {
+      "title": "Sasuke — Eternal Mangekyou Sharingan",
+      "year": 2021,
+      "note": "Sasuke Uchiha at his peak. Eternal Mangekyou Sharingan, Level 2.",
+      "dimensionsCm": {
+        "width": 80,
+        "height": 57
+      },
+      "originalMinor": 380000,
+      "originalAvailable": true,
+      "rooms": [
+        "anime-art"
+      ]
+    },
+    "pen-art-3": {
+      "title": "Eagle",
+      "year": 2020,
+      "note": "\"All birds find shelter in rain but the eagle avoids rain by flying above the clouds. Problems are common but attitude makes the difference.\"",
+      "dimensionsCm": {
+        "width": 56,
+        "height": 70
+      },
+      "originalMinor": 380000,
+      "originalAvailable": true,
+      "rooms": [
+        "pen-art"
+      ]
+    },
+    "pen-art-4": {
+      "title": "Skull Art no. 2",
+      "year": 2020,
+      "note": "White pen on dark paper. The skull as a surface for mark-making.",
+      "dimensionsCm": {
+        "width": 56,
+        "height": 70
+      },
+      "originalMinor": 380000,
+      "originalAvailable": true,
+      "rooms": [
+        "pen-art"
+      ]
+    },
+    "other-art-1": {
+      "title": "Glitch — Butterfly",
+      "year": 2020,
+      "note": "Glitch effect applied to butterfly art. Digital pen work exploring the collision of analogue and digital aesthetics.",
+      "dimensionsCm": {
+        "width": 80,
+        "height": 56
+      },
+      "originalMinor": 380000,
+      "originalAvailable": true,
+      "rooms": [
+        "other-art"
+      ]
+    },
+    "pen-art-5": {
+      "title": "Skull Art no. 1",
+      "year": 2020,
+      "note": "\"Good things take time.\" Skull art — white pen on dark ground.",
+      "dimensionsCm": {
+        "width": 60,
+        "height": 70
+      },
+      "originalMinor": 380000,
+      "originalAvailable": true,
+      "rooms": [
+        "pen-art"
+      ]
+    },
+    "pen-art-6": {
+      "title": "Jai Bhole",
+      "year": 2019,
+      "note": "\"One of the best artworks done by me. JAI BHOLE.\" Wolf and Shiva — pen on paper.",
+      "dimensionsCm": {
+        "width": 80,
+        "height": 61
+      },
+      "originalMinor": 380000,
+      "originalAvailable": true,
+      "rooms": [
+        "pen-art"
+      ]
+    },
+    "pencil-portrait-5": {
+      "title": "The Artist",
+      "year": 2019,
+      "note": "\"The artist is not a special kind of person; rather each person is a special kind of artist.\"",
+      "dimensionsCm": {
+        "width": 80,
+        "height": 48
+      },
+      "originalMinor": 380000,
+      "originalAvailable": true,
+      "rooms": [
+        "pencil-portrait"
+      ]
+    },
+    "pen-art-7": {
+      "title": "Silence is Art",
+      "year": 2019,
+      "note": "\"Let silence be the art you practice.\"",
+      "dimensionsCm": {
+        "width": 70,
+        "height": 70
+      },
+      "originalMinor": 380000,
+      "originalAvailable": true,
+      "rooms": [
+        "pen-art"
+      ]
+    },
+    "pen-art-8": {
+      "title": "Complex Minds",
+      "year": 2019,
+      "note": "\"Artists are simple people with complex minds.\"",
+      "dimensionsCm": {
+        "width": 70,
+        "height": 70
+      },
+      "originalMinor": 380000,
+      "originalAvailable": true,
+      "rooms": [
+        "pen-art"
+      ]
     }
   }
 }

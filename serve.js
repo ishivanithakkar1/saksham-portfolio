@@ -172,6 +172,7 @@ const server = createServer(async (req, res) => {
   const headers = {
     'Content-Type': type,
     'Content-Length': String(stat.size),
+    'Cache-Control': 'no-cache',
     ETag: etag,
     'Last-Modified': new Date(stat.mtimeMs).toUTCString(),
   };

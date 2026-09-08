@@ -49,13 +49,19 @@ const OUT = path.join(ROOT, 'data/catalogue.js');
  * small dense ledgers and then a canvas three times your own height.
  */
 const SERIES_SCALE = {
+  'pencil-portrait': { longEdgeCm: 70, blurb: 'Graphite and pencil portraits on cartridge paper.' },
+  'pen-portrait': { longEdgeCm: 70, blurb: 'Ball-point pen and ink portraits on paper.' },
+  'pen-art': { longEdgeCm: 70, blurb: 'Pen and ink works.' },
+  'canvas-painting': { longEdgeCm: 80, blurb: 'Acrylic on stretched canvas.' },
+  'anime-art': { longEdgeCm: 80, blurb: 'Character draughtsmanship in ink.' },
+  'other-art': { longEdgeCm: 80, blurb: 'Mixed media and experimental pieces.' },
   drift: { longEdgeCm: 200, blurb: 'Large canvases. Meant to be stood in front of.' },
   strata: { longEdgeCm: 120, blurb: 'Mid-scale panels.' },
   jali: { longEdgeCm: 90, blurb: 'Architectural, hung at eye height.' },
   bloom: { longEdgeCm: 56, blurb: 'Works on paper, framed behind museum glass.' },
   tally: { longEdgeCm: 38, blurb: 'Intimate. Read close.' },
 };
-const DEFAULT_SCALE = { longEdgeCm: 100, blurb: '' };
+const DEFAULT_SCALE = { longEdgeCm: 70, blurb: '' };
 
 /**
  * Original prices, in minor units, per series. An original is one-of-one and
@@ -63,6 +69,12 @@ const DEFAULT_SCALE = { longEdgeCm: 100, blurb: '' };
  * artwork would be a category error.
  */
 const SERIES_ORIGINAL_PRICE = {
+  'pencil-portrait': 420_000,
+  'pen-portrait': 450_000,
+  'pen-art': 480_000,
+  'canvas-painting': 550_000,
+  'anime-art': 450_000,
+  'other-art': 420_000,
   drift: 1_450_000,
   strata: 890_000,
   jali: 720_000,
@@ -72,6 +84,12 @@ const SERIES_ORIGINAL_PRICE = {
 
 /** Edition sizes per series. null means the original is unique and unrepeatable. */
 const SERIES_EDITION = {
+  'pencil-portrait': { size: 25, sold: 0 },
+  'pen-portrait': { size: 25, sold: 0 },
+  'pen-art': { size: 25, sold: 0 },
+  'canvas-painting': { size: 25, sold: 0 },
+  'anime-art': { size: 25, sold: 0 },
+  'other-art': { size: 25, sold: 0 },
   drift: { size: 12, sold: 0 },
   strata: { size: 25, sold: 0 },
   jali: { size: 30, sold: 0 },
@@ -190,8 +208,8 @@ async function main() {
     // work has the same proportions as the file.
     const aspect = art.aspectRatio || art.width / art.height;
     const longEdgeCm = override.longEdgeCm ?? scale.longEdgeCm;
-    const widthCm = aspect >= 1 ? longEdgeCm : Math.round(longEdgeCm * aspect);
-    const heightCm = aspect >= 1 ? Math.round(longEdgeCm / aspect) : longEdgeCm;
+    const widthCm = override.dimensionsCm?.width ?? (aspect >= 1 ? longEdgeCm : Math.round(longEdgeCm * aspect));
+    const heightCm = override.dimensionsCm?.height ?? (aspect >= 1 ? Math.round(longEdgeCm / aspect) : longEdgeCm);
 
     // A deterministic year in a plausible working period.
     const year = override.year ?? 2019 + (hash(art.slug) % 7);

@@ -43,7 +43,7 @@
    is exactly what bumping VERSION guarantees.
    ========================================================================== */
 
-const VERSION = 'v1';
+const VERSION = 'v5';
 
 /* Every cache this worker owns starts with this prefix, so activate() can
    confidently delete the ones it does not recognise without touching anything
@@ -204,8 +204,8 @@ const ARTWORK_DERIVATIVE = /\/assets\/artwork\/.+\.(?:avif|webp|jpe?g|png)$/i;
    ======================================================================== */
 
 self.addEventListener('install', (event) => {
+  self.skipWaiting();
   event.waitUntil(precache());
-  // No skipWaiting(). A new worker waits until it is asked. See the header.
 });
 
 async function precache() {

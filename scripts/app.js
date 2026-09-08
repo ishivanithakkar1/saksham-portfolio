@@ -54,7 +54,7 @@ export const store = createStore({
   favourites: [],
   recentlyViewed: [],
   theme: null,            // null = follow the system
-  currency: 'USD',
+  currency: 'INR',
   units: 'cm',
   zone: 'domestic',
   seenLights: false,      // the house lights run once per session
@@ -111,6 +111,10 @@ const routes = [
    Start
    ---------------------------------------------------------------------- */
 function main() {
+  if (store.get().currency === 'USD' || !store.get().currency) {
+    store.set({ currency: 'INR' });
+  }
+
   applyTheme(store.get().theme);
   store.subscribe((s) => s.theme, applyTheme);
 

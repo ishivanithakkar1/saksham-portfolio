@@ -35,8 +35,11 @@ import { plate } from '../ui/hang.js';
 import { wallLabel, priceLadder } from '../ui/wall-label.js';
 import { mountHang } from './works.js';
 
-/** The largest work in the catalogue. Stable for the life of the catalogue. */
+/** The work hung at the entrance. */
 export function entranceWork(list = allWorks) {
+  const featured = list.find((w) => w.slug === 'pen-art-1');
+  if (featured) return featured;
+
   let chosen = null;
   let best = -Infinity;
   for (const work of list) {

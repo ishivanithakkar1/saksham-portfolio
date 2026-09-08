@@ -231,2722 +231,2353 @@ export const catalogue = {
   },
   "series": [
     {
-      "id": "bloom",
-      "name": "Bloom",
-      "statement": "A wash is a record of its own drying: the water stops, the pigment does not, and the line left behind is one no hand drew. I have been collecting those lines for years - off a wall after the rain, off the underside of a bowl, off paper I had given up on - and these are made only of them.",
-      "medium": "Generative pigment on wet-formed cotton rag",
-      "defaultAspect": 0.75,
-      "palettes": [
-        {
-          "name": "Silt Indigo",
-          "colors": [
-            "#0c141d",
-            "#1c3a52",
-            "#456a80",
-            "#7d4028",
-            "#ad4a20",
-            "#bcb199",
-            "#eae4d6"
-          ]
-        },
-        {
-          "name": "Rust Tidemark",
-          "colors": [
-            "#170f09",
-            "#3d2314",
-            "#7f4726",
-            "#4d6f74",
-            "#2d8279",
-            "#c99456",
-            "#f2e9d7"
-          ]
-        },
-        {
-          "name": "Green Monsoon",
-          "colors": [
-            "#0c1610",
-            "#1c3325",
-            "#3f5e3e",
-            "#6d4823",
-            "#b8790e",
-            "#9ba37c",
-            "#eae7d3"
-          ]
-        },
-        {
-          "name": "Ash and Alizarin",
-          "colors": [
-            "#1d151f",
-            "#3d3143",
-            "#6d6270",
-            "#7d6a56",
-            "#9d2c3e",
-            "#c6bfbf",
-            "#f4efe8"
-          ]
-        }
-      ]
+      "id": "pencil-portrait",
+      "name": "Pencil Portraits",
+      "statement": "Graphite and pencil portraits — each line a decision about what to leave in and what to leave out. The face rendered not as it is but as it is remembered: the expression held, the light caught, the angle chosen.",
+      "medium": "Graphite and pencil on cartridge paper",
+      "defaultAspect": 0.8
     },
     {
-      "id": "drift",
-      "name": "Drift",
-      "statement": "A river remembers its own weather. These are the long marks water makes when it is carrying something - silt, monsoon light, the whole afternoon - and the quieter places where the current lets go and nothing is carried at all.",
-      "medium": "Generative pigment and ink wash, archival cotton rag",
-      "defaultAspect": 0.75,
-      "palettes": [
-        {
-          "name": "Monsoon Nightfall",
-          "colors": [
-            "#0d1620",
-            "#1b2c3a",
-            "#3d5460",
-            "#a8672b",
-            "#8d9a99",
-            "#dcd6c6"
-          ]
-        },
-        {
-          "name": "Silt at Low Tide",
-          "colors": [
-            "#15120f",
-            "#2e2820",
-            "#584d3b",
-            "#2f6f6a",
-            "#9b8f77",
-            "#e3ddcc"
-          ]
-        },
-        {
-          "name": "Bitumen Green",
-          "colors": [
-            "#0f1512",
-            "#1d2b23",
-            "#3d5145",
-            "#7a3f2a",
-            "#7f8f81",
-            "#d4d7c9"
-          ]
-        },
-        {
-          "name": "Dust Wind, Ochre",
-          "colors": [
-            "#241a12",
-            "#4a3524",
-            "#8a6a45",
-            "#2b3f5c",
-            "#c4af8d",
-            "#f0e8d5"
-          ]
-        }
-      ]
+      "id": "pen-portrait",
+      "name": "Pen Portraits",
+      "statement": "Ball-point and ink pen portraits — the irreversibility of ink is its discipline. Every stroke commits.",
+      "medium": "Ball-point pen and ink on paper",
+      "defaultAspect": 0.8
     },
     {
-      "id": "jali",
-      "name": "Jali",
-      "statement": "A wall cut until it is more absence than stone, and the light that survives the crossing. I am painting the second pattern rather than the first: not the screen but the shape it lays down on the floor an hour later, slack, out of true, already leaving.",
-      "medium": "Generative pigment and ground marble dust on archival cotton rag",
-      "defaultAspect": 0.75,
-      "palettes": [
-        {
-          "name": "Sandstone Noon",
-          "colors": [
-            "#15100d",
-            "#3a2018",
-            "#6d3a26",
-            "#b8562c",
-            "#e0a55e",
-            "#f7e8c8"
-          ]
-        },
-        {
-          "name": "Monsoon Lattice",
-          "colors": [
-            "#0b1013",
-            "#1a292b",
-            "#33484a",
-            "#128d7e",
-            "#93aca4",
-            "#e1e6da"
-          ]
-        },
-        {
-          "name": "Lamp Behind Stone",
-          "colors": [
-            "#05070d",
-            "#0f1424",
-            "#241f31",
-            "#4a2e1c",
-            "#c8761d",
-            "#f4d295"
-          ]
-        },
-        {
-          "name": "Ash Screen, Verdigris",
-          "colors": [
-            "#0e1417",
-            "#1d2729",
-            "#2f6b4e",
-            "#6f7d71",
-            "#a9ab9e",
-            "#dbd5c4"
-          ]
-        }
-      ]
+      "id": "pen-art",
+      "name": "Pen Art",
+      "statement": "Pen and ink works that move beyond portraiture — skulls, eagles, figures, and symbols drawn in a single committed medium. The pen does not forgive.",
+      "medium": "Pen and ink on paper",
+      "defaultAspect": 1
     },
     {
-      "id": "strata",
-      "name": "Strata",
-      "statement": "A place remembered as a section cut through it: season pressed on season, and one line where the weight of it changes. The beds are never level - they pinch, they slip, they are cut off by whatever came after - and water finds its way down through them, staining whatever it passes on the way.",
-      "medium": "Generative pigment and mineral wash, archival cotton rag",
-      "defaultAspect": 1.32,
-      "palettes": [
-        {
-          "name": "Ferrous Bed",
-          "colors": [
-            "#191315",
-            "#2d221c",
-            "#4e3a2a",
-            "#a8481d",
-            "#9c7f52",
-            "#c9b18c",
-            "#e7dcc6"
-          ]
-        },
-        {
-          "name": "Oxidised Slate",
-          "colors": [
-            "#0d1017",
-            "#1a212a",
-            "#2e3a3f",
-            "#2f6f5c",
-            "#5d6763",
-            "#8d9089",
-            "#c2c1b4"
-          ]
-        },
-        {
-          "name": "Kaolin Ledge",
-          "colors": [
-            "#26221f",
-            "#5f5445",
-            "#3c6d9c",
-            "#a3937d",
-            "#cbc2b0",
-            "#e0d8c8",
-            "#efe9dc"
-          ]
-        },
-        {
-          "name": "Nightfall Basalt",
-          "colors": [
-            "#0f1215",
-            "#161e21",
-            "#232c27",
-            "#3b4036",
-            "#7c7967",
-            "#c9a24a",
-            "#ddd6c0"
-          ]
-        }
-      ]
+      "id": "canvas-painting",
+      "name": "Canvas Paintings",
+      "statement": "Acrylic paintings on canvas — colour, texture, and form built up in layers. From monochrome portraits to vibrant character studies.",
+      "medium": "Acrylic on canvas",
+      "defaultAspect": 1
     },
     {
-      "id": "tally",
-      "name": "Tally",
-      "statement": "Someone kept count. Not of anything I can name now - days of rain, sacks carried up from the water, the number of times a door was opened - only the marks are left, made at the same hour by the same hand until the hand tired. The rows lose the ruled line and find it again, and in one place the counting thickens until it stops being counting at all. The rest of the sheet went on living without them: it was folded, it got wet, it dried in a shape.",
-      "medium": "Generative pigment and iron-gall ink on archival cotton rag",
-      "defaultAspect": 0.75,
-      "palettes": [
-        {
-          "name": "Silt Ledger",
-          "colors": [
-            "#141819",
-            "#2f3a38",
-            "#8c3d21",
-            "#9b9c8d",
-            "#bcb8a5",
-            "#d3cebb"
-          ]
-        },
-        {
-          "name": "Monsoon Count",
-          "colors": [
-            "#121927",
-            "#2b3a5c",
-            "#a2620f",
-            "#a09a84",
-            "#c2bba2",
-            "#dad2bd"
-          ]
-        },
-        {
-          "name": "Salt Register",
-          "colors": [
-            "#212429",
-            "#4b525a",
-            "#9c4b39",
-            "#a9afaa",
-            "#c4c9c3",
-            "#dcdfd9"
-          ]
-        },
-        {
-          "name": "Lamplight Vigil",
-          "colors": [
-            "#080b0f",
-            "#151c24",
-            "#212b35",
-            "#b0552b",
-            "#a7aca2",
-            "#d5d1c4"
-          ]
-        }
-      ]
+      "id": "anime-art",
+      "name": "Anime & Character Art",
+      "statement": "Detailed character studies drawn from anime and manga — rendered with the same rigour as any other subject. The source material is popular; the draughtsmanship is not.",
+      "medium": "Pen and ink on paper",
+      "defaultAspect": 1
+    },
+    {
+      "id": "other-art",
+      "name": "Other Works",
+      "statement": "Works that resist a single category — glitch effects, mixed media, and experimental pieces.",
+      "medium": "Mixed media",
+      "defaultAspect": 1
     }
   ],
   "rooms": [
     {
-      "slug": "bloom",
-      "name": "Bloom",
+      "slug": "pencil-portrait",
+      "name": "Pencil Portraits",
       "kind": "series",
-      "note": "A wash is a record of its own drying: the water stops, the pigment does not, and the line left behind is one no hand drew. I have been collecting those lines for years - off a wall after the rain, off the underside of a bowl, off paper I had given up on - and these are made only of them.",
-      "scaleNote": "Works on paper, framed behind museum glass.",
+      "note": "Graphite and pencil portraits — each line a decision about what to leave in and what to leave out. The face rendered not as it is but as it is remembered: the expression held, the light caught, the angle chosen.",
+      "scaleNote": "Graphite and pencil portraits on cartridge paper.",
       "works": [
-        "bloom-1",
-        "bloom-2",
-        "bloom-3",
-        "bloom-4"
+        "pencil-portrait-1",
+        "pencil-portrait-2",
+        "pencil-portrait-3",
+        "pencil-portrait-4",
+        "pencil-portrait-5"
       ]
     },
     {
-      "slug": "drift",
-      "name": "Drift",
+      "slug": "pen-portrait",
+      "name": "Pen Portraits",
       "kind": "series",
-      "note": "A river remembers its own weather. These are the long marks water makes when it is carrying something - silt, monsoon light, the whole afternoon - and the quieter places where the current lets go and nothing is carried at all.",
-      "scaleNote": "Large canvases. Meant to be stood in front of.",
+      "note": "Ball-point and ink pen portraits — the irreversibility of ink is its discipline. Every stroke commits.",
+      "scaleNote": "Ball-point pen and ink portraits on paper.",
       "works": [
-        "drift-1",
-        "drift-2",
-        "drift-3",
-        "drift-4"
+        "pen-portrait-1",
+        "pen-portrait-2"
       ]
     },
     {
-      "slug": "jali",
-      "name": "Jali",
+      "slug": "pen-art",
+      "name": "Pen Art",
       "kind": "series",
-      "note": "A wall cut until it is more absence than stone, and the light that survives the crossing. I am painting the second pattern rather than the first: not the screen but the shape it lays down on the floor an hour later, slack, out of true, already leaving.",
-      "scaleNote": "Architectural, hung at eye height.",
+      "note": "Pen and ink works that move beyond portraiture — skulls, eagles, figures, and symbols drawn in a single committed medium. The pen does not forgive.",
+      "scaleNote": "Pen and ink works.",
       "works": [
-        "jali-1",
-        "jali-2",
-        "jali-3",
-        "jali-4"
+        "pen-art-1",
+        "pen-art-2",
+        "pen-art-3",
+        "pen-art-4",
+        "pen-art-5",
+        "pen-art-6",
+        "pen-art-7",
+        "pen-art-8"
       ]
     },
     {
-      "slug": "strata",
-      "name": "Strata",
+      "slug": "canvas-painting",
+      "name": "Canvas Paintings",
       "kind": "series",
-      "note": "A place remembered as a section cut through it: season pressed on season, and one line where the weight of it changes. The beds are never level - they pinch, they slip, they are cut off by whatever came after - and water finds its way down through them, staining whatever it passes on the way.",
-      "scaleNote": "Mid-scale panels.",
+      "note": "Acrylic paintings on canvas — colour, texture, and form built up in layers. From monochrome portraits to vibrant character studies.",
+      "scaleNote": "Acrylic on stretched canvas.",
       "works": [
-        "strata-1",
-        "strata-2",
-        "strata-3",
-        "strata-4"
+        "canvas-painting-1",
+        "canvas-painting-2",
+        "canvas-painting-3",
+        "canvas-painting-4"
       ]
     },
     {
-      "slug": "tally",
-      "name": "Tally",
+      "slug": "anime-art",
+      "name": "Anime & Character Art",
       "kind": "series",
-      "note": "Someone kept count. Not of anything I can name now - days of rain, sacks carried up from the water, the number of times a door was opened - only the marks are left, made at the same hour by the same hand until the hand tired. The rows lose the ruled line and find it again, and in one place the counting thickens until it stops being counting at all. The rest of the sheet went on living without them: it was folded, it got wet, it dried in a shape.",
-      "scaleNote": "Intimate. Read close.",
+      "note": "Detailed character studies drawn from anime and manga — rendered with the same rigour as any other subject. The source material is popular; the draughtsmanship is not.",
+      "scaleNote": "Character draughtsmanship in ink.",
       "works": [
-        "tally-1",
-        "tally-2",
-        "tally-3",
-        "tally-4"
+        "anime-art-1",
+        "anime-art-2"
       ]
     },
     {
-      "slug": "on-paper",
-      "name": "On paper",
-      "kind": "material",
-      "note": "Everything made on 310gsm mould-made cotton rag, torn to size against a steel rule so the deckle on all four edges is the work's own. Two bodies of work that are usually shown apart, hung together because the paper is doing the same thing in both.",
-      "scaleNote": "Small. Read close, at arm's length.",
+      "slug": "other-art",
+      "name": "Other Works",
+      "kind": "series",
+      "note": "Works that resist a single category — glitch effects, mixed media, and experimental pieces.",
+      "scaleNote": "Mixed media and experimental pieces.",
       "works": [
-        "bloom-1",
-        "bloom-2",
-        "bloom-3",
-        "bloom-4",
-        "tally-1",
-        "tally-2",
-        "tally-3",
-        "tally-4"
+        "other-art-1"
       ]
     },
     {
-      "slug": "after-dark",
-      "name": "After dark",
-      "kind": "mood",
-      "note": "The works built on lamp black, where the light is something that arrives rather than something that is there. Hung as a group because they are almost impossible to photograph and are best seen with the room lights down.",
-      "scaleNote": "Mixed scale, hung on one line.",
+      "slug": "pencil-portrait",
+      "name": "Pencil Portraits",
+      "kind": "series",
+      "note": "Graphite and pencil portraits — each line a decision about what to leave in and what to leave out. The face rendered not as it is but as it is remembered: the expression held, the light caught, the angle chosen.",
+      "scaleNote": "Pencil Portraits at true scale.",
       "works": [
-        "drift-1",
-        "drift-3",
-        "jali-2",
-        "strata-2",
-        "tally-4"
+        "pencil-portrait-1",
+        "pencil-portrait-2",
+        "pencil-portrait-3",
+        "pencil-portrait-4",
+        "pencil-portrait-5"
       ]
     },
     {
-      "slug": "the-range",
-      "name": "The range",
-      "kind": "scale",
-      "note": "One work from each body of work, in descending size: 200cm of canvas down to a 38cm sheet. The point of the room is the drop. A photograph makes these five look like siblings; at true scale they are not the same kind of object at all.",
-      "scaleNote": "200cm to 38cm on the long edge, in that order.",
+      "slug": "pen-portrait",
+      "name": "Pen Portraits",
+      "kind": "series",
+      "note": "Ball-point and ink pen portraits — the irreversibility of ink is its discipline. Every stroke commits.",
+      "scaleNote": "Pen Portraits at true scale.",
       "works": [
-        "drift-2",
-        "strata-1",
-        "jali-3",
-        "bloom-2",
-        "tally-1"
+        "pen-portrait-1",
+        "pen-portrait-2"
+      ]
+    },
+    {
+      "slug": "pen-art",
+      "name": "Pen Art",
+      "kind": "series",
+      "note": "Pen and ink works that move beyond portraiture — skulls, eagles, figures, and symbols drawn in a single committed medium. The pen does not forgive.",
+      "scaleNote": "Pen Art at true scale.",
+      "works": [
+        "pen-art-1",
+        "pen-art-2",
+        "pen-art-3",
+        "pen-art-4",
+        "pen-art-5",
+        "pen-art-6",
+        "pen-art-7",
+        "pen-art-8"
+      ]
+    },
+    {
+      "slug": "canvas-painting",
+      "name": "Canvas Paintings",
+      "kind": "series",
+      "note": "Acrylic paintings on canvas — colour, texture, and form built up in layers. From monochrome portraits to vibrant character studies.",
+      "scaleNote": "Canvas Paintings at true scale.",
+      "works": [
+        "canvas-painting-1",
+        "canvas-painting-2",
+        "canvas-painting-3",
+        "canvas-painting-4"
+      ]
+    },
+    {
+      "slug": "anime-art",
+      "name": "Anime & Character Art",
+      "kind": "series",
+      "note": "Detailed character studies drawn from anime and manga — rendered with the same rigour as any other subject. The source material is popular; the draughtsmanship is not.",
+      "scaleNote": "Anime & Character Art at true scale.",
+      "works": [
+        "anime-art-1",
+        "anime-art-2"
+      ]
+    },
+    {
+      "slug": "other-art",
+      "name": "Other Works",
+      "kind": "series",
+      "note": "Works that resist a single category — glitch effects, mixed media, and experimental pieces.",
+      "scaleNote": "Other Works at true scale.",
+      "works": [
+        "other-art-1"
       ]
     }
   ],
   "works": [
     {
-      "slug": "bloom-1",
-      "title": "Bloom no. 1",
-      "seriesId": "bloom",
-      "seriesName": "Bloom",
-      "year": 2020,
-      "medium": "Generative pigment on wet-formed cotton rag",
-      "statement": "A wash is a record of its own drying: the water stops, the pigment does not, and the line left behind is one no hand drew. I have been collecting those lines for years - off a wall after the rain, off the underside of a bowl, off paper I had given up on - and these are made only of them.",
-      "note": null,
-      "dimensionsCm": {
-        "width": 42,
-        "height": 56
-      },
-      "pixels": {
-        "width": 2700,
-        "height": 3600
-      },
-      "aspectRatio": 0.75,
-      "megapixels": 9.72,
-      "palette": [
-        {
-          "hex": "#dbd8c9",
-          "weight": 0.5232,
-          "hue": 97.21,
-          "chroma": 0.0195,
-          "lightness": 0.8795
-        },
-        {
-          "hex": "#638390",
-          "weight": 0.12025,
-          "hue": 224.06,
-          "chroma": 0.0417,
-          "lightness": 0.591
-        },
-        {
-          "hex": "#7a9fa9",
-          "weight": 0.11975,
-          "hue": 214.49,
-          "chroma": 0.0435,
-          "lightness": 0.6789
-        },
-        {
-          "hex": "#4b6572",
-          "weight": 0.1074,
-          "hue": 228.45,
-          "chroma": 0.0372,
-          "lightness": 0.4907
-        },
-        {
-          "hex": "#abc1be",
-          "weight": 0.0685,
-          "hue": 186.63,
-          "chroma": 0.0251,
-          "lightness": 0.7937
-        },
-        {
-          "hex": "#233340",
-          "weight": 0.0609,
-          "hue": 243.54,
-          "chroma": 0.0315,
-          "lightness": 0.3123
-        }
-      ],
-      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFBgL/xAAhEAACAgICAQUAAAAAAAAAAAABAgADBBETMSESFCJBUf/EABYBAQEBAAAAAAAAAAAAAAAAAAMCAP/EABkRAQADAQEAAAAAAAAAAAAAAAACESEBEv/aAAwDAQACEQMRAD8AuDMr4mcHws5xcxMsH0fUz1Oc63NWELI3cvYHFXSNAKTN5xN6dIhCEhaJdhmkkIAB+xao2jIHknRmhdQQdjcQqrX3B+I7ixlgpRrqhW20G+9QhCEV/9k=",
-      "images": {
-        "base": "assets/artwork/bloom-1/",
-        "formats": {
-          "avif": [
-            {
-              "width": 320,
-              "file": "bloom-1/bloom-1-320.avif",
-              "bytes": 7615
-            },
-            {
-              "width": 640,
-              "file": "bloom-1/bloom-1-640.avif",
-              "bytes": 13812
-            },
-            {
-              "width": 960,
-              "file": "bloom-1/bloom-1-960.avif",
-              "bytes": 19517
-            },
-            {
-              "width": 1280,
-              "file": "bloom-1/bloom-1-1280.avif",
-              "bytes": 25334
-            },
-            {
-              "width": 1920,
-              "file": "bloom-1/bloom-1-1920.avif",
-              "bytes": 37432
-            },
-            {
-              "width": 2560,
-              "file": "bloom-1/bloom-1-2560.avif",
-              "bytes": 49820
-            }
-          ],
-          "webp": [
-            {
-              "width": 320,
-              "file": "bloom-1/bloom-1-320.webp",
-              "bytes": 8080
-            },
-            {
-              "width": 640,
-              "file": "bloom-1/bloom-1-640.webp",
-              "bytes": 17740
-            },
-            {
-              "width": 960,
-              "file": "bloom-1/bloom-1-960.webp",
-              "bytes": 28936
-            },
-            {
-              "width": 1280,
-              "file": "bloom-1/bloom-1-1280.webp",
-              "bytes": 41092
-            },
-            {
-              "width": 1920,
-              "file": "bloom-1/bloom-1-1920.webp",
-              "bytes": 69438
-            },
-            {
-              "width": 2560,
-              "file": "bloom-1/bloom-1-2560.webp",
-              "bytes": 100304
-            }
-          ],
-          "jpeg": [
-            {
-              "width": 320,
-              "file": "bloom-1/bloom-1-320.jpg",
-              "bytes": 16076
-            },
-            {
-              "width": 640,
-              "file": "bloom-1/bloom-1-640.jpg",
-              "bytes": 40799
-            },
-            {
-              "width": 960,
-              "file": "bloom-1/bloom-1-960.jpg",
-              "bytes": 69728
-            },
-            {
-              "width": 1280,
-              "file": "bloom-1/bloom-1-1280.jpg",
-              "bytes": 102033
-            },
-            {
-              "width": 1920,
-              "file": "bloom-1/bloom-1-1920.jpg",
-              "bytes": 175831
-            },
-            {
-              "width": 2560,
-              "file": "bloom-1/bloom-1-2560.jpg",
-              "bytes": 265391
-            }
-          ]
-        },
-        "full": "assets/artwork/bloom-1/bloom-1-full.jpg",
-        "master": null
-      },
-      "original": {
-        "available": true,
-        "minor": 420000,
-        "acquiredYear": null
-      },
-      "edition": {
-        "size": 40,
-        "sold": 0
-      },
-      "rooms": [
-        "bloom"
-      ]
-    },
-    {
-      "slug": "bloom-2",
-      "title": "Bloom no. 2",
-      "seriesId": "bloom",
-      "seriesName": "Bloom",
-      "year": 2022,
-      "medium": "Generative pigment on wet-formed cotton rag",
-      "statement": "A wash is a record of its own drying: the water stops, the pigment does not, and the line left behind is one no hand drew. I have been collecting those lines for years - off a wall after the rain, off the underside of a bowl, off paper I had given up on - and these are made only of them.",
-      "note": "One wash, left alone. The tidemark is where it stopped moving, and it is the only part of the sheet the artist did not decide.",
-      "dimensionsCm": {
-        "width": 42,
-        "height": 56
-      },
-      "pixels": {
-        "width": 2700,
-        "height": 3600
-      },
-      "aspectRatio": 0.75,
-      "megapixels": 9.72,
-      "palette": [
-        {
-          "hex": "#e8dfcb",
-          "weight": 0.5899,
-          "hue": 86.56,
-          "chroma": 0.0285,
-          "lightness": 0.905
-        },
-        {
-          "hex": "#8a6748",
-          "weight": 0.11415,
-          "hue": 63.17,
-          "chroma": 0.0633,
-          "lightness": 0.5425
-        },
-        {
-          "hex": "#a4825f",
-          "weight": 0.114,
-          "hue": 66.55,
-          "chroma": 0.0639,
-          "lightness": 0.6296
-        },
-        {
-          "hex": "#c9b492",
-          "weight": 0.08665,
-          "hue": 80.16,
-          "chroma": 0.0517,
-          "lightness": 0.7786
-        },
-        {
-          "hex": "#654b34",
-          "weight": 0.0581,
-          "hue": 61.24,
-          "chroma": 0.0504,
-          "lightness": 0.4341
-        },
-        {
-          "hex": "#38291c",
-          "weight": 0.0372,
-          "hue": 59.18,
-          "chroma": 0.0318,
-          "lightness": 0.2946
-        }
-      ],
-      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAUCBAYD/8QAIRAAAgICAgEFAAAAAAAAAAAAAQIAAwQRBSFBEhMiUWH/xAAXAQEBAQEAAAAAAAAAAAAAAAAAAQID/8QAGBEBAAMBAAAAAAAAAAAAAAAAAAERIRL/2gAMAwEAAhEDEQA/ANQBKObyK4toQjct3XLShZvET3Cvkr12dEeZybM6Muu6sOOtwhThV1VhR3CNXCrmXyC6+13X5i6oXNkr6AwH5NSUUqQQDI11VqPigElHWIU5DLWAynYhO2h9QipS4f/Z",
-      "images": {
-        "base": "assets/artwork/bloom-2/",
-        "formats": {
-          "avif": [
-            {
-              "width": 320,
-              "file": "bloom-2/bloom-2-320.avif",
-              "bytes": 6060
-            },
-            {
-              "width": 640,
-              "file": "bloom-2/bloom-2-640.avif",
-              "bytes": 11063
-            },
-            {
-              "width": 960,
-              "file": "bloom-2/bloom-2-960.avif",
-              "bytes": 15997
-            },
-            {
-              "width": 1280,
-              "file": "bloom-2/bloom-2-1280.avif",
-              "bytes": 20980
-            },
-            {
-              "width": 1920,
-              "file": "bloom-2/bloom-2-1920.avif",
-              "bytes": 31834
-            },
-            {
-              "width": 2560,
-              "file": "bloom-2/bloom-2-2560.avif",
-              "bytes": 42517
-            }
-          ],
-          "webp": [
-            {
-              "width": 320,
-              "file": "bloom-2/bloom-2-320.webp",
-              "bytes": 6382
-            },
-            {
-              "width": 640,
-              "file": "bloom-2/bloom-2-640.webp",
-              "bytes": 14468
-            },
-            {
-              "width": 960,
-              "file": "bloom-2/bloom-2-960.webp",
-              "bytes": 24218
-            },
-            {
-              "width": 1280,
-              "file": "bloom-2/bloom-2-1280.webp",
-              "bytes": 35498
-            },
-            {
-              "width": 1920,
-              "file": "bloom-2/bloom-2-1920.webp",
-              "bytes": 62620
-            },
-            {
-              "width": 2560,
-              "file": "bloom-2/bloom-2-2560.webp",
-              "bytes": 91020
-            }
-          ],
-          "jpeg": [
-            {
-              "width": 320,
-              "file": "bloom-2/bloom-2-320.jpg",
-              "bytes": 13416
-            },
-            {
-              "width": 640,
-              "file": "bloom-2/bloom-2-640.jpg",
-              "bytes": 35590
-            },
-            {
-              "width": 960,
-              "file": "bloom-2/bloom-2-960.jpg",
-              "bytes": 61576
-            },
-            {
-              "width": 1280,
-              "file": "bloom-2/bloom-2-1280.jpg",
-              "bytes": 90031
-            },
-            {
-              "width": 1920,
-              "file": "bloom-2/bloom-2-1920.jpg",
-              "bytes": 155831
-            },
-            {
-              "width": 2560,
-              "file": "bloom-2/bloom-2-2560.jpg",
-              "bytes": 235568
-            }
-          ]
-        },
-        "full": "assets/artwork/bloom-2/bloom-2-full.jpg",
-        "master": null
-      },
-      "original": {
-        "available": true,
-        "minor": 420000,
-        "acquiredYear": null
-      },
-      "edition": {
-        "size": 40,
-        "sold": 0
-      },
-      "rooms": [
-        "bloom"
-      ]
-    },
-    {
-      "slug": "bloom-3",
-      "title": "Bloom no. 3",
-      "seriesId": "bloom",
-      "seriesName": "Bloom",
-      "year": 2024,
-      "medium": "Generative pigment on wet-formed cotton rag",
-      "statement": "A wash is a record of its own drying: the water stops, the pigment does not, and the line left behind is one no hand drew. I have been collecting those lines for years - off a wall after the rain, off the underside of a bowl, off paper I had given up on - and these are made only of them.",
-      "note": null,
-      "dimensionsCm": {
-        "width": 42,
-        "height": 56
-      },
-      "pixels": {
-        "width": 2700,
-        "height": 3600
-      },
-      "aspectRatio": 0.75,
-      "megapixels": 9.72,
-      "palette": [
-        {
-          "hex": "#dbdac4",
-          "weight": 0.4336,
-          "hue": 103.43,
-          "chroma": 0.0296,
-          "lightness": 0.8827
-        },
-        {
-          "hex": "#bdcbb0",
-          "weight": 0.3457,
-          "hue": 129.98,
-          "chroma": 0.0393,
-          "lightness": 0.8229
-        },
-        {
-          "hex": "#738764",
-          "weight": 0.07075,
-          "hue": 131.84,
-          "chroma": 0.0559,
-          "lightness": 0.5977
-        },
-        {
-          "hex": "#576747",
-          "weight": 0.0625,
-          "hue": 129.78,
-          "chroma": 0.053,
-          "lightness": 0.4921
-        },
-        {
-          "hex": "#8ba78b",
-          "weight": 0.0534,
-          "hue": 145.29,
-          "chroma": 0.0509,
-          "lightness": 0.7002
-        },
-        {
-          "hex": "#293d2e",
-          "weight": 0.03405,
-          "hue": 150.82,
-          "chroma": 0.0371,
-          "lightness": 0.3386
-        }
-      ],
-      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIEBQP/xAAfEAABBAIDAQEAAAAAAAAAAAABAAIDEQQxEhMhQTL/xAAWAQEBAQAAAAAAAAAAAAAAAAACAQP/xAAWEQEBAQAAAAAAAAAAAAAAAAAAARH/2gAMAwEAAhEDEQA/AN0ODHaUuf1ZbOrmA4FUyeR39WLDE+XMNA7Wei3MaJ0cDWk3QQusQLYwDsIUNBNMTk9RaeJG1XjwMibbdn6kIHG69Xdv5CoyGtCUoUJ//9k=",
-      "images": {
-        "base": "assets/artwork/bloom-3/",
-        "formats": {
-          "avif": [
-            {
-              "width": 320,
-              "file": "bloom-3/bloom-3-320.avif",
-              "bytes": 5897
-            },
-            {
-              "width": 640,
-              "file": "bloom-3/bloom-3-640.avif",
-              "bytes": 10888
-            },
-            {
-              "width": 960,
-              "file": "bloom-3/bloom-3-960.avif",
-              "bytes": 15753
-            },
-            {
-              "width": 1280,
-              "file": "bloom-3/bloom-3-1280.avif",
-              "bytes": 20847
-            },
-            {
-              "width": 1920,
-              "file": "bloom-3/bloom-3-1920.avif",
-              "bytes": 31041
-            },
-            {
-              "width": 2560,
-              "file": "bloom-3/bloom-3-2560.avif",
-              "bytes": 41747
-            }
-          ],
-          "webp": [
-            {
-              "width": 320,
-              "file": "bloom-3/bloom-3-320.webp",
-              "bytes": 6218
-            },
-            {
-              "width": 640,
-              "file": "bloom-3/bloom-3-640.webp",
-              "bytes": 13956
-            },
-            {
-              "width": 960,
-              "file": "bloom-3/bloom-3-960.webp",
-              "bytes": 23082
-            },
-            {
-              "width": 1280,
-              "file": "bloom-3/bloom-3-1280.webp",
-              "bytes": 33766
-            },
-            {
-              "width": 1920,
-              "file": "bloom-3/bloom-3-1920.webp",
-              "bytes": 58528
-            },
-            {
-              "width": 2560,
-              "file": "bloom-3/bloom-3-2560.webp",
-              "bytes": 85264
-            }
-          ],
-          "jpeg": [
-            {
-              "width": 320,
-              "file": "bloom-3/bloom-3-320.jpg",
-              "bytes": 13037
-            },
-            {
-              "width": 640,
-              "file": "bloom-3/bloom-3-640.jpg",
-              "bytes": 34139
-            },
-            {
-              "width": 960,
-              "file": "bloom-3/bloom-3-960.jpg",
-              "bytes": 59039
-            },
-            {
-              "width": 1280,
-              "file": "bloom-3/bloom-3-1280.jpg",
-              "bytes": 86602
-            },
-            {
-              "width": 1920,
-              "file": "bloom-3/bloom-3-1920.jpg",
-              "bytes": 148786
-            },
-            {
-              "width": 2560,
-              "file": "bloom-3/bloom-3-2560.jpg",
-              "bytes": 225738
-            }
-          ]
-        },
-        "full": "assets/artwork/bloom-3/bloom-3-full.jpg",
-        "master": null
-      },
-      "original": {
-        "available": true,
-        "minor": 420000,
-        "acquiredYear": null
-      },
-      "edition": {
-        "size": 40,
-        "sold": 0
-      },
-      "rooms": [
-        "bloom"
-      ]
-    },
-    {
-      "slug": "bloom-4",
-      "title": "Bloom no. 4",
-      "seriesId": "bloom",
-      "seriesName": "Bloom",
-      "year": 2024,
-      "medium": "Generative pigment on wet-formed cotton rag",
-      "statement": "A wash is a record of its own drying: the water stops, the pigment does not, and the line left behind is one no hand drew. I have been collecting those lines for years - off a wall after the rain, off the underside of a bowl, off paper I had given up on - and these are made only of them.",
-      "note": null,
-      "dimensionsCm": {
-        "width": 42,
-        "height": 56
-      },
-      "pixels": {
-        "width": 2700,
-        "height": 3600
-      },
-      "aspectRatio": 0.75,
-      "megapixels": 9.72,
-      "palette": [
-        {
-          "hex": "#efeae3",
-          "weight": 0.4949,
-          "hue": 77.09,
-          "chroma": 0.0112,
-          "lightness": 0.9391
-        },
-        {
-          "hex": "#e2dcda",
-          "weight": 0.21505,
-          "hue": 40.57,
-          "chroma": 0.0069,
-          "lightness": 0.8984
-        },
-        {
-          "hex": "#c5bbc2",
-          "weight": 0.10605,
-          "hue": 335.75,
-          "chroma": 0.0146,
-          "lightness": 0.8037
-        },
-        {
-          "hex": "#ac9dab",
-          "weight": 0.09285,
-          "hue": 327.03,
-          "chroma": 0.0262,
-          "lightness": 0.7141
-        },
-        {
-          "hex": "#826e7f",
-          "weight": 0.05775,
-          "hue": 331.91,
-          "chroma": 0.0348,
-          "lightness": 0.5635
-        },
-        {
-          "hex": "#47394a",
-          "weight": 0.0334,
-          "hue": 321.12,
-          "chroma": 0.0355,
-          "lightness": 0.3656
-        }
-      ],
-      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAIDBQQG/8QAIBAAAgIBBAMBAAAAAAAAAAAAAAECAxEEBRIhMUFRIv/EABUBAQEAAAAAAAAAAAAAAAAAAAEA/8QAFREBAQAAAAAAAAAAAAAAAAAAABH/2gAMAwEAAhEDEQA/APULtEdRdKmKai3l4JWblXCX4WTsqshfWpdMCTrCb9gXwvgEmJdpFOXhottlipsdHbx7ZouKx4QldUFZyUVy+lSuAoAH/9k=",
-      "images": {
-        "base": "assets/artwork/bloom-4/",
-        "formats": {
-          "avif": [
-            {
-              "width": 320,
-              "file": "bloom-4/bloom-4-320.avif",
-              "bytes": 4889
-            },
-            {
-              "width": 640,
-              "file": "bloom-4/bloom-4-640.avif",
-              "bytes": 8754
-            },
-            {
-              "width": 960,
-              "file": "bloom-4/bloom-4-960.avif",
-              "bytes": 12282
-            },
-            {
-              "width": 1280,
-              "file": "bloom-4/bloom-4-1280.avif",
-              "bytes": 16380
-            },
-            {
-              "width": 1920,
-              "file": "bloom-4/bloom-4-1920.avif",
-              "bytes": 24422
-            },
-            {
-              "width": 2560,
-              "file": "bloom-4/bloom-4-2560.avif",
-              "bytes": 32506
-            }
-          ],
-          "webp": [
-            {
-              "width": 320,
-              "file": "bloom-4/bloom-4-320.webp",
-              "bytes": 5312
-            },
-            {
-              "width": 640,
-              "file": "bloom-4/bloom-4-640.webp",
-              "bytes": 11740
-            },
-            {
-              "width": 960,
-              "file": "bloom-4/bloom-4-960.webp",
-              "bytes": 19714
-            },
-            {
-              "width": 1280,
-              "file": "bloom-4/bloom-4-1280.webp",
-              "bytes": 29326
-            },
-            {
-              "width": 1920,
-              "file": "bloom-4/bloom-4-1920.webp",
-              "bytes": 50600
-            },
-            {
-              "width": 2560,
-              "file": "bloom-4/bloom-4-2560.webp",
-              "bytes": 76966
-            }
-          ],
-          "jpeg": [
-            {
-              "width": 320,
-              "file": "bloom-4/bloom-4-320.jpg",
-              "bytes": 10944
-            },
-            {
-              "width": 640,
-              "file": "bloom-4/bloom-4-640.jpg",
-              "bytes": 28632
-            },
-            {
-              "width": 960,
-              "file": "bloom-4/bloom-4-960.jpg",
-              "bytes": 49135
-            },
-            {
-              "width": 1280,
-              "file": "bloom-4/bloom-4-1280.jpg",
-              "bytes": 72061
-            },
-            {
-              "width": 1920,
-              "file": "bloom-4/bloom-4-1920.jpg",
-              "bytes": 125113
-            },
-            {
-              "width": 2560,
-              "file": "bloom-4/bloom-4-2560.jpg",
-              "bytes": 189732
-            }
-          ]
-        },
-        "full": "assets/artwork/bloom-4/bloom-4-full.jpg",
-        "master": null
-      },
-      "original": {
-        "available": true,
-        "minor": 420000,
-        "acquiredYear": null
-      },
-      "edition": {
-        "size": 40,
-        "sold": 0
-      },
-      "rooms": [
-        "bloom"
-      ]
-    },
-    {
-      "slug": "drift-1",
-      "title": "Drift no. 1",
-      "seriesId": "drift",
-      "seriesName": "Drift",
-      "year": 2023,
-      "medium": "Generative pigment and ink wash, archival cotton rag",
-      "statement": "A river remembers its own weather. These are the long marks water makes when it is carrying something - silt, monsoon light, the whole afternoon - and the quieter places where the current lets go and nothing is carried at all.",
-      "note": null,
-      "dimensionsCm": {
-        "width": 150,
-        "height": 200
-      },
-      "pixels": {
-        "width": 2700,
-        "height": 3600
-      },
-      "aspectRatio": 0.75,
-      "megapixels": 9.72,
-      "palette": [
-        {
-          "hex": "#0f1d2f",
-          "weight": 0.4796,
-          "hue": 255.9,
-          "chroma": 0.041,
-          "lightness": 0.2274
-        },
-        {
-          "hex": "#162c40",
-          "weight": 0.20885,
-          "hue": 248.07,
-          "chroma": 0.0466,
-          "lightness": 0.2862
-        },
-        {
-          "hex": "#2e4252",
-          "weight": 0.13635,
-          "hue": 243.29,
-          "chroma": 0.0375,
-          "lightness": 0.3675
-        },
-        {
-          "hex": "#4e5a63",
-          "weight": 0.09505,
-          "hue": 239.37,
-          "chroma": 0.0209,
-          "lightness": 0.46
-        },
-        {
-          "hex": "#6f7779",
-          "weight": 0.05665,
-          "hue": 217.23,
-          "chroma": 0.01,
-          "lightness": 0.5638
-        },
-        {
-          "hex": "#949c99",
-          "weight": 0.0235,
-          "hue": 166.24,
-          "chroma": 0.0104,
-          "lightness": 0.686
-        }
-      ],
-      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAQBAwIFBv/EAB4QAAIDAAMAAwAAAAAAAAAAAAABAgMRBBIhEzFB/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQMA/8QAFhEBAQEAAAAAAAAAAAAAAAAAAAER/9oADAMBAAIRAxEAPwDlCUmW1U9xiPGSaKp6WUs8wC6ynrNoDBHHnGL9HPli3qeGsh9mevUFmmXDdlkXN/oCjb0BD//Z",
-      "images": {
-        "base": "assets/artwork/drift-1/",
-        "formats": {
-          "avif": [
-            {
-              "width": 320,
-              "file": "drift-1/drift-1-320.avif",
-              "bytes": 12314
-            },
-            {
-              "width": 640,
-              "file": "drift-1/drift-1-640.avif",
-              "bytes": 30634
-            },
-            {
-              "width": 960,
-              "file": "drift-1/drift-1-960.avif",
-              "bytes": 54627
-            },
-            {
-              "width": 1280,
-              "file": "drift-1/drift-1-1280.avif",
-              "bytes": 80074
-            },
-            {
-              "width": 1920,
-              "file": "drift-1/drift-1-1920.avif",
-              "bytes": 131130
-            },
-            {
-              "width": 2560,
-              "file": "drift-1/drift-1-2560.avif",
-              "bytes": 182903
-            }
-          ],
-          "webp": [
-            {
-              "width": 320,
-              "file": "drift-1/drift-1-320.webp",
-              "bytes": 12388
-            },
-            {
-              "width": 640,
-              "file": "drift-1/drift-1-640.webp",
-              "bytes": 34028
-            },
-            {
-              "width": 960,
-              "file": "drift-1/drift-1-960.webp",
-              "bytes": 64850
-            },
-            {
-              "width": 1280,
-              "file": "drift-1/drift-1-1280.webp",
-              "bytes": 97836
-            },
-            {
-              "width": 1920,
-              "file": "drift-1/drift-1-1920.webp",
-              "bytes": 178994
-            },
-            {
-              "width": 2560,
-              "file": "drift-1/drift-1-2560.webp",
-              "bytes": 269456
-            }
-          ],
-          "jpeg": [
-            {
-              "width": 320,
-              "file": "drift-1/drift-1-320.jpg",
-              "bytes": 21000
-            },
-            {
-              "width": 640,
-              "file": "drift-1/drift-1-640.jpg",
-              "bytes": 64413
-            },
-            {
-              "width": 960,
-              "file": "drift-1/drift-1-960.jpg",
-              "bytes": 130404
-            },
-            {
-              "width": 1280,
-              "file": "drift-1/drift-1-1280.jpg",
-              "bytes": 211615
-            },
-            {
-              "width": 1920,
-              "file": "drift-1/drift-1-1920.jpg",
-              "bytes": 404196
-            },
-            {
-              "width": 2560,
-              "file": "drift-1/drift-1-2560.jpg",
-              "bytes": 631978
-            }
-          ]
-        },
-        "full": "assets/artwork/drift-1/drift-1-full.jpg",
-        "master": null
-      },
-      "original": {
-        "available": true,
-        "minor": 1450000,
-        "acquiredYear": null
-      },
-      "edition": {
-        "size": 12,
-        "sold": 0
-      },
-      "rooms": [
-        "drift"
-      ]
-    },
-    {
-      "slug": "drift-2",
-      "title": "Drift no. 2",
-      "seriesId": "drift",
-      "seriesName": "Drift",
-      "year": 2025,
-      "medium": "Generative pigment and ink wash, archival cotton rag",
-      "statement": "A river remembers its own weather. These are the long marks water makes when it is carrying something - silt, monsoon light, the whole afternoon - and the quieter places where the current lets go and nothing is carried at all.",
-      "note": "Made standing, at the dark end of the studio, over the 2021 monsoon. The lower third was repainted eleven times; what is there now is the eleventh, over the ghost of the other ten.",
-      "dimensionsCm": {
-        "width": 150,
-        "height": 200
-      },
-      "pixels": {
-        "width": 2700,
-        "height": 3600
-      },
-      "aspectRatio": 0.75,
-      "megapixels": 9.72,
-      "palette": [
-        {
-          "hex": "#201811",
-          "weight": 0.43625,
-          "hue": 65.11,
-          "chroma": 0.0178,
-          "lightness": 0.2175
-        },
-        {
-          "hex": "#2c2115",
-          "weight": 0.24365,
-          "hue": 70.46,
-          "chroma": 0.0267,
-          "lightness": 0.258
-        },
-        {
-          "hex": "#3c2f1e",
-          "weight": 0.15295,
-          "hue": 75.47,
-          "chroma": 0.0344,
-          "lightness": 0.3155
-        },
-        {
-          "hex": "#51432c",
-          "weight": 0.0898,
-          "hue": 80.89,
-          "chroma": 0.0403,
-          "lightness": 0.392
-        },
-        {
-          "hex": "#6f6044",
-          "weight": 0.05615,
-          "hue": 83.93,
-          "chroma": 0.0462,
-          "lightness": 0.4961
-        },
-        {
-          "hex": "#978869",
-          "weight": 0.0212,
-          "hue": 86.38,
-          "chroma": 0.0481,
-          "lightness": 0.6324
-        }
-      ],
-      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAEDAgQG/8QAHRAAAgIDAAMAAAAAAAAAAAAAAAECEQMSITFBYf/EABYBAQEBAAAAAAAAAAAAAAAAAAECAP/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/APKMEVWN14MNU6JUVAaUWAM64dil7HLB8RDE3uul5Ser6SUnx1QDAxf/2Q==",
-      "images": {
-        "base": "assets/artwork/drift-2/",
-        "formats": {
-          "avif": [
-            {
-              "width": 320,
-              "file": "drift-2/drift-2-320.avif",
-              "bytes": 7740
-            },
-            {
-              "width": 640,
-              "file": "drift-2/drift-2-640.avif",
-              "bytes": 19313
-            },
-            {
-              "width": 960,
-              "file": "drift-2/drift-2-960.avif",
-              "bytes": 37798
-            },
-            {
-              "width": 1280,
-              "file": "drift-2/drift-2-1280.avif",
-              "bytes": 59153
-            },
-            {
-              "width": 1920,
-              "file": "drift-2/drift-2-1920.avif",
-              "bytes": 103844
-            },
-            {
-              "width": 2560,
-              "file": "drift-2/drift-2-2560.avif",
-              "bytes": 148582
-            }
-          ],
-          "webp": [
-            {
-              "width": 320,
-              "file": "drift-2/drift-2-320.webp",
-              "bytes": 8954
-            },
-            {
-              "width": 640,
-              "file": "drift-2/drift-2-640.webp",
-              "bytes": 24680
-            },
-            {
-              "width": 960,
-              "file": "drift-2/drift-2-960.webp",
-              "bytes": 49744
-            },
-            {
-              "width": 1280,
-              "file": "drift-2/drift-2-1280.webp",
-              "bytes": 81358
-            },
-            {
-              "width": 1920,
-              "file": "drift-2/drift-2-1920.webp",
-              "bytes": 156140
-            },
-            {
-              "width": 2560,
-              "file": "drift-2/drift-2-2560.webp",
-              "bytes": 243182
-            }
-          ],
-          "jpeg": [
-            {
-              "width": 320,
-              "file": "drift-2/drift-2-320.jpg",
-              "bytes": 16142
-            },
-            {
-              "width": 640,
-              "file": "drift-2/drift-2-640.jpg",
-              "bytes": 51417
-            },
-            {
-              "width": 960,
-              "file": "drift-2/drift-2-960.jpg",
-              "bytes": 112057
-            },
-            {
-              "width": 1280,
-              "file": "drift-2/drift-2-1280.jpg",
-              "bytes": 189527
-            },
-            {
-              "width": 1920,
-              "file": "drift-2/drift-2-1920.jpg",
-              "bytes": 365672
-            },
-            {
-              "width": 2560,
-              "file": "drift-2/drift-2-2560.jpg",
-              "bytes": 568207
-            }
-          ]
-        },
-        "full": "assets/artwork/drift-2/drift-2-full.jpg",
-        "master": null
-      },
-      "original": {
-        "available": true,
-        "minor": 1450000,
-        "acquiredYear": null
-      },
-      "edition": {
-        "size": 12,
-        "sold": 0
-      },
-      "rooms": [
-        "drift"
-      ]
-    },
-    {
-      "slug": "drift-3",
-      "title": "Drift no. 3",
-      "seriesId": "drift",
-      "seriesName": "Drift",
-      "year": 2020,
-      "medium": "Generative pigment and ink wash, archival cotton rag",
-      "statement": "A river remembers its own weather. These are the long marks water makes when it is carrying something - silt, monsoon light, the whole afternoon - and the quieter places where the current lets go and nothing is carried at all.",
-      "note": null,
-      "dimensionsCm": {
-        "width": 150,
-        "height": 200
-      },
-      "pixels": {
-        "width": 2700,
-        "height": 3600
-      },
-      "aspectRatio": 0.75,
-      "megapixels": 9.72,
-      "palette": [
-        {
-          "hex": "#101e16",
-          "weight": 0.32315,
-          "hue": 156.31,
-          "chroma": 0.0255,
-          "lightness": 0.2197
-        },
-        {
-          "hex": "#12251a",
-          "weight": 0.3026,
-          "hue": 156.14,
-          "chroma": 0.0335,
-          "lightness": 0.2444
-        },
-        {
-          "hex": "#172e20",
-          "weight": 0.2005,
-          "hue": 155.33,
-          "chroma": 0.0399,
-          "lightness": 0.2786
-        },
-        {
-          "hex": "#243e2c",
-          "weight": 0.0992,
-          "hue": 153.51,
-          "chroma": 0.045,
-          "lightness": 0.3373
-        },
-        {
-          "hex": "#3f5843",
-          "weight": 0.0535,
-          "hue": 148.11,
-          "chroma": 0.0462,
-          "lightness": 0.4341
-        },
-        {
-          "hex": "#6b866f",
-          "weight": 0.02105,
-          "hue": 148.56,
-          "chroma": 0.0457,
-          "lightness": 0.5914
-        }
-      ],
-      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAECAwQG/8QAHRAAAgICAwEAAAAAAAAAAAAAAAECEQMhBBIxUf/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oADAMBAAIRAxEAPwDyhKCJSIwaBosVqwEqlG+GH1aKRR1cdLqwIio16DPLqboEH//Z",
-      "images": {
-        "base": "assets/artwork/drift-3/",
-        "formats": {
-          "avif": [
-            {
-              "width": 320,
-              "file": "drift-3/drift-3-320.avif",
-              "bytes": 4933
-            },
-            {
-              "width": 640,
-              "file": "drift-3/drift-3-640.avif",
-              "bytes": 12243
-            },
-            {
-              "width": 960,
-              "file": "drift-3/drift-3-960.avif",
-              "bytes": 24303
-            },
-            {
-              "width": 1280,
-              "file": "drift-3/drift-3-1280.avif",
-              "bytes": 40018
-            },
-            {
-              "width": 1920,
-              "file": "drift-3/drift-3-1920.avif",
-              "bytes": 75934
-            },
-            {
-              "width": 2560,
-              "file": "drift-3/drift-3-2560.avif",
-              "bytes": 114539
-            }
-          ],
-          "webp": [
-            {
-              "width": 320,
-              "file": "drift-3/drift-3-320.webp",
-              "bytes": 5258
-            },
-            {
-              "width": 640,
-              "file": "drift-3/drift-3-640.webp",
-              "bytes": 14754
-            },
-            {
-              "width": 960,
-              "file": "drift-3/drift-3-960.webp",
-              "bytes": 30674
-            },
-            {
-              "width": 1280,
-              "file": "drift-3/drift-3-1280.webp",
-              "bytes": 53632
-            },
-            {
-              "width": 1920,
-              "file": "drift-3/drift-3-1920.webp",
-              "bytes": 109482
-            },
-            {
-              "width": 2560,
-              "file": "drift-3/drift-3-2560.webp",
-              "bytes": 177472
-            }
-          ],
-          "jpeg": [
-            {
-              "width": 320,
-              "file": "drift-3/drift-3-320.jpg",
-              "bytes": 11545
-            },
-            {
-              "width": 640,
-              "file": "drift-3/drift-3-640.jpg",
-              "bytes": 38021
-            },
-            {
-              "width": 960,
-              "file": "drift-3/drift-3-960.jpg",
-              "bytes": 88603
-            },
-            {
-              "width": 1280,
-              "file": "drift-3/drift-3-1280.jpg",
-              "bytes": 156666
-            },
-            {
-              "width": 1920,
-              "file": "drift-3/drift-3-1920.jpg",
-              "bytes": 314578
-            },
-            {
-              "width": 2560,
-              "file": "drift-3/drift-3-2560.jpg",
-              "bytes": 500102
-            }
-          ]
-        },
-        "full": "assets/artwork/drift-3/drift-3-full.jpg",
-        "master": null
-      },
-      "original": {
-        "available": true,
-        "minor": 1450000,
-        "acquiredYear": null
-      },
-      "edition": {
-        "size": 12,
-        "sold": 0
-      },
-      "rooms": [
-        "drift"
-      ]
-    },
-    {
-      "slug": "drift-4",
-      "title": "Drift no. 4",
-      "seriesId": "drift",
-      "seriesName": "Drift",
-      "year": 2023,
-      "medium": "Generative pigment and ink wash, archival cotton rag",
-      "statement": "A river remembers its own weather. These are the long marks water makes when it is carrying something - silt, monsoon light, the whole afternoon - and the quieter places where the current lets go and nothing is carried at all.",
-      "note": null,
-      "dimensionsCm": {
-        "width": 150,
-        "height": 200
-      },
-      "pixels": {
-        "width": 2700,
-        "height": 3600
-      },
-      "aspectRatio": 0.75,
-      "megapixels": 9.72,
-      "palette": [
-        {
-          "hex": "#eee8d8",
-          "weight": 0.5193,
-          "hue": 88.65,
-          "chroma": 0.0218,
-          "lightness": 0.9304
-        },
-        {
-          "hex": "#e6ddc7",
-          "weight": 0.30115,
-          "hue": 87.76,
-          "chroma": 0.0311,
-          "lightness": 0.8981
-        },
-        {
-          "hex": "#d7c7a5",
-          "weight": 0.0799,
-          "hue": 85.07,
-          "chroma": 0.0483,
-          "lightness": 0.8338
-        },
-        {
-          "hex": "#bba37b",
-          "weight": 0.04575,
-          "hue": 79.61,
-          "chroma": 0.0611,
-          "lightness": 0.7261
-        },
-        {
-          "hex": "#95764f",
-          "weight": 0.03695,
-          "hue": 71.89,
-          "chroma": 0.0668,
-          "lightness": 0.5875
-        },
-        {
-          "hex": "#5d432a",
-          "weight": 0.01695,
-          "hue": 64.06,
-          "chroma": 0.0529,
-          "lightness": 0.4054
-        }
-      ],
-      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAQBAgMG/8QAHRAAAgIDAQEBAAAAAAAAAAAAAAECEQMSMSEyYf/EABcBAAMBAAAAAAAAAAAAAAAAAAABAgP/xAAWEQEBAQAAAAAAAAAAAAAAAAAAEUH/2gAMAwEAAhEDEQA/AOpSLURaj1hvGuozUNQKvPBPqAAwz7y54KrFNy9m3+D0/kjElVk6ZdYJgNWA4K//2Q==",
-      "images": {
-        "base": "assets/artwork/drift-4/",
-        "formats": {
-          "avif": [
-            {
-              "width": 320,
-              "file": "drift-4/drift-4-320.avif",
-              "bytes": 8012
-            },
-            {
-              "width": 640,
-              "file": "drift-4/drift-4-640.avif",
-              "bytes": 22263
-            },
-            {
-              "width": 960,
-              "file": "drift-4/drift-4-960.avif",
-              "bytes": 47860
-            },
-            {
-              "width": 1280,
-              "file": "drift-4/drift-4-1280.avif",
-              "bytes": 81999
-            },
-            {
-              "width": 1920,
-              "file": "drift-4/drift-4-1920.avif",
-              "bytes": 149567
-            },
-            {
-              "width": 2560,
-              "file": "drift-4/drift-4-2560.avif",
-              "bytes": 213027
-            }
-          ],
-          "webp": [
-            {
-              "width": 320,
-              "file": "drift-4/drift-4-320.webp",
-              "bytes": 9412
-            },
-            {
-              "width": 640,
-              "file": "drift-4/drift-4-640.webp",
-              "bytes": 28550
-            },
-            {
-              "width": 960,
-              "file": "drift-4/drift-4-960.webp",
-              "bytes": 62678
-            },
-            {
-              "width": 1280,
-              "file": "drift-4/drift-4-1280.webp",
-              "bytes": 106354
-            },
-            {
-              "width": 1920,
-              "file": "drift-4/drift-4-1920.webp",
-              "bytes": 202868
-            },
-            {
-              "width": 2560,
-              "file": "drift-4/drift-4-2560.webp",
-              "bytes": 322050
-            }
-          ],
-          "jpeg": [
-            {
-              "width": 320,
-              "file": "drift-4/drift-4-320.jpg",
-              "bytes": 17049
-            },
-            {
-              "width": 640,
-              "file": "drift-4/drift-4-640.jpg",
-              "bytes": 59829
-            },
-            {
-              "width": 960,
-              "file": "drift-4/drift-4-960.jpg",
-              "bytes": 139094
-            },
-            {
-              "width": 1280,
-              "file": "drift-4/drift-4-1280.jpg",
-              "bytes": 236202
-            },
-            {
-              "width": 1920,
-              "file": "drift-4/drift-4-1920.jpg",
-              "bytes": 465146
-            },
-            {
-              "width": 2560,
-              "file": "drift-4/drift-4-2560.jpg",
-              "bytes": 729044
-            }
-          ]
-        },
-        "full": "assets/artwork/drift-4/drift-4-full.jpg",
-        "master": null
-      },
-      "original": {
-        "available": true,
-        "minor": 1450000,
-        "acquiredYear": null
-      },
-      "edition": {
-        "size": 12,
-        "sold": 0
-      },
-      "rooms": [
-        "drift"
-      ]
-    },
-    {
-      "slug": "jali-1",
-      "title": "Jali no. 1",
-      "seriesId": "jali",
-      "seriesName": "Jali",
+      "slug": "anime-art-1",
+      "title": "Boruto — Jougan",
+      "seriesId": "anime-art",
+      "seriesName": "Anime & Character Art",
       "year": 2021,
-      "medium": "Generative pigment and ground marble dust on archival cotton rag",
-      "statement": "A wall cut until it is more absence than stone, and the light that survives the crossing. I am painting the second pattern rather than the first: not the screen but the shape it lays down on the floor an hour later, slack, out of true, already leaving.",
-      "note": null,
+      "medium": "Pen and ink on paper",
+      "statement": "Detailed character studies drawn from anime and manga — rendered with the same rigour as any other subject. The source material is popular; the draughtsmanship is not.",
+      "note": "Boruto: Naruto Next Generations. The Jougan eye, rendered in fine detail.",
       "dimensionsCm": {
-        "width": 68,
-        "height": 90
+        "width": 80,
+        "height": 60
       },
       "pixels": {
-        "width": 2700,
-        "height": 3600
+        "width": 640,
+        "height": 480
       },
-      "aspectRatio": 0.75,
-      "megapixels": 9.72,
+      "aspectRatio": 1.3333,
+      "megapixels": 0.31,
       "palette": [
         {
-          "hex": "#220f0c",
-          "weight": 0.51155,
-          "hue": 28.09,
-          "chroma": 0.0338,
-          "lightness": 0.1959
+          "hex": "#949ca4",
+          "weight": 0.17,
+          "hue": 210,
+          "chroma": 0.063,
+          "lightness": 0.612
         },
         {
-          "hex": "#401f0d",
-          "weight": 0.1358,
-          "hue": 47.05,
-          "chroma": 0.0583,
-          "lightness": 0.2794
+          "hex": "#acabb6",
+          "weight": 0.17,
+          "hue": 245,
+          "chroma": 0.043,
+          "lightness": 0.692
         },
         {
-          "hex": "#985624",
-          "weight": 0.12,
-          "hue": 54.14,
-          "chroma": 0.1077,
-          "lightness": 0.5208
+          "hex": "#a5a5ae",
+          "weight": 0.17,
+          "hue": 240,
+          "chroma": 0.035,
+          "lightness": 0.665
         },
         {
-          "hex": "#683614",
-          "weight": 0.11475,
-          "hue": 51.11,
-          "chroma": 0.0852,
-          "lightness": 0.3912
+          "hex": "#b4bbc3",
+          "weight": 0.17,
+          "hue": 212,
+          "chroma": 0.059,
+          "lightness": 0.735
         },
         {
-          "hex": "#c6903f",
-          "weight": 0.06055,
-          "hue": 74.76,
-          "chroma": 0.1168,
-          "lightness": 0.6915
+          "hex": "#043386",
+          "weight": 0.17,
+          "hue": 218,
+          "chroma": 0.51,
+          "lightness": 0.271
         },
         {
-          "hex": "#ead5a5",
-          "weight": 0.05735,
-          "hue": 87.25,
-          "chroma": 0.0665,
-          "lightness": 0.8794
+          "hex": "#133c4b",
+          "weight": 0.17,
+          "hue": 196,
+          "chroma": 0.22,
+          "lightness": 0.184
         }
       ],
-      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAUGAQT/xAAdEAACAwADAQEAAAAAAAAAAAABAgADEQUSIQQy/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQMC/8QAGhEAAwADAQAAAAAAAAAAAAAAAAECAxETEv/aAAwDAQACEQMRAD8AkpuTa17OBG9fHq1QIHsnVJFpnYmyEfni+uA1k+Qk+qNeBP8AInd/0BH/AMWMOrWrokwpIPhydtbMFBBOxySEUVjckteIVU4M2EkLLHLesYTHNsdo/9k=",
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAPABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAECA//EACAQAAIBBAIDAQAAAAAAAAAAAAECAwAEBRESIRMiQXH/xAAVAQEBAAAAAAAAAAAAAAAAAAAAAf/EABcRAQEBAQAAAAAAAAAAAAAAAAERACH/2gAMAwEAAhEDEQA/AK808bye0axqxA67OvmqXGQdFQQkAns8k+VTj2luJJ0nCeQ71xNbnxklwEElyoVQR6odn9olRuELuuNdry3MsoBbkR0NUq2UQsYTDzDbYtvWqVcZeb//2Q==",
       "images": {
-        "base": "assets/artwork/jali-1/",
+        "base": "assets/artwork/anime-art-1/",
         "formats": {
           "avif": [
             {
               "width": 320,
-              "file": "jali-1/jali-1-320.avif",
-              "bytes": 9215
+              "file": "anime-art-1/anime-art-1-320.avif",
+              "bytes": 11106
             },
             {
               "width": 640,
-              "file": "jali-1/jali-1-640.avif",
-              "bytes": 25543
+              "file": "anime-art-1/anime-art-1-640.avif",
+              "bytes": 33631
             },
             {
               "width": 960,
-              "file": "jali-1/jali-1-960.avif",
-              "bytes": 45245
-            },
-            {
-              "width": 1280,
-              "file": "jali-1/jali-1-1280.avif",
-              "bytes": 65658
-            },
-            {
-              "width": 1920,
-              "file": "jali-1/jali-1-1920.avif",
-              "bytes": 107663
-            },
-            {
-              "width": 2560,
-              "file": "jali-1/jali-1-2560.avif",
-              "bytes": 151409
+              "file": "anime-art-1/anime-art-1-960.avif",
+              "bytes": 50190
             }
           ],
           "webp": [
             {
               "width": 320,
-              "file": "jali-1/jali-1-320.webp",
-              "bytes": 10408
+              "file": "anime-art-1/anime-art-1-320.webp",
+              "bytes": 12860
             },
             {
               "width": 640,
-              "file": "jali-1/jali-1-640.webp",
-              "bytes": 29254
+              "file": "anime-art-1/anime-art-1-640.webp",
+              "bytes": 34696
             },
             {
               "width": 960,
-              "file": "jali-1/jali-1-960.webp",
-              "bytes": 54744
-            },
-            {
-              "width": 1280,
-              "file": "jali-1/jali-1-1280.webp",
-              "bytes": 82124
-            },
-            {
-              "width": 1920,
-              "file": "jali-1/jali-1-1920.webp",
-              "bytes": 147410
-            },
-            {
-              "width": 2560,
-              "file": "jali-1/jali-1-2560.webp",
-              "bytes": 225234
+              "file": "anime-art-1/anime-art-1-960.webp",
+              "bytes": 50258
             }
           ],
           "jpeg": [
             {
               "width": 320,
-              "file": "jali-1/jali-1-320.jpg",
-              "bytes": 19246
+              "file": "anime-art-1/anime-art-1-320.jpg",
+              "bytes": 19782
             },
             {
               "width": 640,
-              "file": "jali-1/jali-1-640.jpg",
-              "bytes": 60473
+              "file": "anime-art-1/anime-art-1-640.jpg",
+              "bytes": 49769
             },
             {
               "width": 960,
-              "file": "jali-1/jali-1-960.jpg",
-              "bytes": 119358
-            },
-            {
-              "width": 1280,
-              "file": "jali-1/jali-1-1280.jpg",
-              "bytes": 190090
-            },
-            {
-              "width": 1920,
-              "file": "jali-1/jali-1-1920.jpg",
-              "bytes": 356211
-            },
-            {
-              "width": 2560,
-              "file": "jali-1/jali-1-2560.jpg",
-              "bytes": 546487
+              "file": "anime-art-1/anime-art-1-960.jpg",
+              "bytes": 97307
             }
           ]
         },
-        "full": "assets/artwork/jali-1/jali-1-full.jpg",
+        "full": "assets/artwork/anime-art-1/anime-art-1-full.jpg",
         "master": null
       },
       "original": {
         "available": true,
-        "minor": 720000,
+        "minor": 380000,
         "acquiredYear": null
       },
       "edition": {
-        "size": 30,
+        "size": 25,
         "sold": 0
       },
       "rooms": [
-        "jali"
+        "anime-art"
       ]
     },
     {
-      "slug": "jali-2",
-      "title": "Jali no. 2",
-      "seriesId": "jali",
-      "seriesName": "Jali",
-      "year": 2020,
-      "medium": "Generative pigment and ground marble dust on archival cotton rag",
-      "statement": "A wall cut until it is more absence than stone, and the light that survives the crossing. I am painting the second pattern rather than the first: not the screen but the shape it lays down on the floor an hour later, slack, out of true, already leaving.",
-      "note": null,
+      "slug": "anime-art-2",
+      "title": "Sasuke — Eternal Mangekyou Sharingan",
+      "seriesId": "anime-art",
+      "seriesName": "Anime & Character Art",
+      "year": 2021,
+      "medium": "Pen and ink on paper",
+      "statement": "Detailed character studies drawn from anime and manga — rendered with the same rigour as any other subject. The source material is popular; the draughtsmanship is not.",
+      "note": "Sasuke Uchiha at his peak. Eternal Mangekyou Sharingan, Level 2.",
       "dimensionsCm": {
-        "width": 68,
-        "height": 90
+        "width": 80,
+        "height": 57
       },
       "pixels": {
-        "width": 2700,
-        "height": 3600
+        "width": 640,
+        "height": 458
       },
-      "aspectRatio": 0.75,
-      "megapixels": 9.72,
+      "aspectRatio": 1.3974,
+      "megapixels": 0.29,
       "palette": [
         {
-          "hex": "#13201f",
-          "weight": 0.4502,
-          "hue": 189.89,
-          "chroma": 0.0186,
+          "hex": "#0c0e0d",
+          "weight": 0.17,
+          "hue": 149,
+          "chroma": 0.008,
+          "lightness": 0.051
+        },
+        {
+          "hex": "#101211",
+          "weight": 0.17,
+          "hue": 149,
+          "chroma": 0.008,
+          "lightness": 0.067
+        },
+        {
+          "hex": "#111514",
+          "weight": 0.17,
+          "hue": 164,
+          "chroma": 0.016,
+          "lightness": 0.075
+        },
+        {
+          "hex": "#131716",
+          "weight": 0.17,
+          "hue": 164,
+          "chroma": 0.016,
+          "lightness": 0.082
+        },
+        {
+          "hex": "#121313",
+          "weight": 0.17,
+          "hue": 179,
+          "chroma": 0.004,
+          "lightness": 0.073
+        },
+        {
+          "hex": "#7c6a89",
+          "weight": 0.17,
+          "hue": 275,
+          "chroma": 0.122,
+          "lightness": 0.476
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAOABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEBf/EACEQAAICAgIBBQAAAAAAAAAAAAECABEDBBIxUSEyYZGx/8QAFQEBAQAAAAAAAAAAAAAAAAAAAgH/xAAWEQEBAQAAAAAAAAAAAAAAAAAAASH/2gAMAwEAAhEDEQA/AMZNRzhXKRYY9DuvMY+mVVeIdmYXXGpbhcrr4vFC/qI38xPAL17vX8isXEOTEyNTCjXUIMxduTGz8whF/9k=",
+      "images": {
+        "base": "assets/artwork/anime-art-2/",
+        "formats": {
+          "avif": [
+            {
+              "width": 320,
+              "file": "anime-art-2/anime-art-2-320.avif",
+              "bytes": 9211
+            },
+            {
+              "width": 640,
+              "file": "anime-art-2/anime-art-2-640.avif",
+              "bytes": 26934
+            },
+            {
+              "width": 960,
+              "file": "anime-art-2/anime-art-2-960.avif",
+              "bytes": 41240
+            }
+          ],
+          "webp": [
+            {
+              "width": 320,
+              "file": "anime-art-2/anime-art-2-320.webp",
+              "bytes": 10156
+            },
+            {
+              "width": 640,
+              "file": "anime-art-2/anime-art-2-640.webp",
+              "bytes": 28990
+            },
+            {
+              "width": 960,
+              "file": "anime-art-2/anime-art-2-960.webp",
+              "bytes": 41482
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 320,
+              "file": "anime-art-2/anime-art-2-320.jpg",
+              "bytes": 16116
+            },
+            {
+              "width": 640,
+              "file": "anime-art-2/anime-art-2-640.jpg",
+              "bytes": 41621
+            },
+            {
+              "width": 960,
+              "file": "anime-art-2/anime-art-2-960.jpg",
+              "bytes": 81709
+            }
+          ]
+        },
+        "full": "assets/artwork/anime-art-2/anime-art-2-full.jpg",
+        "master": null
+      },
+      "original": {
+        "available": true,
+        "minor": 380000,
+        "acquiredYear": null
+      },
+      "edition": {
+        "size": 25,
+        "sold": 0
+      },
+      "rooms": [
+        "anime-art"
+      ]
+    },
+    {
+      "slug": "canvas-painting-1",
+      "title": "Mahashivratri",
+      "seriesId": "canvas-painting",
+      "seriesName": "Canvas Paintings",
+      "year": 2026,
+      "medium": "Acrylic on canvas",
+      "statement": "Acrylic paintings on canvas — colour, texture, and form built up in layers. From monochrome portraits to vibrant character studies.",
+      "note": "A devotional work made for Mahashivratri. Shivoham.",
+      "dimensionsCm": {
+        "width": 53,
+        "height": 70
+      },
+      "pixels": {
+        "width": 480,
+        "height": 640
+      },
+      "aspectRatio": 0.75,
+      "megapixels": 0.31,
+      "palette": [
+        {
+          "hex": "#a2804a",
+          "weight": 0.17,
+          "hue": 37,
+          "chroma": 0.345,
+          "lightness": 0.463
+        },
+        {
+          "hex": "#967348",
+          "weight": 0.17,
+          "hue": 33,
+          "chroma": 0.306,
+          "lightness": 0.435
+        },
+        {
+          "hex": "#5d1e33",
+          "weight": 0.17,
+          "hue": 340,
+          "chroma": 0.247,
+          "lightness": 0.241
+        },
+        {
+          "hex": "#6e5857",
+          "weight": 0.17,
+          "hue": 3,
+          "chroma": 0.09,
+          "lightness": 0.386
+        },
+        {
+          "hex": "#997857",
+          "weight": 0.17,
+          "hue": 30,
+          "chroma": 0.259,
+          "lightness": 0.471
+        },
+        {
+          "hex": "#780310",
+          "weight": 0.17,
+          "hue": 353,
+          "chroma": 0.459,
+          "lightness": 0.241
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAUAA8DASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAECA//EACMQAAIBAwQBBQAAAAAAAAAAAAECEQADBAUSEyHwQUJRYaH/xAAWAQEBAQAAAAAAAAAAAAAAAAACAQP/xAAYEQEBAAMAAAAAAAAAAAAAAAABAAIRQf/aAAwDAQACEQMRAD8Aw1IhbiBZlxMmq0xBcFx2J3r0KWays/ETISATHn1W+AwYG1IHu8/KqJhLtOQq3sdbjAbvkdTTxjw2iUAk+pHdFFY7ZX//2Q==",
+      "images": {
+        "base": "assets/artwork/canvas-painting-1/",
+        "formats": {
+          "avif": [
+            {
+              "width": 320,
+              "file": "canvas-painting-1/canvas-painting-1-320.avif",
+              "bytes": 33600
+            },
+            {
+              "width": 640,
+              "file": "canvas-painting-1/canvas-painting-1-640.avif",
+              "bytes": 83040
+            },
+            {
+              "width": 960,
+              "file": "canvas-painting-1/canvas-painting-1-960.avif",
+              "bytes": 119187
+            }
+          ],
+          "webp": [
+            {
+              "width": 320,
+              "file": "canvas-painting-1/canvas-painting-1-320.webp",
+              "bytes": 39784
+            },
+            {
+              "width": 640,
+              "file": "canvas-painting-1/canvas-painting-1-640.webp",
+              "bytes": 99692
+            },
+            {
+              "width": 960,
+              "file": "canvas-painting-1/canvas-painting-1-960.webp",
+              "bytes": 146702
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 320,
+              "file": "canvas-painting-1/canvas-painting-1-320.jpg",
+              "bytes": 51992
+            },
+            {
+              "width": 640,
+              "file": "canvas-painting-1/canvas-painting-1-640.jpg",
+              "bytes": 148431
+            },
+            {
+              "width": 960,
+              "file": "canvas-painting-1/canvas-painting-1-960.jpg",
+              "bytes": 248412
+            }
+          ]
+        },
+        "full": "assets/artwork/canvas-painting-1/canvas-painting-1-full.jpg",
+        "master": null
+      },
+      "original": {
+        "available": true,
+        "minor": 550000,
+        "acquiredYear": null
+      },
+      "edition": {
+        "size": 25,
+        "sold": 0
+      },
+      "rooms": [
+        "canvas-painting"
+      ]
+    },
+    {
+      "slug": "canvas-painting-2",
+      "title": "Shree Jalaram Bapa",
+      "seriesId": "canvas-painting",
+      "seriesName": "Canvas Paintings",
+      "year": 2025,
+      "medium": "Acrylic on canvas",
+      "statement": "Acrylic paintings on canvas — colour, texture, and form built up in layers. From monochrome portraits to vibrant character studies.",
+      "note": "Acrylic monochrome canvas painting of Shree Jalaram Bapa. Commission work.",
+      "dimensionsCm": {
+        "width": 80,
+        "height": 54
+      },
+      "pixels": {
+        "width": 640,
+        "height": 428
+      },
+      "aspectRatio": 1.4953,
+      "megapixels": 0.27,
+      "palette": [
+        {
+          "hex": "#765738",
+          "weight": 0.17,
+          "hue": 30,
+          "chroma": 0.243,
+          "lightness": 0.341
+        },
+        {
+          "hex": "#755b3a",
+          "weight": 0.17,
+          "hue": 34,
+          "chroma": 0.231,
+          "lightness": 0.343
+        },
+        {
+          "hex": "#6e5434",
+          "weight": 0.17,
+          "hue": 33,
+          "chroma": 0.227,
+          "lightness": 0.318
+        },
+        {
+          "hex": "#6d5335",
+          "weight": 0.17,
+          "hue": 32,
+          "chroma": 0.22,
+          "lightness": 0.318
+        },
+        {
+          "hex": "#84837f",
+          "weight": 0.17,
+          "hue": 47,
+          "chroma": 0.02,
+          "lightness": 0.508
+        },
+        {
+          "hex": "#2e2f32",
+          "weight": 0.17,
+          "hue": 225,
+          "chroma": 0.016,
+          "lightness": 0.188
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAANABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIEAQP/xAAdEAACAwEBAAMAAAAAAAAAAAABAgADESESMUHB/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAWEQEBAQAAAAAAAAAAAAAAAAAAATH/2gAMAwEAAhEDEQA/AJrS3gAN5+9/Iy8v8/K5vSdj0KtlRDqDh5OpVQQ2dAgUl5YONXDg5CZe5LjenISLqo//2Q==",
+      "images": {
+        "base": "assets/artwork/canvas-painting-2/",
+        "formats": {
+          "avif": [
+            {
+              "width": 320,
+              "file": "canvas-painting-2/canvas-painting-2-320.avif",
+              "bytes": 9575
+            },
+            {
+              "width": 640,
+              "file": "canvas-painting-2/canvas-painting-2-640.avif",
+              "bytes": 37999
+            },
+            {
+              "width": 960,
+              "file": "canvas-painting-2/canvas-painting-2-960.avif",
+              "bytes": 58000
+            }
+          ],
+          "webp": [
+            {
+              "width": 320,
+              "file": "canvas-painting-2/canvas-painting-2-320.webp",
+              "bytes": 12002
+            },
+            {
+              "width": 640,
+              "file": "canvas-painting-2/canvas-painting-2-640.webp",
+              "bytes": 46740
+            },
+            {
+              "width": 960,
+              "file": "canvas-painting-2/canvas-painting-2-960.webp",
+              "bytes": 65030
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 320,
+              "file": "canvas-painting-2/canvas-painting-2-320.jpg",
+              "bytes": 17950
+            },
+            {
+              "width": 640,
+              "file": "canvas-painting-2/canvas-painting-2-640.jpg",
+              "bytes": 55550
+            },
+            {
+              "width": 960,
+              "file": "canvas-painting-2/canvas-painting-2-960.jpg",
+              "bytes": 111479
+            }
+          ]
+        },
+        "full": "assets/artwork/canvas-painting-2/canvas-painting-2-full.jpg",
+        "master": null
+      },
+      "original": {
+        "available": true,
+        "minor": 550000,
+        "acquiredYear": null
+      },
+      "edition": {
+        "size": 25,
+        "sold": 0
+      },
+      "rooms": [
+        "canvas-painting"
+      ]
+    },
+    {
+      "slug": "canvas-painting-3",
+      "title": "Jaguar",
+      "seriesId": "canvas-painting",
+      "seriesName": "Canvas Paintings",
+      "year": 2024,
+      "medium": "Acrylic on canvas",
+      "statement": "Acrylic paintings on canvas — colour, texture, and form built up in layers. From monochrome portraits to vibrant character studies.",
+      "note": "Acrylic canvas painting of a jaguar. Bold and graphic.",
+      "dimensionsCm": {
+        "width": 56,
+        "height": 70
+      },
+      "pixels": {
+        "width": 512,
+        "height": 640
+      },
+      "aspectRatio": 0.8,
+      "megapixels": 0.33,
+      "palette": [
+        {
+          "hex": "#676667",
+          "weight": 0.17,
+          "hue": 301,
+          "chroma": 0.004,
+          "lightness": 0.402
+        },
+        {
+          "hex": "#706c69",
+          "weight": 0.17,
+          "hue": 26,
+          "chroma": 0.027,
+          "lightness": 0.425
+        },
+        {
+          "hex": "#eddcc0",
+          "weight": 0.17,
+          "hue": 37,
+          "chroma": 0.176,
+          "lightness": 0.841
+        },
+        {
+          "hex": "#e8d6bb",
+          "weight": 0.17,
+          "hue": 36,
+          "chroma": 0.176,
+          "lightness": 0.822
+        },
+        {
+          "hex": "#6d6d6b",
+          "weight": 0.17,
+          "hue": 59,
+          "chroma": 0.008,
+          "lightness": 0.424
+        },
+        {
+          "hex": "#696967",
+          "weight": 0.17,
+          "hue": 59,
+          "chroma": 0.008,
+          "lightness": 0.408
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAUABADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAUCBP/EAB8QAAICAQQDAAAAAAAAAAAAAAECAAMEERIhMSJBgf/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAWEQEBAQAAAAAAAAAAAAAAAAAAAQL/2gAMAwEAAhEDEQA/AGFYtWQrN0eNZZs0eltp7HEhETuwMvapqc+vEw6hSp9Ll01IHyaPcREL/9k=",
+      "images": {
+        "base": "assets/artwork/canvas-painting-3/",
+        "formats": {
+          "avif": [
+            {
+              "width": 320,
+              "file": "canvas-painting-3/canvas-painting-3-320.avif",
+              "bytes": 10245
+            },
+            {
+              "width": 640,
+              "file": "canvas-painting-3/canvas-painting-3-640.avif",
+              "bytes": 30523
+            },
+            {
+              "width": 960,
+              "file": "canvas-painting-3/canvas-painting-3-960.avif",
+              "bytes": 39146
+            }
+          ],
+          "webp": [
+            {
+              "width": 320,
+              "file": "canvas-painting-3/canvas-painting-3-320.webp",
+              "bytes": 13760
+            },
+            {
+              "width": 640,
+              "file": "canvas-painting-3/canvas-painting-3-640.webp",
+              "bytes": 35862
+            },
+            {
+              "width": 960,
+              "file": "canvas-painting-3/canvas-painting-3-960.webp",
+              "bytes": 57314
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 320,
+              "file": "canvas-painting-3/canvas-painting-3-320.jpg",
+              "bytes": 20386
+            },
+            {
+              "width": 640,
+              "file": "canvas-painting-3/canvas-painting-3-640.jpg",
+              "bytes": 64500
+            },
+            {
+              "width": 960,
+              "file": "canvas-painting-3/canvas-painting-3-960.jpg",
+              "bytes": 116570
+            }
+          ]
+        },
+        "full": "assets/artwork/canvas-painting-3/canvas-painting-3-full.jpg",
+        "master": null
+      },
+      "original": {
+        "available": true,
+        "minor": 550000,
+        "acquiredYear": null
+      },
+      "edition": {
+        "size": 25,
+        "sold": 0
+      },
+      "rooms": [
+        "canvas-painting"
+      ]
+    },
+    {
+      "slug": "canvas-painting-4",
+      "title": "Itachi — Amaterasu",
+      "seriesId": "canvas-painting",
+      "seriesName": "Canvas Paintings",
+      "year": 2024,
+      "medium": "Acrylic on canvas",
+      "statement": "Acrylic paintings on canvas — colour, texture, and form built up in layers. From monochrome portraits to vibrant character studies.",
+      "note": "Canvas painting of Itachi Uchiha invoking Amaterasu.",
+      "dimensionsCm": {
+        "width": 61,
+        "height": 70
+      },
+      "pixels": {
+        "width": 557,
+        "height": 640
+      },
+      "aspectRatio": 0.8703,
+      "megapixels": 0.36,
+      "palette": [
+        {
+          "hex": "#404038",
+          "weight": 0.17,
+          "hue": 61,
+          "chroma": 0.031,
+          "lightness": 0.235
+        },
+        {
+          "hex": "#cccbc7",
+          "weight": 0.17,
+          "hue": 47,
+          "chroma": 0.02,
+          "lightness": 0.79
+        },
+        {
+          "hex": "#292a27",
+          "weight": 0.17,
+          "hue": 81,
+          "chroma": 0.012,
+          "lightness": 0.159
+        },
+        {
+          "hex": "#cdcec9",
+          "weight": 0.17,
+          "hue": 73,
+          "chroma": 0.02,
+          "lightness": 0.798
+        },
+        {
+          "hex": "#3e4036",
+          "weight": 0.17,
+          "hue": 72,
+          "chroma": 0.039,
           "lightness": 0.231
         },
         {
-          "hex": "#283b37",
-          "weight": 0.21865,
-          "hue": 180.71,
-          "chroma": 0.0251,
-          "lightness": 0.3351
-        },
-        {
-          "hex": "#4d6861",
-          "weight": 0.10025,
-          "hue": 177.82,
-          "chroma": 0.0337,
-          "lightness": 0.4921
-        },
-        {
-          "hex": "#76958d",
-          "weight": 0.08385,
-          "hue": 177.7,
-          "chroma": 0.0373,
-          "lightness": 0.6438
-        },
-        {
-          "hex": "#a2beb6",
-          "weight": 0.0803,
-          "hue": 177.91,
-          "chroma": 0.0323,
-          "lightness": 0.7774
-        },
-        {
-          "hex": "#ceddd8",
-          "weight": 0.06675,
-          "hue": 172.02,
-          "chroma": 0.0177,
-          "lightness": 0.8855
+          "hex": "#464743",
+          "weight": 0.17,
+          "hue": 76,
+          "chroma": 0.016,
+          "lightness": 0.271
         }
       ],
-      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAwb/xAAeEAACAgIDAQEAAAAAAAAAAAABAgADESEEBRIxFP/EABYBAQEBAAAAAAAAAAAAAAAAAAEAA//EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oADAMBAAIRAxEAPwDnLamWwhwfUz8GdRfwg99oAGpMfgswzWuYs6kEbhGLKGDkEQkVa7si/KYfDCntEp9pYNGRr2P6GOdzB2JzkwUPXclbLGYHUIgvyEVH/9k=",
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAUABEDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAIDBAEF/8QAJBAAAgICAQMEAwAAAAAAAAAAAQIAEQMhBQQSExQxQXFRYYH/xAAWAQEBAQAAAAAAAAAAAAAAAAABAAL/xAAWEQEBAQAAAAAAAAAAAAAAAAAAEUH/2gAMAwEAAhEDEQA/ANOTGyhVGNCjpZaqKUN7qUL1GM4e3Gl5XKqoZLAv5v6k+WI9Ig8vaK2o921r+TNxHWeLL4GFjIdMPg1Ix5HYPyYk6iCaOQ6hsoRiiBqokXvX3OcdlKZ/IACVBq/aImsCq/0IiIJ//9k=",
       "images": {
-        "base": "assets/artwork/jali-2/",
+        "base": "assets/artwork/canvas-painting-4/",
         "formats": {
           "avif": [
             {
               "width": 320,
-              "file": "jali-2/jali-2-320.avif",
-              "bytes": 14410
+              "file": "canvas-painting-4/canvas-painting-4-320.avif",
+              "bytes": 15584
             },
             {
               "width": 640,
-              "file": "jali-2/jali-2-640.avif",
-              "bytes": 36177
+              "file": "canvas-painting-4/canvas-painting-4-640.avif",
+              "bytes": 65431
             },
             {
               "width": 960,
-              "file": "jali-2/jali-2-960.avif",
-              "bytes": 61801
-            },
-            {
-              "width": 1280,
-              "file": "jali-2/jali-2-1280.avif",
-              "bytes": 87003
-            },
-            {
-              "width": 1920,
-              "file": "jali-2/jali-2-1920.avif",
-              "bytes": 138839
-            },
-            {
-              "width": 2560,
-              "file": "jali-2/jali-2-2560.avif",
-              "bytes": 192821
+              "file": "canvas-painting-4/canvas-painting-4-960.avif",
+              "bytes": 114445
             }
           ],
           "webp": [
             {
               "width": 320,
-              "file": "jali-2/jali-2-320.webp",
-              "bytes": 14774
+              "file": "canvas-painting-4/canvas-painting-4-320.webp",
+              "bytes": 17022
             },
             {
               "width": 640,
-              "file": "jali-2/jali-2-640.webp",
-              "bytes": 39790
+              "file": "canvas-painting-4/canvas-painting-4-640.webp",
+              "bytes": 85258
             },
             {
               "width": 960,
-              "file": "jali-2/jali-2-960.webp",
-              "bytes": 72142
-            },
-            {
-              "width": 1280,
-              "file": "jali-2/jali-2-1280.webp",
-              "bytes": 106780
-            },
-            {
-              "width": 1920,
-              "file": "jali-2/jali-2-1920.webp",
-              "bytes": 184384
-            },
-            {
-              "width": 2560,
-              "file": "jali-2/jali-2-2560.webp",
-              "bytes": 270470
+              "file": "canvas-painting-4/canvas-painting-4-960.webp",
+              "bytes": 145968
             }
           ],
           "jpeg": [
             {
               "width": 320,
-              "file": "jali-2/jali-2-320.jpg",
-              "bytes": 23901
+              "file": "canvas-painting-4/canvas-painting-4-320.jpg",
+              "bytes": 28395
             },
             {
               "width": 640,
-              "file": "jali-2/jali-2-640.jpg",
-              "bytes": 73179
+              "file": "canvas-painting-4/canvas-painting-4-640.jpg",
+              "bytes": 113237
             },
             {
               "width": 960,
-              "file": "jali-2/jali-2-960.jpg",
-              "bytes": 141578
-            },
-            {
-              "width": 1280,
-              "file": "jali-2/jali-2-1280.jpg",
-              "bytes": 222884
-            },
-            {
-              "width": 1920,
-              "file": "jali-2/jali-2-1920.jpg",
-              "bytes": 408062
-            },
-            {
-              "width": 2560,
-              "file": "jali-2/jali-2-2560.jpg",
-              "bytes": 615477
+              "file": "canvas-painting-4/canvas-painting-4-960.jpg",
+              "bytes": 214407
             }
           ]
         },
-        "full": "assets/artwork/jali-2/jali-2-full.jpg",
+        "full": "assets/artwork/canvas-painting-4/canvas-painting-4-full.jpg",
         "master": null
       },
       "original": {
         "available": true,
-        "minor": 720000,
+        "minor": 550000,
         "acquiredYear": null
       },
       "edition": {
-        "size": 30,
+        "size": 25,
         "sold": 0
       },
       "rooms": [
-        "jali"
+        "canvas-painting"
       ]
     },
     {
-      "slug": "jali-3",
-      "title": "Jali no. 3",
-      "seriesId": "jali",
-      "seriesName": "Jali",
-      "year": 2025,
-      "medium": "Generative pigment and ground marble dust on archival cotton rag",
-      "statement": "A wall cut until it is more absence than stone, and the light that survives the crossing. I am painting the second pattern rather than the first: not the screen but the shape it lays down on the floor an hour later, slack, out of true, already leaving.",
-      "note": "From a measured drawing of a screen in a stepwell at Adalaj, made in 2012 at 1:20. The module is the drawing's; the light is not.",
+      "slug": "other-art-1",
+      "title": "Glitch — Butterfly",
+      "seriesId": "other-art",
+      "seriesName": "Other Works",
+      "year": 2020,
+      "medium": "Mixed media",
+      "statement": "Works that resist a single category — glitch effects, mixed media, and experimental pieces.",
+      "note": "Glitch effect applied to butterfly art. Digital pen work exploring the collision of analogue and digital aesthetics.",
       "dimensionsCm": {
-        "width": 68,
-        "height": 90
+        "width": 80,
+        "height": 56
       },
       "pixels": {
-        "width": 2700,
-        "height": 3600
+        "width": 640,
+        "height": 447
       },
-      "aspectRatio": 0.75,
-      "megapixels": 9.72,
+      "aspectRatio": 1.4318,
+      "megapixels": 0.29,
       "palette": [
         {
-          "hex": "#0f0a0d",
-          "weight": 0.4461,
-          "hue": 342.26,
-          "chroma": 0.0123,
-          "lightness": 0.1519
+          "hex": "#211002",
+          "weight": 0.17,
+          "hue": 27,
+          "chroma": 0.122,
+          "lightness": 0.069
         },
         {
-          "hex": "#250b0e",
-          "weight": 0.19805,
-          "hue": 13.05,
-          "chroma": 0.0442,
+          "hex": "#0d0e0f",
+          "weight": 0.17,
+          "hue": 211,
+          "chroma": 0.008,
+          "lightness": 0.055
+        },
+        {
+          "hex": "#403d3e",
+          "weight": 0.17,
+          "hue": 340,
+          "chroma": 0.012,
+          "lightness": 0.245
+        },
+        {
+          "hex": "#30140b",
+          "weight": 0.17,
+          "hue": 15,
+          "chroma": 0.145,
+          "lightness": 0.116
+        },
+        {
+          "hex": "#d5dee3",
+          "weight": 0.17,
+          "hue": 201,
+          "chroma": 0.055,
+          "lightness": 0.863
+        },
+        {
+          "hex": "#2b2125",
+          "weight": 0.17,
+          "hue": 336,
+          "chroma": 0.039,
+          "lightness": 0.149
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAOABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAECBAX/xAAiEAACAgIBAwUAAAAAAAAAAAABAgMRAAQFEiJBIzFxgeH/xAAWAQEBAQAAAAAAAAAAAAAAAAACAAH/xAAWEQEBAQAAAAAAAAAAAAAAAAAAAUH/2gAMAwEAAhEDEQA/AJEMMPHa2wdSKVGXvLA3fjHCmvtchHBDx8SRg27MLNeRmaPm4U0k1ZNdmCgCw1e2OLnNaCYyw6RViKPqfmWtxzZBU0gAoByAPvDJMoZ3aiOpi1fOGEpX/9k=",
+      "images": {
+        "base": "assets/artwork/other-art-1/",
+        "formats": {
+          "avif": [
+            {
+              "width": 320,
+              "file": "other-art-1/other-art-1-320.avif",
+              "bytes": 12687
+            },
+            {
+              "width": 640,
+              "file": "other-art-1/other-art-1-640.avif",
+              "bytes": 34682
+            },
+            {
+              "width": 960,
+              "file": "other-art-1/other-art-1-960.avif",
+              "bytes": 51492
+            }
+          ],
+          "webp": [
+            {
+              "width": 320,
+              "file": "other-art-1/other-art-1-320.webp",
+              "bytes": 14326
+            },
+            {
+              "width": 640,
+              "file": "other-art-1/other-art-1-640.webp",
+              "bytes": 38858
+            },
+            {
+              "width": 960,
+              "file": "other-art-1/other-art-1-960.webp",
+              "bytes": 56086
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 320,
+              "file": "other-art-1/other-art-1-320.jpg",
+              "bytes": 21686
+            },
+            {
+              "width": 640,
+              "file": "other-art-1/other-art-1-640.jpg",
+              "bytes": 54497
+            },
+            {
+              "width": 960,
+              "file": "other-art-1/other-art-1-960.jpg",
+              "bytes": 103975
+            }
+          ]
+        },
+        "full": "assets/artwork/other-art-1/other-art-1-full.jpg",
+        "master": null
+      },
+      "original": {
+        "available": true,
+        "minor": 380000,
+        "acquiredYear": null
+      },
+      "edition": {
+        "size": 25,
+        "sold": 0
+      },
+      "rooms": [
+        "other-art"
+      ]
+    },
+    {
+      "slug": "pen-art-1",
+      "title": "Bob Marley — Skull",
+      "seriesId": "pen-art",
+      "seriesName": "Pen Art",
+      "year": 2020,
+      "medium": "Pen and ink on paper",
+      "statement": "Pen and ink works that move beyond portraiture — skulls, eagles, figures, and symbols drawn in a single committed medium. The pen does not forgive.",
+      "note": "\"God sent me on earth. He sent me to do something, and nobody can stop me.\" — Bob Marley. Skull portrait in white pen.",
+      "dimensionsCm": {
+        "width": 56,
+        "height": 70
+      },
+      "pixels": {
+        "width": 512,
+        "height": 640
+      },
+      "aspectRatio": 0.8,
+      "megapixels": 0.33,
+      "palette": [
+        {
+          "hex": "#ffffff",
+          "weight": 0.4,
+          "hue": 0,
+          "chroma": 0,
+          "lightness": 1
+        },
+        {
+          "hex": "#1b1a18",
+          "weight": 0.2,
+          "hue": 39,
+          "chroma": 0.012,
+          "lightness": 0.1
+        },
+        {
+          "hex": "#29292a",
+          "weight": 0.1,
+          "hue": 240,
+          "chroma": 0.004,
+          "lightness": 0.163
+        },
+        {
+          "hex": "#1e1b19",
+          "weight": 0.1,
+          "hue": 24,
+          "chroma": 0.02,
+          "lightness": 0.108
+        },
+        {
+          "hex": "#1c1b19",
+          "weight": 0.1,
+          "hue": 39,
+          "chroma": 0.012,
+          "lightness": 0.104
+        },
+        {
+          "hex": "#99b57e",
+          "weight": 0.1,
+          "hue": 91,
+          "chroma": 0.216,
+          "lightness": 0.602
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAUABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEAv/EACMQAAEEAgEDBQAAAAAAAAAAAAEAAgQFAxEhEjFRYXFyocH/xAAUAQEAAAAAAAAAAAAAAAAAAAAC/8QAGBEBAAMBAAAAAAAAAAAAAAAAAAEREiH/2gAMAwEAAhEDEQA/AJLNpyXedhJDQ7nXsEyBhdHu4zAXFhcdEj0KXZZXYrqUWgkE6OvGgqY2d2a2gcHpA2OrvztG50fMpLni2kfL8C1UOLrWMT519FCEgf/Z",
+      "images": {
+        "base": "assets/artwork/pen-art-1/",
+        "formats": {
+          "avif": [
+            {
+              "width": 320,
+              "file": "pen-art-1/pen-art-1-320.avif",
+              "bytes": 9736
+            },
+            {
+              "width": 640,
+              "file": "pen-art-1/pen-art-1-640.avif",
+              "bytes": 22435
+            },
+            {
+              "width": 960,
+              "file": "pen-art-1/pen-art-1-960.avif",
+              "bytes": 36533
+            }
+          ],
+          "webp": [
+            {
+              "width": 320,
+              "file": "pen-art-1/pen-art-1-320.webp",
+              "bytes": 9840
+            },
+            {
+              "width": 640,
+              "file": "pen-art-1/pen-art-1-640.webp",
+              "bytes": 20628
+            },
+            {
+              "width": 960,
+              "file": "pen-art-1/pen-art-1-960.webp",
+              "bytes": 32524
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 320,
+              "file": "pen-art-1/pen-art-1-320.jpg",
+              "bytes": 19150
+            },
+            {
+              "width": 640,
+              "file": "pen-art-1/pen-art-1-640.jpg",
+              "bytes": 48557
+            },
+            {
+              "width": 960,
+              "file": "pen-art-1/pen-art-1-960.jpg",
+              "bytes": 83166
+            }
+          ]
+        },
+        "full": "assets/artwork/pen-art-1/pen-art-1-full.jpg",
+        "master": null
+      },
+      "original": {
+        "available": true,
+        "minor": 380000,
+        "acquiredYear": null
+      },
+      "edition": {
+        "size": 25,
+        "sold": 0
+      },
+      "rooms": [
+        "pen-art"
+      ]
+    },
+    {
+      "slug": "pen-art-2",
+      "title": "Study Comparison",
+      "seriesId": "pen-art",
+      "seriesName": "Pen Art",
+      "year": 2020,
+      "medium": "Pen and ink on paper",
+      "statement": "Pen and ink works that move beyond portraiture — skulls, eagles, figures, and symbols drawn in a single committed medium. The pen does not forgive.",
+      "note": "Multiple pen works presented together — a study in style and approach.",
+      "dimensionsCm": {
+        "width": 56,
+        "height": 70
+      },
+      "pixels": {
+        "width": 512,
+        "height": 640
+      },
+      "aspectRatio": 0.8,
+      "megapixels": 0.33,
+      "palette": [
+        {
+          "hex": "#050503",
+          "weight": 0.17,
+          "hue": 59,
+          "chroma": 0.008,
+          "lightness": 0.016
+        },
+        {
+          "hex": "#060807",
+          "weight": 0.17,
+          "hue": 149,
+          "chroma": 0.008,
+          "lightness": 0.027
+        },
+        {
+          "hex": "#040404",
+          "weight": 0.17,
+          "hue": 0,
+          "chroma": 0,
+          "lightness": 0.016
+        },
+        {
+          "hex": "#030202",
+          "weight": 0.17,
+          "hue": 0,
+          "chroma": 0.004,
+          "lightness": 0.01
+        },
+        {
+          "hex": "#060603",
+          "weight": 0.17,
+          "hue": 59,
+          "chroma": 0.012,
+          "lightness": 0.018
+        },
+        {
+          "hex": "#908e8f",
+          "weight": 0.17,
+          "hue": 331,
+          "chroma": 0.008,
+          "lightness": 0.561
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAUABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIEAwX/xAAiEAABBAEDBQEAAAAAAAAAAAABAAIDEQQSIUEFMTJRYXH/xAAVAQEBAAAAAAAAAAAAAAAAAAAAAf/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AOVhYceRCXSSOaboUatZZcAgc3S5xs0SeVV0t7xBI0D6Nr/VNlvL9B3oO5QJG3w3Iv0Sl0gPPc0eShCiv//Z",
+      "images": {
+        "base": "assets/artwork/pen-art-2/",
+        "formats": {
+          "avif": [
+            {
+              "width": 320,
+              "file": "pen-art-2/pen-art-2-320.avif",
+              "bytes": 12440
+            },
+            {
+              "width": 640,
+              "file": "pen-art-2/pen-art-2-640.avif",
+              "bytes": 35075
+            },
+            {
+              "width": 960,
+              "file": "pen-art-2/pen-art-2-960.avif",
+              "bytes": 54092
+            }
+          ],
+          "webp": [
+            {
+              "width": 320,
+              "file": "pen-art-2/pen-art-2-320.webp",
+              "bytes": 12948
+            },
+            {
+              "width": 640,
+              "file": "pen-art-2/pen-art-2-640.webp",
+              "bytes": 33616
+            },
+            {
+              "width": 960,
+              "file": "pen-art-2/pen-art-2-960.webp",
+              "bytes": 52720
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 320,
+              "file": "pen-art-2/pen-art-2-320.jpg",
+              "bytes": 23594
+            },
+            {
+              "width": 640,
+              "file": "pen-art-2/pen-art-2-640.jpg",
+              "bytes": 68957
+            },
+            {
+              "width": 960,
+              "file": "pen-art-2/pen-art-2-960.jpg",
+              "bytes": 121256
+            }
+          ]
+        },
+        "full": "assets/artwork/pen-art-2/pen-art-2-full.jpg",
+        "master": null
+      },
+      "original": {
+        "available": true,
+        "minor": 380000,
+        "acquiredYear": null
+      },
+      "edition": {
+        "size": 25,
+        "sold": 0
+      },
+      "rooms": [
+        "pen-art"
+      ]
+    },
+    {
+      "slug": "pen-art-3",
+      "title": "Eagle",
+      "seriesId": "pen-art",
+      "seriesName": "Pen Art",
+      "year": 2020,
+      "medium": "Pen and ink on paper",
+      "statement": "Pen and ink works that move beyond portraiture — skulls, eagles, figures, and symbols drawn in a single committed medium. The pen does not forgive.",
+      "note": "\"All birds find shelter in rain but the eagle avoids rain by flying above the clouds. Problems are common but attitude makes the difference.\"",
+      "dimensionsCm": {
+        "width": 56,
+        "height": 70
+      },
+      "pixels": {
+        "width": 514,
+        "height": 640
+      },
+      "aspectRatio": 0.8031,
+      "megapixels": 0.33,
+      "palette": [
+        {
+          "hex": "#cfd0d5",
+          "weight": 0.17,
+          "hue": 230,
+          "chroma": 0.024,
+          "lightness": 0.824
+        },
+        {
+          "hex": "#c6c7c9",
+          "weight": 0.17,
+          "hue": 220,
+          "chroma": 0.012,
+          "lightness": 0.782
+        },
+        {
+          "hex": "#c0c0c2",
+          "weight": 0.17,
+          "hue": 240,
+          "chroma": 0.008,
+          "lightness": 0.757
+        },
+        {
+          "hex": "#b7b7b7",
+          "weight": 0.17,
+          "hue": 0,
+          "chroma": 0,
+          "lightness": 0.718
+        },
+        {
+          "hex": "#c4c5ca",
+          "weight": 0.17,
+          "hue": 230,
+          "chroma": 0.024,
+          "lightness": 0.78
+        },
+        {
+          "hex": "#adafb0",
+          "weight": 0.17,
+          "hue": 201,
+          "chroma": 0.012,
+          "lightness": 0.684
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAUABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwQA/8QAIxAAAgEDAwQDAAAAAAAAAAAAAQIDAAQREiExEyIywUFR0f/EABQBAQAAAAAAAAAAAAAAAAAAAAD/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwCq4kEa+ehV8qKC7jmVsEMFOCRx+0F0011all7MnKqDuT8be6kWaWN400FWyCxA3590FfUZZViXCqSeB9UZjxch9bFudzWrUH//2Q==",
+      "images": {
+        "base": "assets/artwork/pen-art-3/",
+        "formats": {
+          "avif": [
+            {
+              "width": 320,
+              "file": "pen-art-3/pen-art-3-320.avif",
+              "bytes": 27377
+            },
+            {
+              "width": 640,
+              "file": "pen-art-3/pen-art-3-640.avif",
+              "bytes": 70686
+            },
+            {
+              "width": 960,
+              "file": "pen-art-3/pen-art-3-960.avif",
+              "bytes": 106622
+            }
+          ],
+          "webp": [
+            {
+              "width": 320,
+              "file": "pen-art-3/pen-art-3-320.webp",
+              "bytes": 35336
+            },
+            {
+              "width": 640,
+              "file": "pen-art-3/pen-art-3-640.webp",
+              "bytes": 92894
+            },
+            {
+              "width": 960,
+              "file": "pen-art-3/pen-art-3-960.webp",
+              "bytes": 143368
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 320,
+              "file": "pen-art-3/pen-art-3-320.jpg",
+              "bytes": 47696
+            },
+            {
+              "width": 640,
+              "file": "pen-art-3/pen-art-3-640.jpg",
+              "bytes": 137441
+            },
+            {
+              "width": 960,
+              "file": "pen-art-3/pen-art-3-960.jpg",
+              "bytes": 235901
+            }
+          ]
+        },
+        "full": "assets/artwork/pen-art-3/pen-art-3-full.jpg",
+        "master": null
+      },
+      "original": {
+        "available": true,
+        "minor": 380000,
+        "acquiredYear": null
+      },
+      "edition": {
+        "size": 25,
+        "sold": 0
+      },
+      "rooms": [
+        "pen-art"
+      ]
+    },
+    {
+      "slug": "pen-art-4",
+      "title": "Skull Art no. 2",
+      "seriesId": "pen-art",
+      "seriesName": "Pen Art",
+      "year": 2020,
+      "medium": "Pen and ink on paper",
+      "statement": "Pen and ink works that move beyond portraiture — skulls, eagles, figures, and symbols drawn in a single committed medium. The pen does not forgive.",
+      "note": "White pen on dark paper. The skull as a surface for mark-making.",
+      "dimensionsCm": {
+        "width": 56,
+        "height": 70
+      },
+      "pixels": {
+        "width": 512,
+        "height": 640
+      },
+      "aspectRatio": 0.8,
+      "megapixels": 0.33,
+      "palette": [
+        {
+          "hex": "#929291",
+          "weight": 0.17,
+          "hue": 59,
+          "chroma": 0.004,
+          "lightness": 0.571
+        },
+        {
+          "hex": "#b7b3ad",
+          "weight": 0.17,
+          "hue": 36,
+          "chroma": 0.039,
+          "lightness": 0.698
+        },
+        {
+          "hex": "#cbc6c3",
+          "weight": 0.17,
+          "hue": 23,
+          "chroma": 0.031,
+          "lightness": 0.78
+        },
+        {
+          "hex": "#cdc8c5",
+          "weight": 0.17,
+          "hue": 23,
+          "chroma": 0.031,
+          "lightness": 0.788
+        },
+        {
+          "hex": "#c9c6c5",
+          "weight": 0.17,
+          "hue": 15,
+          "chroma": 0.016,
+          "lightness": 0.78
+        },
+        {
+          "hex": "#bdb6b0",
+          "weight": 0.17,
+          "hue": 28,
+          "chroma": 0.051,
+          "lightness": 0.716
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAUABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEAQL/xAAfEAACAQQDAQEAAAAAAAAAAAABAgMAERIhBDFRQrH/xAAVAQEBAAAAAAAAAAAAAAAAAAAAAf/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AKBOMirM+t+Cu5pSeJMcmxI1vvqsmCu7J86YAtYaqSeaQ8eYuQQQRe3e/wAqKbJKcwuItSObOTx3TBQOtX9oooP/2Q==",
+      "images": {
+        "base": "assets/artwork/pen-art-4/",
+        "formats": {
+          "avif": [
+            {
+              "width": 320,
+              "file": "pen-art-4/pen-art-4-320.avif",
+              "bytes": 27310
+            },
+            {
+              "width": 640,
+              "file": "pen-art-4/pen-art-4-640.avif",
+              "bytes": 75610
+            },
+            {
+              "width": 960,
+              "file": "pen-art-4/pen-art-4-960.avif",
+              "bytes": 116713
+            }
+          ],
+          "webp": [
+            {
+              "width": 320,
+              "file": "pen-art-4/pen-art-4-320.webp",
+              "bytes": 33940
+            },
+            {
+              "width": 640,
+              "file": "pen-art-4/pen-art-4-640.webp",
+              "bytes": 96876
+            },
+            {
+              "width": 960,
+              "file": "pen-art-4/pen-art-4-960.webp",
+              "bytes": 154114
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 320,
+              "file": "pen-art-4/pen-art-4-320.jpg",
+              "bytes": 46821
+            },
+            {
+              "width": 640,
+              "file": "pen-art-4/pen-art-4-640.jpg",
+              "bytes": 139713
+            },
+            {
+              "width": 960,
+              "file": "pen-art-4/pen-art-4-960.jpg",
+              "bytes": 242930
+            }
+          ]
+        },
+        "full": "assets/artwork/pen-art-4/pen-art-4-full.jpg",
+        "master": null
+      },
+      "original": {
+        "available": true,
+        "minor": 380000,
+        "acquiredYear": null
+      },
+      "edition": {
+        "size": 25,
+        "sold": 0
+      },
+      "rooms": [
+        "pen-art"
+      ]
+    },
+    {
+      "slug": "pen-art-5",
+      "title": "Skull Art no. 1",
+      "seriesId": "pen-art",
+      "seriesName": "Pen Art",
+      "year": 2020,
+      "medium": "Pen and ink on paper",
+      "statement": "Pen and ink works that move beyond portraiture — skulls, eagles, figures, and symbols drawn in a single committed medium. The pen does not forgive.",
+      "note": "\"Good things take time.\" Skull art — white pen on dark ground.",
+      "dimensionsCm": {
+        "width": 60,
+        "height": 70
+      },
+      "pixels": {
+        "width": 546,
+        "height": 640
+      },
+      "aspectRatio": 0.8531,
+      "megapixels": 0.35,
+      "palette": [
+        {
+          "hex": "#636363",
+          "weight": 0.25,
+          "hue": 0,
+          "chroma": 0,
+          "lightness": 0.388
+        },
+        {
+          "hex": "#aeaeae",
+          "weight": 0.25,
+          "hue": 0,
+          "chroma": 0,
+          "lightness": 0.682
+        },
+        {
+          "hex": "#343434",
+          "weight": 0.13,
+          "hue": 0,
+          "chroma": 0,
+          "lightness": 0.204
+        },
+        {
+          "hex": "#313131",
+          "weight": 0.13,
+          "hue": 0,
+          "chroma": 0,
           "lightness": 0.192
         },
         {
-          "hex": "#441710",
-          "weight": 0.11835,
-          "hue": 31.57,
-          "chroma": 0.0719,
-          "lightness": 0.2751
+          "hex": "#858585",
+          "weight": 0.13,
+          "hue": 0,
+          "chroma": 0,
+          "lightness": 0.522
         },
         {
-          "hex": "#be6614",
-          "weight": 0.1071,
-          "hue": 55.59,
-          "chroma": 0.1408,
-          "lightness": 0.6012
-        },
-        {
-          "hex": "#82360f",
-          "weight": 0.09545,
-          "hue": 44.07,
-          "chroma": 0.1152,
-          "lightness": 0.4318
-        },
-        {
-          "hex": "#e8cd8b",
-          "weight": 0.03495,
-          "hue": 87.9,
-          "chroma": 0.0888,
-          "lightness": 0.8553
+          "hex": "#3a3a3a",
+          "weight": 0.13,
+          "hue": 0,
+          "chroma": 0,
+          "lightness": 0.227
         }
       ],
-      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAUBAwIEBv/EAB8QAAEEAgIDAAAAAAAAAAAAAAEAAgMRBBIhMQUTIv/EABUBAQEAAAAAAAAAAAAAAAAAAAMC/8QAGhEAAgMBAQAAAAAAAAAAAAAAAAEDESECE//aAAwDAQACEQMRAD8A5BoJKyAq1MDdncq8Q2KHKh9aKucKmxOeLCE1hw3eptEIQuZWOohRCRYtOPG48ORLqX6ikjb2t3EcWy/JI4SyLLQMbvBq+WKJxZv0hJ5nEyGyhB4p6P6Uf//Z",
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAUABEDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAECBAMF/8QAIRAAAQQBBAMBAAAAAAAAAAAAAQACAxEEEiExUQUTQVL/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8Ax4WKJg57rLW/O1ORDH7ixjaoXYN7rd4l0RxSxxBJNuB6XLJkgFvAcJdROq9ndFB5llFaz+iiC0UskV6HEA8jtRI8uAs8IiClIiIP/9k=",
       "images": {
-        "base": "assets/artwork/jali-3/",
+        "base": "assets/artwork/pen-art-5/",
         "formats": {
           "avif": [
             {
               "width": 320,
-              "file": "jali-3/jali-3-320.avif",
-              "bytes": 11322
+              "file": "pen-art-5/pen-art-5-320.avif",
+              "bytes": 21082
             },
             {
               "width": 640,
-              "file": "jali-3/jali-3-640.avif",
-              "bytes": 26830
+              "file": "pen-art-5/pen-art-5-640.avif",
+              "bytes": 60530
             },
             {
               "width": 960,
-              "file": "jali-3/jali-3-960.avif",
-              "bytes": 43851
-            },
-            {
-              "width": 1280,
-              "file": "jali-3/jali-3-1280.avif",
-              "bytes": 61766
-            },
-            {
-              "width": 1920,
-              "file": "jali-3/jali-3-1920.avif",
-              "bytes": 98823
-            },
-            {
-              "width": 2560,
-              "file": "jali-3/jali-3-2560.avif",
-              "bytes": 143468
+              "file": "pen-art-5/pen-art-5-960.avif",
+              "bytes": 95383
             }
           ],
           "webp": [
             {
               "width": 320,
-              "file": "jali-3/jali-3-320.webp",
-              "bytes": 12658
+              "file": "pen-art-5/pen-art-5-320.webp",
+              "bytes": 24532
             },
             {
               "width": 640,
-              "file": "jali-3/jali-3-640.webp",
-              "bytes": 32270
+              "file": "pen-art-5/pen-art-5-640.webp",
+              "bytes": 79342
             },
             {
               "width": 960,
-              "file": "jali-3/jali-3-960.webp",
-              "bytes": 56186
-            },
-            {
-              "width": 1280,
-              "file": "jali-3/jali-3-1280.webp",
-              "bytes": 82928
-            },
-            {
-              "width": 1920,
-              "file": "jali-3/jali-3-1920.webp",
-              "bytes": 143182
-            },
-            {
-              "width": 2560,
-              "file": "jali-3/jali-3-2560.webp",
-              "bytes": 214724
+              "file": "pen-art-5/pen-art-5-960.webp",
+              "bytes": 133860
             }
           ],
           "jpeg": [
             {
               "width": 320,
-              "file": "jali-3/jali-3-320.jpg",
-              "bytes": 23304
+              "file": "pen-art-5/pen-art-5-320.jpg",
+              "bytes": 34977
             },
             {
               "width": 640,
-              "file": "jali-3/jali-3-640.jpg",
-              "bytes": 63943
+              "file": "pen-art-5/pen-art-5-640.jpg",
+              "bytes": 111026
             },
             {
               "width": 960,
-              "file": "jali-3/jali-3-960.jpg",
-              "bytes": 117534
-            },
-            {
-              "width": 1280,
-              "file": "jali-3/jali-3-1280.jpg",
-              "bytes": 181492
-            },
-            {
-              "width": 1920,
-              "file": "jali-3/jali-3-1920.jpg",
-              "bytes": 330956
-            },
-            {
-              "width": 2560,
-              "file": "jali-3/jali-3-2560.jpg",
-              "bytes": 504367
+              "file": "pen-art-5/pen-art-5-960.jpg",
+              "bytes": 196425
             }
           ]
         },
-        "full": "assets/artwork/jali-3/jali-3-full.jpg",
+        "full": "assets/artwork/pen-art-5/pen-art-5-full.jpg",
         "master": null
       },
       "original": {
         "available": true,
-        "minor": 720000,
+        "minor": 380000,
         "acquiredYear": null
       },
       "edition": {
-        "size": 30,
+        "size": 25,
         "sold": 0
       },
       "rooms": [
-        "jali"
+        "pen-art"
       ]
     },
     {
-      "slug": "jali-4",
-      "title": "Jali no. 4",
-      "seriesId": "jali",
-      "seriesName": "Jali",
-      "year": 2022,
-      "medium": "Generative pigment and ground marble dust on archival cotton rag",
-      "statement": "A wall cut until it is more absence than stone, and the light that survives the crossing. I am painting the second pattern rather than the first: not the screen but the shape it lays down on the floor an hour later, slack, out of true, already leaving.",
-      "note": null,
+      "slug": "pen-art-6",
+      "title": "Jai Bhole",
+      "seriesId": "pen-art",
+      "seriesName": "Pen Art",
+      "year": 2019,
+      "medium": "Pen and ink on paper",
+      "statement": "Pen and ink works that move beyond portraiture — skulls, eagles, figures, and symbols drawn in a single committed medium. The pen does not forgive.",
+      "note": "\"One of the best artworks done by me. JAI BHOLE.\" Wolf and Shiva — pen on paper.",
       "dimensionsCm": {
-        "width": 68,
-        "height": 90
+        "width": 80,
+        "height": 61
       },
       "pixels": {
-        "width": 2700,
-        "height": 3600
+        "width": 640,
+        "height": 486
       },
-      "aspectRatio": 0.75,
-      "megapixels": 9.72,
+      "aspectRatio": 1.3169,
+      "megapixels": 0.31,
       "palette": [
         {
-          "hex": "#acb5a6",
-          "weight": 0.28815,
-          "hue": 132.35,
-          "chroma": 0.0239,
-          "lightness": 0.7616
+          "hex": "#f2f2f0",
+          "weight": 0.29,
+          "hue": 59,
+          "chroma": 0.008,
+          "lightness": 0.945
         },
         {
-          "hex": "#ccd1c5",
-          "weight": 0.25145,
-          "hue": 124.15,
-          "chroma": 0.017,
+          "hex": "#f3f3f1",
+          "weight": 0.14,
+          "hue": 59,
+          "chroma": 0.008,
+          "lightness": 0.949
+        },
+        {
+          "hex": "#f5f5f3",
+          "weight": 0.14,
+          "hue": 59,
+          "chroma": 0.008,
+          "lightness": 0.957
+        },
+        {
+          "hex": "#f1f1ef",
+          "weight": 0.14,
+          "hue": 59,
+          "chroma": 0.008,
+          "lightness": 0.941
+        },
+        {
+          "hex": "#d9dad6",
+          "weight": 0.14,
+          "hue": 76,
+          "chroma": 0.016,
+          "lightness": 0.847
+        },
+        {
+          "hex": "#f6f6f4",
+          "weight": 0.14,
+          "hue": 59,
+          "chroma": 0.008,
+          "lightness": 0.961
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAPABQDASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAAUC/8QAIBAAAgEFAAIDAAAAAAAAAAAAAQIDAAQFESESMSJBc//EABUBAQEAAAAAAAAAAAAAAAAAAAAD/8QAFxEBAQEBAAAAAAAAAAAAAAAAAAERIf/aAAwDAQACEQMRAD8ArNefIjqhfZ90F3pj4kyKB01IfJ49pGkE8ik/YjOxRMnjhxp3Yfmd0MZzUivehgB1Ae0qflbuO4vC9szGPxAGxqlTsVl4/9k=",
+      "images": {
+        "base": "assets/artwork/pen-art-6/",
+        "formats": {
+          "avif": [
+            {
+              "width": 320,
+              "file": "pen-art-6/pen-art-6-320.avif",
+              "bytes": 18142
+            },
+            {
+              "width": 640,
+              "file": "pen-art-6/pen-art-6-640.avif",
+              "bytes": 50547
+            },
+            {
+              "width": 960,
+              "file": "pen-art-6/pen-art-6-960.avif",
+              "bytes": 73227
+            }
+          ],
+          "webp": [
+            {
+              "width": 320,
+              "file": "pen-art-6/pen-art-6-320.webp",
+              "bytes": 21350
+            },
+            {
+              "width": 640,
+              "file": "pen-art-6/pen-art-6-640.webp",
+              "bytes": 63038
+            },
+            {
+              "width": 960,
+              "file": "pen-art-6/pen-art-6-960.webp",
+              "bytes": 97088
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 320,
+              "file": "pen-art-6/pen-art-6-320.jpg",
+              "bytes": 29293
+            },
+            {
+              "width": 640,
+              "file": "pen-art-6/pen-art-6-640.jpg",
+              "bytes": 79245
+            },
+            {
+              "width": 960,
+              "file": "pen-art-6/pen-art-6-960.jpg",
+              "bytes": 148616
+            }
+          ]
+        },
+        "full": "assets/artwork/pen-art-6/pen-art-6-full.jpg",
+        "master": null
+      },
+      "original": {
+        "available": true,
+        "minor": 380000,
+        "acquiredYear": null
+      },
+      "edition": {
+        "size": 25,
+        "sold": 0
+      },
+      "rooms": [
+        "pen-art"
+      ]
+    },
+    {
+      "slug": "pen-art-7",
+      "title": "Silence is Art",
+      "seriesId": "pen-art",
+      "seriesName": "Pen Art",
+      "year": 2019,
+      "medium": "Pen and ink on paper",
+      "statement": "Pen and ink works that move beyond portraiture — skulls, eagles, figures, and symbols drawn in a single committed medium. The pen does not forgive.",
+      "note": "\"Let silence be the art you practice.\"",
+      "dimensionsCm": {
+        "width": 70,
+        "height": 70
+      },
+      "pixels": {
+        "width": 640,
+        "height": 640
+      },
+      "aspectRatio": 1,
+      "megapixels": 0.41,
+      "palette": [
+        {
+          "hex": "#ffffff",
+          "weight": 0.55,
+          "hue": 0,
+          "chroma": 0,
+          "lightness": 1
+        },
+        {
+          "hex": "#fffffe",
+          "weight": 0.09,
+          "hue": 59,
+          "chroma": 0.004,
+          "lightness": 0.998
+        },
+        {
+          "hex": "#0a0c09",
+          "weight": 0.09,
+          "hue": 100,
+          "chroma": 0.012,
+          "lightness": 0.041
+        },
+        {
+          "hex": "#2f2e2c",
+          "weight": 0.09,
+          "hue": 39,
+          "chroma": 0.012,
+          "lightness": 0.178
+        },
+        {
+          "hex": "#484846",
+          "weight": 0.09,
+          "hue": 59,
+          "chroma": 0.008,
+          "lightness": 0.278
+        },
+        {
+          "hex": "#3c3c3a",
+          "weight": 0.09,
+          "hue": 59,
+          "chroma": 0.008,
+          "lightness": 0.231
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAUABQDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAQDBQb/xAAjEAABBQABBAIDAAAAAAAAAAACAAEDBBEFEiExURQiQWGB/8QAFAEBAAAAAAAAAAAAAAAAAAAAAP/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AOjyfIShL8es2nnd/SjC9drO0kkoyx79s74yXxevyMhSawSNjF6U8hCMJgJdZyM7MzPv5QemhlGaIZB8E2oseOjKKnGJecRBpYrxWA6ZB1lPX42rCfUMff8AaIgrEGFsbf6+oiIP/9k=",
+      "images": {
+        "base": "assets/artwork/pen-art-7/",
+        "formats": {
+          "avif": [
+            {
+              "width": 320,
+              "file": "pen-art-7/pen-art-7-320.avif",
+              "bytes": 25475
+            },
+            {
+              "width": 640,
+              "file": "pen-art-7/pen-art-7-640.avif",
+              "bytes": 63739
+            },
+            {
+              "width": 960,
+              "file": "pen-art-7/pen-art-7-960.avif",
+              "bytes": 89402
+            }
+          ],
+          "webp": [
+            {
+              "width": 320,
+              "file": "pen-art-7/pen-art-7-320.webp",
+              "bytes": 29676
+            },
+            {
+              "width": 640,
+              "file": "pen-art-7/pen-art-7-640.webp",
+              "bytes": 81526
+            },
+            {
+              "width": 960,
+              "file": "pen-art-7/pen-art-7-960.webp",
+              "bytes": 120838
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 320,
+              "file": "pen-art-7/pen-art-7-320.jpg",
+              "bytes": 40118
+            },
+            {
+              "width": 640,
+              "file": "pen-art-7/pen-art-7-640.jpg",
+              "bytes": 103803
+            },
+            {
+              "width": 960,
+              "file": "pen-art-7/pen-art-7-960.jpg",
+              "bytes": 190427
+            }
+          ]
+        },
+        "full": "assets/artwork/pen-art-7/pen-art-7-full.jpg",
+        "master": null
+      },
+      "original": {
+        "available": true,
+        "minor": 380000,
+        "acquiredYear": null
+      },
+      "edition": {
+        "size": 25,
+        "sold": 0
+      },
+      "rooms": [
+        "pen-art"
+      ]
+    },
+    {
+      "slug": "pen-art-8",
+      "title": "Complex Minds",
+      "seriesId": "pen-art",
+      "seriesName": "Pen Art",
+      "year": 2019,
+      "medium": "Pen and ink on paper",
+      "statement": "Pen and ink works that move beyond portraiture — skulls, eagles, figures, and symbols drawn in a single committed medium. The pen does not forgive.",
+      "note": "\"Artists are simple people with complex minds.\"",
+      "dimensionsCm": {
+        "width": 70,
+        "height": 70
+      },
+      "pixels": {
+        "width": 640,
+        "height": 640
+      },
+      "aspectRatio": 1,
+      "megapixels": 0.41,
+      "palette": [
+        {
+          "hex": "#050608",
+          "weight": 0.4,
+          "hue": 220,
+          "chroma": 0.012,
+          "lightness": 0.025
+        },
+        {
+          "hex": "#e5eef5",
+          "weight": 0.2,
+          "hue": 206,
+          "chroma": 0.063,
+          "lightness": 0.929
+        },
+        {
+          "hex": "#dfeaf0",
+          "weight": 0.1,
+          "hue": 201,
+          "chroma": 0.067,
+          "lightness": 0.908
+        },
+        {
+          "hex": "#ced5da",
+          "weight": 0.1,
+          "hue": 205,
+          "chroma": 0.047,
+          "lightness": 0.831
+        },
+        {
+          "hex": "#bfc2c7",
+          "weight": 0.1,
+          "hue": 217,
+          "chroma": 0.031,
+          "lightness": 0.765
+        },
+        {
+          "hex": "#c6ccd0",
+          "weight": 0.1,
+          "hue": 204,
+          "chroma": 0.039,
+          "lightness": 0.796
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAUABQDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAUGAwT/xAAnEAABAwIEBQUAAAAAAAAAAAABAAIDBBEFBiGxEhNBcXMiNFNywf/EABQBAQAAAAAAAAAAAAAAAAAAAAH/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwDlgo4sIqBxFp5lwR2Ctw1PNYHDQnpdR8vND8MnaeryNOwVKlljkd6QQW6OBSGRrda2fyO3RK33s/kduiCt5dJFDLb5PwL2ttG5xaAC43KIkMtVa1U33duiIgv/2Q==",
+      "images": {
+        "base": "assets/artwork/pen-art-8/",
+        "formats": {
+          "avif": [
+            {
+              "width": 320,
+              "file": "pen-art-8/pen-art-8-320.avif",
+              "bytes": 8565
+            },
+            {
+              "width": 640,
+              "file": "pen-art-8/pen-art-8-640.avif",
+              "bytes": 24290
+            },
+            {
+              "width": 960,
+              "file": "pen-art-8/pen-art-8-960.avif",
+              "bytes": 35772
+            }
+          ],
+          "webp": [
+            {
+              "width": 320,
+              "file": "pen-art-8/pen-art-8-320.webp",
+              "bytes": 9640
+            },
+            {
+              "width": 640,
+              "file": "pen-art-8/pen-art-8-640.webp",
+              "bytes": 29910
+            },
+            {
+              "width": 960,
+              "file": "pen-art-8/pen-art-8-960.webp",
+              "bytes": 47154
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 320,
+              "file": "pen-art-8/pen-art-8-320.jpg",
+              "bytes": 16489
+            },
+            {
+              "width": 640,
+              "file": "pen-art-8/pen-art-8-640.jpg",
+              "bytes": 43089
+            },
+            {
+              "width": 960,
+              "file": "pen-art-8/pen-art-8-960.jpg",
+              "bytes": 83684
+            }
+          ]
+        },
+        "full": "assets/artwork/pen-art-8/pen-art-8-full.jpg",
+        "master": null
+      },
+      "original": {
+        "available": true,
+        "minor": 380000,
+        "acquiredYear": null
+      },
+      "edition": {
+        "size": 25,
+        "sold": 0
+      },
+      "rooms": [
+        "pen-art"
+      ]
+    },
+    {
+      "slug": "pen-portrait-1",
+      "title": "Jake Gyllenhaal",
+      "seriesId": "pen-portrait",
+      "seriesName": "Pen Portraits",
+      "year": 2024,
+      "medium": "Ball-point pen and ink on paper",
+      "statement": "Ball-point and ink pen portraits — the irreversibility of ink is its discipline. Every stroke commits.",
+      "note": "Pen sketch portrait. Ball-point on paper.",
+      "dimensionsCm": {
+        "width": 70,
+        "height": 70
+      },
+      "pixels": {
+        "width": 640,
+        "height": 640
+      },
+      "aspectRatio": 1,
+      "megapixels": 0.41,
+      "palette": [
+        {
+          "hex": "#e0ded3",
+          "weight": 0.17,
+          "hue": 51,
+          "chroma": 0.051,
           "lightness": 0.853
         },
         {
-          "hex": "#0b1416",
-          "weight": 0.1656,
-          "hue": 212.17,
-          "chroma": 0.0142,
-          "lightness": 0.1853
+          "hex": "#dbd7cc",
+          "weight": 0.17,
+          "hue": 44,
+          "chroma": 0.059,
+          "lightness": 0.829
         },
         {
-          "hex": "#7e8f7f",
-          "weight": 0.1116,
-          "hue": 146.63,
-          "chroma": 0.0315,
-          "lightness": 0.6322
+          "hex": "#cfcbc0",
+          "weight": 0.17,
+          "hue": 44,
+          "chroma": 0.059,
+          "lightness": 0.782
         },
         {
-          "hex": "#243331",
-          "weight": 0.1055,
-          "hue": 184.34,
-          "chroma": 0.0211,
-          "lightness": 0.3073
+          "hex": "#d7d3c8",
+          "weight": 0.17,
+          "hue": 44,
+          "chroma": 0.059,
+          "lightness": 0.814
         },
         {
-          "hex": "#506259",
-          "weight": 0.0777,
-          "hue": 163.6,
-          "chroma": 0.026,
-          "lightness": 0.478
+          "hex": "#e3e3db",
+          "weight": 0.17,
+          "hue": 61,
+          "chroma": 0.031,
+          "lightness": 0.875
+        },
+        {
+          "hex": "#302257",
+          "weight": 0.17,
+          "hue": 256,
+          "chroma": 0.208,
+          "lightness": 0.237
         }
       ],
-      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAMFBgEE/8QAIBAAAQUAAgIDAAAAAAAAAAAAAQACAwQREiEFIlFhcf/EABUBAQEAAAAAAAAAAAAAAAAAAAEC/8QAFREBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhEDEQA/AOeErSMrlshw6p7lV4LXtJdimoSxSs1h3Akj5OfoDx+0JiKtJI6EFwOovRG08eziILO0fIOqVS5nelXUdqWaNuNGELKxd1B+q8oucJmgE5xTRFsyPG9kohJ+UQX/2Q==",
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAUABQDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAQFAQP/xAAmEAACAgEEAQIHAAAAAAAAAAABAgADEQQFEjEhE2IUIkJRYaGx/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAIB/8QAFxEBAQEBAAAAAAAAAAAAAAAAAAERIf/aAAwDAQACEQMRAD8Av3TUPTWiVHi1rceZ+mQVXPp2RxrGvBYB1PWD4zKd2sRa68sPUDgqp7P3mf8AGfIWcA1ghmwMYGepUnBvxJ69XRagdLUIP5xEhrPOz6e1+T2XZ7zyGf5PZto09qBHe0ge7v8AURLtY4uz6UDGbPHuiIjaP//Z",
       "images": {
-        "base": "assets/artwork/jali-4/",
+        "base": "assets/artwork/pen-portrait-1/",
         "formats": {
           "avif": [
             {
               "width": 320,
-              "file": "jali-4/jali-4-320.avif",
-              "bytes": 18421
+              "file": "pen-portrait-1/pen-portrait-1-320.avif",
+              "bytes": 16845
             },
             {
               "width": 640,
-              "file": "jali-4/jali-4-640.avif",
-              "bytes": 55484
+              "file": "pen-portrait-1/pen-portrait-1-640.avif",
+              "bytes": 61464
             },
             {
               "width": 960,
-              "file": "jali-4/jali-4-960.avif",
-              "bytes": 95512
-            },
-            {
-              "width": 1280,
-              "file": "jali-4/jali-4-1280.avif",
-              "bytes": 135011
-            },
-            {
-              "width": 1920,
-              "file": "jali-4/jali-4-1920.avif",
-              "bytes": 208010
-            },
-            {
-              "width": 2560,
-              "file": "jali-4/jali-4-2560.avif",
-              "bytes": 282847
+              "file": "pen-portrait-1/pen-portrait-1-960.avif",
+              "bytes": 91436
             }
           ],
           "webp": [
             {
               "width": 320,
-              "file": "jali-4/jali-4-320.webp",
-              "bytes": 20096
+              "file": "pen-portrait-1/pen-portrait-1-320.webp",
+              "bytes": 19644
             },
             {
               "width": 640,
-              "file": "jali-4/jali-4-640.webp",
-              "bytes": 60836
+              "file": "pen-portrait-1/pen-portrait-1-640.webp",
+              "bytes": 75496
             },
             {
               "width": 960,
-              "file": "jali-4/jali-4-960.webp",
-              "bytes": 114982
-            },
-            {
-              "width": 1280,
-              "file": "jali-4/jali-4-1280.webp",
-              "bytes": 164774
-            },
-            {
-              "width": 1920,
-              "file": "jali-4/jali-4-1920.webp",
-              "bytes": 279926
-            },
-            {
-              "width": 2560,
-              "file": "jali-4/jali-4-2560.webp",
-              "bytes": 410848
+              "file": "pen-portrait-1/pen-portrait-1-960.webp",
+              "bytes": 120264
             }
           ],
           "jpeg": [
             {
               "width": 320,
-              "file": "jali-4/jali-4-320.jpg",
-              "bytes": 29064
+              "file": "pen-portrait-1/pen-portrait-1-320.jpg",
+              "bytes": 27455
             },
             {
               "width": 640,
-              "file": "jali-4/jali-4-640.jpg",
-              "bytes": 93911
+              "file": "pen-portrait-1/pen-portrait-1-640.jpg",
+              "bytes": 90783
             },
             {
               "width": 960,
-              "file": "jali-4/jali-4-960.jpg",
-              "bytes": 185849
-            },
-            {
-              "width": 1280,
-              "file": "jali-4/jali-4-1280.jpg",
-              "bytes": 293182
-            },
-            {
-              "width": 1920,
-              "file": "jali-4/jali-4-1920.jpg",
-              "bytes": 529823
-            },
-            {
-              "width": 2560,
-              "file": "jali-4/jali-4-2560.jpg",
-              "bytes": 794039
+              "file": "pen-portrait-1/pen-portrait-1-960.jpg",
+              "bytes": 175447
             }
           ]
         },
-        "full": "assets/artwork/jali-4/jali-4-full.jpg",
+        "full": "assets/artwork/pen-portrait-1/pen-portrait-1-full.jpg",
         "master": null
       },
       "original": {
         "available": true,
-        "minor": 720000,
-        "acquiredYear": null
-      },
-      "edition": {
-        "size": 30,
-        "sold": 0
-      },
-      "rooms": [
-        "jali"
-      ]
-    },
-    {
-      "slug": "strata-1",
-      "title": "Strata no. 1",
-      "seriesId": "strata",
-      "seriesName": "Strata",
-      "year": 2019,
-      "medium": "Generative pigment and mineral wash, archival cotton rag",
-      "statement": "A place remembered as a section cut through it: season pressed on season, and one line where the weight of it changes. The beds are never level - they pinch, they slip, they are cut off by whatever came after - and water finds its way down through them, staining whatever it passes on the way.",
-      "note": "The bands are not measured. They were laid in over four months at whatever height the previous band had dried to, which is why they narrow towards the top.",
-      "dimensionsCm": {
-        "width": 120,
-        "height": 91
-      },
-      "pixels": {
-        "width": 3600,
-        "height": 2727
-      },
-      "aspectRatio": 1.320132,
-      "megapixels": 9.82,
-      "palette": [
-        {
-          "hex": "#d0ba8a",
-          "weight": 0.278199241365542,
-          "hue": 86.44,
-          "chroma": 0.0686,
-          "lightness": 0.7951
-        },
-        {
-          "hex": "#2a1c0e",
-          "weight": 0.2282890796566181,
-          "hue": 61.97,
-          "chroma": 0.033,
-          "lightness": 0.2397
-        },
-        {
-          "hex": "#ac9065",
-          "weight": 0.13790177680175683,
-          "hue": 77.11,
-          "chroma": 0.0673,
-          "lightness": 0.6684
-        },
-        {
-          "hex": "#71593e",
-          "weight": 0.13291076063086443,
-          "hue": 69.41,
-          "chroma": 0.0507,
-          "lightness": 0.4811
-        },
-        {
-          "hex": "#ded6c2",
-          "weight": 0.12727091235775603,
-          "hue": 88.16,
-          "chroma": 0.0279,
-          "lightness": 0.8759
-        },
-        {
-          "hex": "#846b4c",
-          "weight": 0.09542822918746256,
-          "hue": 71.68,
-          "chroma": 0.0549,
-          "lightness": 0.5439
-        }
-      ],
-      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAPABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAIGBf/EACAQAAEEAQQDAAAAAAAAAAAAAAEAAgMRFAQSIXFBQlP/xAAVAQEBAAAAAAAAAAAAAAAAAAAAA//EABcRAQEBAQAAAAAAAAAAAAAAAAABESH/2gAMAwEAAhEDEQA/ANVskjRw8HtLu1B9wFLZZAsyPS58gqpX9KGVXipqfzIhTWbN9nITKP/Z",
-      "images": {
-        "base": "assets/artwork/strata-1/",
-        "formats": {
-          "avif": [
-            {
-              "width": 320,
-              "file": "strata-1/strata-1-320.avif",
-              "bytes": 3596
-            },
-            {
-              "width": 640,
-              "file": "strata-1/strata-1-640.avif",
-              "bytes": 7931
-            },
-            {
-              "width": 960,
-              "file": "strata-1/strata-1-960.avif",
-              "bytes": 14187
-            },
-            {
-              "width": 1280,
-              "file": "strata-1/strata-1-1280.avif",
-              "bytes": 22699
-            },
-            {
-              "width": 1920,
-              "file": "strata-1/strata-1-1920.avif",
-              "bytes": 43094
-            },
-            {
-              "width": 2560,
-              "file": "strata-1/strata-1-2560.avif",
-              "bytes": 65693
-            }
-          ],
-          "webp": [
-            {
-              "width": 320,
-              "file": "strata-1/strata-1-320.webp",
-              "bytes": 4674
-            },
-            {
-              "width": 640,
-              "file": "strata-1/strata-1-640.webp",
-              "bytes": 11740
-            },
-            {
-              "width": 960,
-              "file": "strata-1/strata-1-960.webp",
-              "bytes": 21550
-            },
-            {
-              "width": 1280,
-              "file": "strata-1/strata-1-1280.webp",
-              "bytes": 34838
-            },
-            {
-              "width": 1920,
-              "file": "strata-1/strata-1-1920.webp",
-              "bytes": 67022
-            },
-            {
-              "width": 2560,
-              "file": "strata-1/strata-1-2560.webp",
-              "bytes": 109060
-            }
-          ],
-          "jpeg": [
-            {
-              "width": 320,
-              "file": "strata-1/strata-1-320.jpg",
-              "bytes": 9501
-            },
-            {
-              "width": 640,
-              "file": "strata-1/strata-1-640.jpg",
-              "bytes": 26653
-            },
-            {
-              "width": 960,
-              "file": "strata-1/strata-1-960.jpg",
-              "bytes": 52624
-            },
-            {
-              "width": 1280,
-              "file": "strata-1/strata-1-1280.jpg",
-              "bytes": 87233
-            },
-            {
-              "width": 1920,
-              "file": "strata-1/strata-1-1920.jpg",
-              "bytes": 172724
-            },
-            {
-              "width": 2560,
-              "file": "strata-1/strata-1-2560.jpg",
-              "bytes": 280499
-            }
-          ]
-        },
-        "full": "assets/artwork/strata-1/strata-1-full.jpg",
-        "master": null
-      },
-      "original": {
-        "available": true,
-        "minor": 890000,
+        "minor": 380000,
         "acquiredYear": null
       },
       "edition": {
@@ -2954,179 +2585,134 @@ export const catalogue = {
         "sold": 0
       },
       "rooms": [
-        "strata"
+        "pen-portrait"
       ]
     },
     {
-      "slug": "strata-2",
-      "title": "Strata no. 2",
-      "seriesId": "strata",
-      "seriesName": "Strata",
+      "slug": "pen-portrait-2",
+      "title": "Post Malone",
+      "seriesId": "pen-portrait",
+      "seriesName": "Pen Portraits",
       "year": 2021,
-      "medium": "Generative pigment and mineral wash, archival cotton rag",
-      "statement": "A place remembered as a section cut through it: season pressed on season, and one line where the weight of it changes. The beds are never level - they pinch, they slip, they are cut off by whatever came after - and water finds its way down through them, staining whatever it passes on the way.",
-      "note": null,
+      "medium": "Ball-point pen and ink on paper",
+      "statement": "Ball-point and ink pen portraits — the irreversibility of ink is its discipline. Every stroke commits.",
+      "note": "Portrait of Post Malone — vector-style pen work.",
       "dimensionsCm": {
-        "width": 120,
-        "height": 91
+        "width": 70,
+        "height": 70
       },
       "pixels": {
-        "width": 3600,
-        "height": 2727
+        "width": 640,
+        "height": 640
       },
-      "aspectRatio": 1.320132,
-      "megapixels": 9.82,
+      "aspectRatio": 1,
+      "megapixels": 0.41,
       "palette": [
         {
-          "hex": "#556865",
-          "weight": 0.42942703134358157,
-          "hue": 184.42,
-          "chroma": 0.0226,
-          "lightness": 0.4999
+          "hex": "#333136",
+          "weight": 0.29,
+          "hue": 264,
+          "chroma": 0.02,
+          "lightness": 0.202
         },
         {
-          "hex": "#6a7c77",
-          "weight": 0.21715911359552806,
-          "hue": 178.03,
-          "chroma": 0.0225,
-          "lightness": 0.5707
+          "hex": "#323035",
+          "weight": 0.14,
+          "hue": 264,
+          "chroma": 0.02,
+          "lightness": 0.198
         },
         {
-          "hex": "#485654",
-          "weight": 0.1459373128368936,
-          "hue": 187,
-          "chroma": 0.0179,
-          "lightness": 0.4405
+          "hex": "#3c3940",
+          "weight": 0.14,
+          "hue": 266,
+          "chroma": 0.027,
+          "lightness": 0.237
         },
         {
-          "hex": "#d4d5cd",
-          "weight": 0.10660810541026153,
-          "hue": 112.38,
-          "chroma": 0.0109,
-          "lightness": 0.8705
+          "hex": "#343237",
+          "weight": 0.14,
+          "hue": 264,
+          "chroma": 0.02,
+          "lightness": 0.206
         },
         {
-          "hex": "#b2b8af",
-          "weight": 0.06628069474945099,
-          "hue": 131.81,
-          "chroma": 0.0141,
-          "lightness": 0.7748
+          "hex": "#191921",
+          "weight": 0.14,
+          "hue": 240,
+          "chroma": 0.031,
+          "lightness": 0.114
         },
         {
-          "hex": "#272c2b",
-          "weight": 0.03458774206428429,
-          "hue": 193.3,
-          "chroma": 0.0068,
-          "lightness": 0.2871
+          "hex": "#ca4f4e",
+          "weight": 0.14,
+          "hue": 0,
+          "chroma": 0.486,
+          "lightness": 0.549
         }
       ],
-      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAPABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAEEAgX/xAAeEAACAgEFAQAAAAAAAAAAAAAAAQIRAwQSITNRkf/EABUBAQEAAAAAAAAAAAAAAAAAAAAC/8QAFREBAQAAAAAAAAAAAAAAAAAAABH/2gAMAwEAAhEDEQA/AHj17Ua2UaWuviSf05yn6O75ERVjzxvrAh3v0AV//9k=",
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAUABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAIEA//EACMQAAICAQQBBQEAAAAAAAAAAAECABEDBBIhMRMiQlFSobH/xAAXAQEBAQEAAAAAAAAAAAAAAAACAwAB/8QAGhEBAQACAwAAAAAAAAAAAAAAAAECMREiQf/aAAwDAQACEQMRAD8Ax4cgTS7Ao3vkq6sgVzKVxgyI5UshIDBhfc44Xbw0Ptf5LXlveoDckj4nePVccernmA8z1x6j/YkO+52Y9k2YmSMDlaPe02AZp12ofMFDBRRPURFNwrpgLEGIiGi//9k=",
       "images": {
-        "base": "assets/artwork/strata-2/",
+        "base": "assets/artwork/pen-portrait-2/",
         "formats": {
           "avif": [
             {
               "width": 320,
-              "file": "strata-2/strata-2-320.avif",
-              "bytes": 2548
+              "file": "pen-portrait-2/pen-portrait-2-320.avif",
+              "bytes": 17007
             },
             {
               "width": 640,
-              "file": "strata-2/strata-2-640.avif",
-              "bytes": 6525
+              "file": "pen-portrait-2/pen-portrait-2-640.avif",
+              "bytes": 51006
             },
             {
               "width": 960,
-              "file": "strata-2/strata-2-960.avif",
-              "bytes": 13663
-            },
-            {
-              "width": 1280,
-              "file": "strata-2/strata-2-1280.avif",
-              "bytes": 22951
-            },
-            {
-              "width": 1920,
-              "file": "strata-2/strata-2-1920.avif",
-              "bytes": 43421
-            },
-            {
-              "width": 2560,
-              "file": "strata-2/strata-2-2560.avif",
-              "bytes": 68993
+              "file": "pen-portrait-2/pen-portrait-2-960.avif",
+              "bytes": 77632
             }
           ],
           "webp": [
             {
               "width": 320,
-              "file": "strata-2/strata-2-320.webp",
-              "bytes": 3594
+              "file": "pen-portrait-2/pen-portrait-2-320.webp",
+              "bytes": 18086
             },
             {
               "width": 640,
-              "file": "strata-2/strata-2-640.webp",
-              "bytes": 10292
+              "file": "pen-portrait-2/pen-portrait-2-640.webp",
+              "bytes": 52598
             },
             {
               "width": 960,
-              "file": "strata-2/strata-2-960.webp",
-              "bytes": 21248
-            },
-            {
-              "width": 1280,
-              "file": "strata-2/strata-2-1280.webp",
-              "bytes": 35472
-            },
-            {
-              "width": 1920,
-              "file": "strata-2/strata-2-1920.webp",
-              "bytes": 71524
-            },
-            {
-              "width": 2560,
-              "file": "strata-2/strata-2-2560.webp",
-              "bytes": 118158
+              "file": "pen-portrait-2/pen-portrait-2-960.webp",
+              "bytes": 75982
             }
           ],
           "jpeg": [
             {
               "width": 320,
-              "file": "strata-2/strata-2-320.jpg",
-              "bytes": 7575
+              "file": "pen-portrait-2/pen-portrait-2-320.jpg",
+              "bytes": 26814
             },
             {
               "width": 640,
-              "file": "strata-2/strata-2-640.jpg",
-              "bytes": 24178
+              "file": "pen-portrait-2/pen-portrait-2-640.jpg",
+              "bytes": 72400
             },
             {
               "width": 960,
-              "file": "strata-2/strata-2-960.jpg",
-              "bytes": 51539
-            },
-            {
-              "width": 1280,
-              "file": "strata-2/strata-2-1280.jpg",
-              "bytes": 87732
-            },
-            {
-              "width": 1920,
-              "file": "strata-2/strata-2-1920.jpg",
-              "bytes": 179052
-            },
-            {
-              "width": 2560,
-              "file": "strata-2/strata-2-2560.jpg",
-              "bytes": 301990
+              "file": "pen-portrait-2/pen-portrait-2-960.jpg",
+              "bytes": 147078
             }
           ]
         },
-        "full": "assets/artwork/strata-2/strata-2-full.jpg",
+        "full": "assets/artwork/pen-portrait-2/pen-portrait-2-full.jpg",
         "master": null
       },
       "original": {
         "available": true,
-        "minor": 890000,
+        "minor": 380000,
         "acquiredYear": null
       },
       "edition": {
@@ -3134,179 +2720,134 @@ export const catalogue = {
         "sold": 0
       },
       "rooms": [
-        "strata"
+        "pen-portrait"
       ]
     },
     {
-      "slug": "strata-3",
-      "title": "Strata no. 3",
-      "seriesId": "strata",
-      "seriesName": "Strata",
-      "year": 2023,
-      "medium": "Generative pigment and mineral wash, archival cotton rag",
-      "statement": "A place remembered as a section cut through it: season pressed on season, and one line where the weight of it changes. The beds are never level - they pinch, they slip, they are cut off by whatever came after - and water finds its way down through them, staining whatever it passes on the way.",
-      "note": null,
+      "slug": "pencil-portrait-1",
+      "title": "Mother's Day Portrait",
+      "seriesId": "pencil-portrait",
+      "seriesName": "Pencil Portraits",
+      "year": 2026,
+      "medium": "Graphite and pencil on cartridge paper",
+      "statement": "Graphite and pencil portraits — each line a decision about what to leave in and what to leave out. The face rendered not as it is but as it is remembered: the expression held, the light caught, the angle chosen.",
+      "note": "Not just a sketch, a little piece of my heart on paper for the woman who means everything.",
       "dimensionsCm": {
-        "width": 120,
-        "height": 91
+        "width": 53,
+        "height": 70
       },
       "pixels": {
-        "width": 3600,
-        "height": 2727
+        "width": 480,
+        "height": 640
       },
-      "aspectRatio": 1.320132,
-      "megapixels": 9.82,
+      "aspectRatio": 0.75,
+      "megapixels": 0.31,
       "palette": [
         {
-          "hex": "#dcd8ce",
-          "weight": 0.4040726691954482,
-          "hue": 88.23,
-          "chroma": 0.0141,
-          "lightness": 0.8837
+          "hex": "#4d4c48",
+          "weight": 0.38,
+          "hue": 47,
+          "chroma": 0.02,
+          "lightness": 0.292
         },
         {
-          "hex": "#cfcabf",
-          "weight": 0.22050309443002594,
-          "hue": 86.7,
-          "chroma": 0.0163,
-          "lightness": 0.8402
+          "hex": "#a59f95",
+          "weight": 0.13,
+          "hue": 37,
+          "chroma": 0.063,
+          "lightness": 0.616
         },
         {
-          "hex": "#544c40",
-          "weight": 0.16041125973248152,
-          "hue": 76.46,
-          "chroma": 0.0223,
-          "lightness": 0.4209
+          "hex": "#d0ccc1",
+          "weight": 0.13,
+          "hue": 44,
+          "chroma": 0.059,
+          "lightness": 0.786
         },
         {
-          "hex": "#241d15",
-          "weight": 0.09597724096626073,
-          "hue": 72.51,
-          "chroma": 0.0181,
-          "lightness": 0.2375
+          "hex": "#aeaa9f",
+          "weight": 0.13,
+          "hue": 44,
+          "chroma": 0.059,
+          "lightness": 0.653
         },
         {
-          "hex": "#a79881",
-          "weight": 0.06054102615292473,
-          "hue": 79.73,
-          "chroma": 0.0378,
-          "lightness": 0.6874
+          "hex": "#2b2a26",
+          "weight": 0.13,
+          "hue": 47,
+          "chroma": 0.02,
+          "lightness": 0.159
         },
         {
-          "hex": "#726654",
-          "weight": 0.05849470952285885,
-          "hue": 76.62,
-          "chroma": 0.0315,
-          "lightness": 0.5166
+          "hex": "#bbb2a9",
+          "weight": 0.13,
+          "hue": 30,
+          "chroma": 0.071,
+          "lightness": 0.698
         }
       ],
-      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAPABQDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAUCBAb/xAAgEAACAQMEAwAAAAAAAAAAAAABAgADBBEFBiEiEjEz/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAL/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwB6LlB7BkjcLjhTMsut3APIBlmlrtTHZRIUdNc9vm0IjbcTA48IQP/Z",
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAUAA8DASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAIEBf/EACIQAAICAgIABwAAAAAAAAAAAAECAwQAERIhEyMxQVFhwf/EABUBAQEAAAAAAAAAAAAAAAAAAAAB/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8AS2J3upFHKyKVB6Os1aZJh0zsxB1tvXM57kbWPD4nyyRy+8oqvKJ0AkBjbltevzIpXpwvaQkEctlgPc5bDUhgPJFO/kneGGB//9k=",
       "images": {
-        "base": "assets/artwork/strata-3/",
+        "base": "assets/artwork/pencil-portrait-1/",
         "formats": {
           "avif": [
             {
               "width": 320,
-              "file": "strata-3/strata-3-320.avif",
-              "bytes": 3193
+              "file": "pencil-portrait-1/pencil-portrait-1-320.avif",
+              "bytes": 14990
             },
             {
               "width": 640,
-              "file": "strata-3/strata-3-640.avif",
-              "bytes": 7856
+              "file": "pencil-portrait-1/pencil-portrait-1-640.avif",
+              "bytes": 35168
             },
             {
               "width": 960,
-              "file": "strata-3/strata-3-960.avif",
-              "bytes": 14577
-            },
-            {
-              "width": 1280,
-              "file": "strata-3/strata-3-1280.avif",
-              "bytes": 22668
-            },
-            {
-              "width": 1920,
-              "file": "strata-3/strata-3-1920.avif",
-              "bytes": 40807
-            },
-            {
-              "width": 2560,
-              "file": "strata-3/strata-3-2560.avif",
-              "bytes": 61970
+              "file": "pencil-portrait-1/pencil-portrait-1-960.avif",
+              "bytes": 46894
             }
           ],
           "webp": [
             {
               "width": 320,
-              "file": "strata-3/strata-3-320.webp",
-              "bytes": 4168
+              "file": "pencil-portrait-1/pencil-portrait-1-320.webp",
+              "bytes": 17158
             },
             {
               "width": 640,
-              "file": "strata-3/strata-3-640.webp",
-              "bytes": 11192
+              "file": "pencil-portrait-1/pencil-portrait-1-640.webp",
+              "bytes": 38862
             },
             {
               "width": 960,
-              "file": "strata-3/strata-3-960.webp",
-              "bytes": 21718
-            },
-            {
-              "width": 1280,
-              "file": "strata-3/strata-3-1280.webp",
-              "bytes": 34334
-            },
-            {
-              "width": 1920,
-              "file": "strata-3/strata-3-1920.webp",
-              "bytes": 65088
-            },
-            {
-              "width": 2560,
-              "file": "strata-3/strata-3-2560.webp",
-              "bytes": 101748
+              "file": "pencil-portrait-1/pencil-portrait-1-960.webp",
+              "bytes": 57030
             }
           ],
           "jpeg": [
             {
               "width": 320,
-              "file": "strata-3/strata-3-320.jpg",
-              "bytes": 8838
+              "file": "pencil-portrait-1/pencil-portrait-1-320.jpg",
+              "bytes": 26929
             },
             {
               "width": 640,
-              "file": "strata-3/strata-3-640.jpg",
-              "bytes": 26529
+              "file": "pencil-portrait-1/pencil-portrait-1-640.jpg",
+              "bytes": 74993
             },
             {
               "width": 960,
-              "file": "strata-3/strata-3-960.jpg",
-              "bytes": 52208
-            },
-            {
-              "width": 1280,
-              "file": "strata-3/strata-3-1280.jpg",
-              "bytes": 84056
-            },
-            {
-              "width": 1920,
-              "file": "strata-3/strata-3-1920.jpg",
-              "bytes": 163346
-            },
-            {
-              "width": 2560,
-              "file": "strata-3/strata-3-2560.jpg",
-              "bytes": 267741
+              "file": "pencil-portrait-1/pencil-portrait-1-960.jpg",
+              "bytes": 124551
             }
           ]
         },
-        "full": "assets/artwork/strata-3/strata-3-full.jpg",
+        "full": "assets/artwork/pencil-portrait-1/pencil-portrait-1-full.jpg",
         "master": null
       },
       "original": {
         "available": true,
-        "minor": 890000,
+        "minor": 380000,
         "acquiredYear": null
       },
       "edition": {
@@ -3314,907 +2855,547 @@ export const catalogue = {
         "sold": 0
       },
       "rooms": [
-        "strata"
+        "pencil-portrait"
       ]
     },
     {
-      "slug": "strata-4",
-      "title": "Strata no. 4",
-      "seriesId": "strata",
-      "seriesName": "Strata",
-      "year": 2023,
-      "medium": "Generative pigment and mineral wash, archival cotton rag",
-      "statement": "A place remembered as a section cut through it: season pressed on season, and one line where the weight of it changes. The beds are never level - they pinch, they slip, they are cut off by whatever came after - and water finds its way down through them, staining whatever it passes on the way.",
-      "note": null,
-      "dimensionsCm": {
-        "width": 120,
-        "height": 91
-      },
-      "pixels": {
-        "width": 3600,
-        "height": 2727
-      },
-      "aspectRatio": 1.320132,
-      "megapixels": 9.82,
-      "palette": [
-        {
-          "hex": "#3e4335",
-          "weight": 0.2622778997803953,
-          "hue": 124.2,
-          "chroma": 0.0233,
-          "lightness": 0.3732
-        },
-        {
-          "hex": "#24271f",
-          "weight": 0.24900179676582151,
-          "hue": 124.63,
-          "chroma": 0.0158,
-          "lightness": 0.2662
-        },
-        {
-          "hex": "#555947",
-          "weight": 0.19629666600119786,
-          "hue": 117.94,
-          "chroma": 0.0284,
-          "lightness": 0.455
-        },
-        {
-          "hex": "#060602",
-          "weight": 0.15527051307646236,
-          "hue": 109.26,
-          "chroma": 0.0151,
-          "lightness": 0.1205
-        },
-        {
-          "hex": "#88886e",
-          "weight": 0.075464164503893,
-          "hue": 107.08,
-          "chroma": 0.0374,
-          "lightness": 0.6186
-        },
-        {
-          "hex": "#c3c0aa",
-          "weight": 0.061688959872229984,
-          "hue": 99.53,
-          "chroma": 0.0297,
-          "lightness": 0.8046
-        }
-      ],
-      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAPABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAUCBP/EACEQAAIBAgYDAAAAAAAAAAAAAAABAgMSBAURFCIxQlFh/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAL/xAAVEQEBAAAAAAAAAAAAAAAAAAAAEf/aAAwDAQACEQMRAD8A4YY+o9ORqWYT+MhtSXUmLqi6kTBY38/SBFuqvyAg/9k=",
-      "images": {
-        "base": "assets/artwork/strata-4/",
-        "formats": {
-          "avif": [
-            {
-              "width": 320,
-              "file": "strata-4/strata-4-320.avif",
-              "bytes": 3701
-            },
-            {
-              "width": 640,
-              "file": "strata-4/strata-4-640.avif",
-              "bytes": 8884
-            },
-            {
-              "width": 960,
-              "file": "strata-4/strata-4-960.avif",
-              "bytes": 17148
-            },
-            {
-              "width": 1280,
-              "file": "strata-4/strata-4-1280.avif",
-              "bytes": 28259
-            },
-            {
-              "width": 1920,
-              "file": "strata-4/strata-4-1920.avif",
-              "bytes": 55070
-            },
-            {
-              "width": 2560,
-              "file": "strata-4/strata-4-2560.avif",
-              "bytes": 84512
-            }
-          ],
-          "webp": [
-            {
-              "width": 320,
-              "file": "strata-4/strata-4-320.webp",
-              "bytes": 5014
-            },
-            {
-              "width": 640,
-              "file": "strata-4/strata-4-640.webp",
-              "bytes": 13920
-            },
-            {
-              "width": 960,
-              "file": "strata-4/strata-4-960.webp",
-              "bytes": 26370
-            },
-            {
-              "width": 1280,
-              "file": "strata-4/strata-4-1280.webp",
-              "bytes": 43312
-            },
-            {
-              "width": 1920,
-              "file": "strata-4/strata-4-1920.webp",
-              "bytes": 81716
-            },
-            {
-              "width": 2560,
-              "file": "strata-4/strata-4-2560.webp",
-              "bytes": 126028
-            }
-          ],
-          "jpeg": [
-            {
-              "width": 320,
-              "file": "strata-4/strata-4-320.jpg",
-              "bytes": 9537
-            },
-            {
-              "width": 640,
-              "file": "strata-4/strata-4-640.jpg",
-              "bytes": 29496
-            },
-            {
-              "width": 960,
-              "file": "strata-4/strata-4-960.jpg",
-              "bytes": 60242
-            },
-            {
-              "width": 1280,
-              "file": "strata-4/strata-4-1280.jpg",
-              "bytes": 99752
-            },
-            {
-              "width": 1920,
-              "file": "strata-4/strata-4-1920.jpg",
-              "bytes": 197102
-            },
-            {
-              "width": 2560,
-              "file": "strata-4/strata-4-2560.jpg",
-              "bytes": 314832
-            }
-          ]
-        },
-        "full": "assets/artwork/strata-4/strata-4-full.jpg",
-        "master": null
-      },
-      "original": {
-        "available": true,
-        "minor": 890000,
-        "acquiredYear": null
-      },
-      "edition": {
-        "size": 25,
-        "sold": 0
-      },
-      "rooms": [
-        "strata"
-      ]
-    },
-    {
-      "slug": "tally-1",
-      "title": "Tally no. 1",
-      "seriesId": "tally",
-      "seriesName": "Tally",
-      "year": 2023,
-      "medium": "Generative pigment and iron-gall ink on archival cotton rag",
-      "statement": "Someone kept count. Not of anything I can name now - days of rain, sacks carried up from the water, the number of times a door was opened - only the marks are left, made at the same hour by the same hand until the hand tired. The rows lose the ruled line and find it again, and in one place the counting thickens until it stops being counting at all. The rest of the sheet went on living without them: it was folded, it got wet, it dried in a shape.",
-      "note": "One mark a day for the length of a monsoon, made at the same time each morning. There are no numbers in it.",
-      "dimensionsCm": {
-        "width": 29,
-        "height": 38
-      },
-      "pixels": {
-        "width": 2700,
-        "height": 3600
-      },
-      "aspectRatio": 0.75,
-      "megapixels": 9.72,
-      "palette": [
-        {
-          "hex": "#b6b3a0",
-          "weight": 0.33065,
-          "hue": 98.9,
-          "chroma": 0.0272,
-          "lightness": 0.7642
-        },
-        {
-          "hex": "#a5a290",
-          "weight": 0.2828,
-          "hue": 100.16,
-          "chroma": 0.0249,
-          "lightness": 0.7093
-        },
-        {
-          "hex": "#c5c1ac",
-          "weight": 0.28025,
-          "hue": 97.54,
-          "chroma": 0.029,
-          "lightness": 0.8089
-        },
-        {
-          "hex": "#8e8c7d",
-          "weight": 0.0881,
-          "hue": 102.14,
-          "chroma": 0.0219,
-          "lightness": 0.638
-        },
-        {
-          "hex": "#6c675b",
-          "weight": 0.01315,
-          "hue": 87.13,
-          "chroma": 0.019,
-          "lightness": 0.5152
-        },
-        {
-          "hex": "#383934",
-          "weight": 0.00505,
-          "hue": 119.83,
-          "chroma": 0.009,
-          "lightness": 0.3425
-        }
-      ],
-      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAMBAgQF/8QAIBAAAgIBAwUAAAAAAAAAAAAAAAECAyEEMVEREhMyQf/EABcBAQEBAQAAAAAAAAAAAAAAAAABAgP/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwDqeXteSbJKcMBGuM1kY4KKwc2mJwyBqaXABC620tys7XyShd3qBV6jp9AzPcCj/9k=",
-      "images": {
-        "base": "assets/artwork/tally-1/",
-        "formats": {
-          "avif": [
-            {
-              "width": 320,
-              "file": "tally-1/tally-1-320.avif",
-              "bytes": 5766
-            },
-            {
-              "width": 640,
-              "file": "tally-1/tally-1-640.avif",
-              "bytes": 15142
-            },
-            {
-              "width": 960,
-              "file": "tally-1/tally-1-960.avif",
-              "bytes": 28794
-            },
-            {
-              "width": 1280,
-              "file": "tally-1/tally-1-1280.avif",
-              "bytes": 51843
-            },
-            {
-              "width": 1920,
-              "file": "tally-1/tally-1-1920.avif",
-              "bytes": 128958
-            },
-            {
-              "width": 2560,
-              "file": "tally-1/tally-1-2560.avif",
-              "bytes": 287758
-            }
-          ],
-          "webp": [
-            {
-              "width": 320,
-              "file": "tally-1/tally-1-320.webp",
-              "bytes": 6270
-            },
-            {
-              "width": 640,
-              "file": "tally-1/tally-1-640.webp",
-              "bytes": 18260
-            },
-            {
-              "width": 960,
-              "file": "tally-1/tally-1-960.webp",
-              "bytes": 36922
-            },
-            {
-              "width": 1280,
-              "file": "tally-1/tally-1-1280.webp",
-              "bytes": 67432
-            },
-            {
-              "width": 1920,
-              "file": "tally-1/tally-1-1920.webp",
-              "bytes": 178366
-            },
-            {
-              "width": 2560,
-              "file": "tally-1/tally-1-2560.webp",
-              "bytes": 369782
-            }
-          ],
-          "jpeg": [
-            {
-              "width": 320,
-              "file": "tally-1/tally-1-320.jpg",
-              "bytes": 11629
-            },
-            {
-              "width": 640,
-              "file": "tally-1/tally-1-640.jpg",
-              "bytes": 42219
-            },
-            {
-              "width": 960,
-              "file": "tally-1/tally-1-960.jpg",
-              "bytes": 94299
-            },
-            {
-              "width": 1280,
-              "file": "tally-1/tally-1-1280.jpg",
-              "bytes": 170255
-            },
-            {
-              "width": 1920,
-              "file": "tally-1/tally-1-1920.jpg",
-              "bytes": 437231
-            },
-            {
-              "width": 2560,
-              "file": "tally-1/tally-1-2560.jpg",
-              "bytes": 827870
-            }
-          ]
-        },
-        "full": "assets/artwork/tally-1/tally-1-full.jpg",
-        "master": null
-      },
-      "original": {
-        "available": true,
-        "minor": 340000,
-        "acquiredYear": null
-      },
-      "edition": {
-        "size": null,
-        "sold": 0
-      },
-      "rooms": [
-        "tally"
-      ]
-    },
-    {
-      "slug": "tally-2",
-      "title": "Tally no. 2",
-      "seriesId": "tally",
-      "seriesName": "Tally",
-      "year": 2021,
-      "medium": "Generative pigment and iron-gall ink on archival cotton rag",
-      "statement": "Someone kept count. Not of anything I can name now - days of rain, sacks carried up from the water, the number of times a door was opened - only the marks are left, made at the same hour by the same hand until the hand tired. The rows lose the ruled line and find it again, and in one place the counting thickens until it stops being counting at all. The rest of the sheet went on living without them: it was folded, it got wet, it dried in a shape.",
-      "note": null,
-      "dimensionsCm": {
-        "width": 29,
-        "height": 38
-      },
-      "pixels": {
-        "width": 2700,
-        "height": 3600
-      },
-      "aspectRatio": 0.75,
-      "megapixels": 9.72,
-      "palette": [
-        {
-          "hex": "#c2baa0",
-          "weight": 0.29915,
-          "hue": 92.1,
-          "chroma": 0.0361,
-          "lightness": 0.7883
-        },
-        {
-          "hex": "#b6ae95",
-          "weight": 0.27,
-          "hue": 91.67,
-          "chroma": 0.0348,
-          "lightness": 0.7495
-        },
-        {
-          "hex": "#cfc7ad",
-          "weight": 0.1947,
-          "hue": 92.12,
-          "chroma": 0.0362,
-          "lightness": 0.8298
-        },
-        {
-          "hex": "#a69d89",
-          "weight": 0.14865,
-          "hue": 87.21,
-          "chroma": 0.0302,
-          "lightness": 0.6982
-        },
-        {
-          "hex": "#8c8476",
-          "weight": 0.0784,
-          "hue": 80.8,
-          "chroma": 0.0232,
-          "lightness": 0.6168
-        },
-        {
-          "hex": "#5b544e",
-          "weight": 0.0091,
-          "hue": 60.14,
-          "chroma": 0.0134,
-          "lightness": 0.4499
-        }
-      ],
-      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEBQH/xAAdEAADAAIDAQEAAAAAAAAAAAAAAQIDERIhQTFR/8QAFwEBAQEBAAAAAAAAAAAAAAAAAAIBA//EABYRAQEBAAAAAAAAAAAAAAAAAAABEf/aAAwDAQACEQMRAD8A1+D8F1TldjFl10dcK5OKi09gNWPSACOciZRFp+mdDfIollWEXquvoEnJ/oGYP//Z",
-      "images": {
-        "base": "assets/artwork/tally-2/",
-        "formats": {
-          "avif": [
-            {
-              "width": 320,
-              "file": "tally-2/tally-2-320.avif",
-              "bytes": 7779
-            },
-            {
-              "width": 640,
-              "file": "tally-2/tally-2-640.avif",
-              "bytes": 19773
-            },
-            {
-              "width": 960,
-              "file": "tally-2/tally-2-960.avif",
-              "bytes": 36432
-            },
-            {
-              "width": 1280,
-              "file": "tally-2/tally-2-1280.avif",
-              "bytes": 62853
-            },
-            {
-              "width": 1920,
-              "file": "tally-2/tally-2-1920.avif",
-              "bytes": 153458
-            },
-            {
-              "width": 2560,
-              "file": "tally-2/tally-2-2560.avif",
-              "bytes": 332282
-            }
-          ],
-          "webp": [
-            {
-              "width": 320,
-              "file": "tally-2/tally-2-320.webp",
-              "bytes": 8108
-            },
-            {
-              "width": 640,
-              "file": "tally-2/tally-2-640.webp",
-              "bytes": 22490
-            },
-            {
-              "width": 960,
-              "file": "tally-2/tally-2-960.webp",
-              "bytes": 44678
-            },
-            {
-              "width": 1280,
-              "file": "tally-2/tally-2-1280.webp",
-              "bytes": 78916
-            },
-            {
-              "width": 1920,
-              "file": "tally-2/tally-2-1920.webp",
-              "bytes": 195584
-            },
-            {
-              "width": 2560,
-              "file": "tally-2/tally-2-2560.webp",
-              "bytes": 402598
-            }
-          ],
-          "jpeg": [
-            {
-              "width": 320,
-              "file": "tally-2/tally-2-320.jpg",
-              "bytes": 14675
-            },
-            {
-              "width": 640,
-              "file": "tally-2/tally-2-640.jpg",
-              "bytes": 50809
-            },
-            {
-              "width": 960,
-              "file": "tally-2/tally-2-960.jpg",
-              "bytes": 109409
-            },
-            {
-              "width": 1280,
-              "file": "tally-2/tally-2-1280.jpg",
-              "bytes": 191536
-            },
-            {
-              "width": 1920,
-              "file": "tally-2/tally-2-1920.jpg",
-              "bytes": 477347
-            },
-            {
-              "width": 2560,
-              "file": "tally-2/tally-2-2560.jpg",
-              "bytes": 883315
-            }
-          ]
-        },
-        "full": "assets/artwork/tally-2/tally-2-full.jpg",
-        "master": null
-      },
-      "original": {
-        "available": true,
-        "minor": 340000,
-        "acquiredYear": null
-      },
-      "edition": {
-        "size": null,
-        "sold": 0
-      },
-      "rooms": [
-        "tally"
-      ]
-    },
-    {
-      "slug": "tally-3",
-      "title": "Tally no. 3",
-      "seriesId": "tally",
-      "seriesName": "Tally",
-      "year": 2019,
-      "medium": "Generative pigment and iron-gall ink on archival cotton rag",
-      "statement": "Someone kept count. Not of anything I can name now - days of rain, sacks carried up from the water, the number of times a door was opened - only the marks are left, made at the same hour by the same hand until the hand tired. The rows lose the ruled line and find it again, and in one place the counting thickens until it stops being counting at all. The rest of the sheet went on living without them: it was folded, it got wet, it dried in a shape.",
-      "note": null,
-      "dimensionsCm": {
-        "width": 29,
-        "height": 38
-      },
-      "pixels": {
-        "width": 2700,
-        "height": 3600
-      },
-      "aspectRatio": 0.75,
-      "megapixels": 9.72,
-      "palette": [
-        {
-          "hex": "#c6cbc5",
-          "weight": 0.2577,
-          "hue": 138.75,
-          "chroma": 0.0103,
-          "lightness": 0.8361
-        },
-        {
-          "hex": "#d2d7d0",
-          "weight": 0.2334,
-          "hue": 135.6,
-          "chroma": 0.0106,
-          "lightness": 0.8726
-        },
-        {
-          "hex": "#b8bdb7",
-          "weight": 0.1805,
-          "hue": 143.36,
-          "chroma": 0.0098,
-          "lightness": 0.7919
-        },
-        {
-          "hex": "#a9aea9",
-          "weight": 0.1615,
-          "hue": 145.74,
-          "chroma": 0.0085,
-          "lightness": 0.7461
-        },
-        {
-          "hex": "#939593",
-          "weight": 0.14285,
-          "hue": 148.02,
-          "chroma": 0.0046,
-          "lightness": 0.6684
-        },
-        {
-          "hex": "#565758",
-          "weight": 0.02405,
-          "hue": 251.01,
-          "chroma": 0.002,
-          "lightness": 0.4561
-        }
-      ],
-      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAMBAgQF/8QAHhAAAwACAgMBAAAAAAAAAAAAAAECAxEhMQQSIjL/xAAVAQEBAAAAAAAAAAAAAAAAAAAAAf/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AO5PYx/krynwTVfLREZbTdMCWnsAE35FN729DcGVepkrsfj4koc7AogIP//Z",
-      "images": {
-        "base": "assets/artwork/tally-3/",
-        "formats": {
-          "avif": [
-            {
-              "width": 320,
-              "file": "tally-3/tally-3-320.avif",
-              "bytes": 8902
-            },
-            {
-              "width": 640,
-              "file": "tally-3/tally-3-640.avif",
-              "bytes": 24654
-            },
-            {
-              "width": 960,
-              "file": "tally-3/tally-3-960.avif",
-              "bytes": 48440
-            },
-            {
-              "width": 1280,
-              "file": "tally-3/tally-3-1280.avif",
-              "bytes": 85371
-            },
-            {
-              "width": 1920,
-              "file": "tally-3/tally-3-1920.avif",
-              "bytes": 208019
-            },
-            {
-              "width": 2560,
-              "file": "tally-3/tally-3-2560.avif",
-              "bytes": 437696
-            }
-          ],
-          "webp": [
-            {
-              "width": 320,
-              "file": "tally-3/tally-3-320.webp",
-              "bytes": 9190
-            },
-            {
-              "width": 640,
-              "file": "tally-3/tally-3-640.webp",
-              "bytes": 27432
-            },
-            {
-              "width": 960,
-              "file": "tally-3/tally-3-960.webp",
-              "bytes": 55574
-            },
-            {
-              "width": 1280,
-              "file": "tally-3/tally-3-1280.webp",
-              "bytes": 100456
-            },
-            {
-              "width": 1920,
-              "file": "tally-3/tally-3-1920.webp",
-              "bytes": 258364
-            },
-            {
-              "width": 2560,
-              "file": "tally-3/tally-3-2560.webp",
-              "bytes": 519806
-            }
-          ],
-          "jpeg": [
-            {
-              "width": 320,
-              "file": "tally-3/tally-3-320.jpg",
-              "bytes": 14944
-            },
-            {
-              "width": 640,
-              "file": "tally-3/tally-3-640.jpg",
-              "bytes": 53363
-            },
-            {
-              "width": 960,
-              "file": "tally-3/tally-3-960.jpg",
-              "bytes": 116864
-            },
-            {
-              "width": 1280,
-              "file": "tally-3/tally-3-1280.jpg",
-              "bytes": 207351
-            },
-            {
-              "width": 1920,
-              "file": "tally-3/tally-3-1920.jpg",
-              "bytes": 519172
-            },
-            {
-              "width": 2560,
-              "file": "tally-3/tally-3-2560.jpg",
-              "bytes": 966537
-            }
-          ]
-        },
-        "full": "assets/artwork/tally-3/tally-3-full.jpg",
-        "master": null
-      },
-      "original": {
-        "available": true,
-        "minor": 340000,
-        "acquiredYear": null
-      },
-      "edition": {
-        "size": null,
-        "sold": 0
-      },
-      "rooms": [
-        "tally"
-      ]
-    },
-    {
-      "slug": "tally-4",
-      "title": "Tally no. 4",
-      "seriesId": "tally",
-      "seriesName": "Tally",
+      "slug": "pencil-portrait-2",
+      "title": "Shri Ram",
+      "seriesId": "pencil-portrait",
+      "seriesName": "Pencil Portraits",
       "year": 2024,
-      "medium": "Generative pigment and iron-gall ink on archival cotton rag",
-      "statement": "Someone kept count. Not of anything I can name now - days of rain, sacks carried up from the water, the number of times a door was opened - only the marks are left, made at the same hour by the same hand until the hand tired. The rows lose the ruled line and find it again, and in one place the counting thickens until it stops being counting at all. The rest of the sheet went on living without them: it was folded, it got wet, it dried in a shape.",
-      "note": null,
+      "medium": "Graphite and pencil on cartridge paper",
+      "statement": "Graphite and pencil portraits — each line a decision about what to leave in and what to leave out. The face rendered not as it is but as it is remembered: the expression held, the light caught, the angle chosen.",
+      "note": "Graphite portrait made at the time of Pran Pratishtha, Ayodhya 2024.",
       "dimensionsCm": {
-        "width": 29,
-        "height": 38
+        "width": 56,
+        "height": 70
       },
       "pixels": {
-        "width": 2700,
-        "height": 3600
+        "width": 512,
+        "height": 640
       },
-      "aspectRatio": 0.75,
-      "megapixels": 9.72,
+      "aspectRatio": 0.8,
+      "megapixels": 0.33,
       "palette": [
         {
-          "hex": "#141b23",
-          "weight": 0.31595,
-          "hue": 252.05,
-          "chroma": 0.0196,
-          "lightness": 0.2182
+          "hex": "#393937",
+          "weight": 0.29,
+          "hue": 59,
+          "chroma": 0.008,
+          "lightness": 0.22
         },
         {
-          "hex": "#1b2129",
-          "weight": 0.28035,
-          "hue": 258.37,
-          "chroma": 0.0183,
-          "lightness": 0.2459
+          "hex": "#454746",
+          "weight": 0.14,
+          "hue": 149,
+          "chroma": 0.008,
+          "lightness": 0.275
         },
         {
-          "hex": "#0d1219",
-          "weight": 0.2474,
-          "hue": 253.45,
-          "chroma": 0.0157,
-          "lightness": 0.1806
+          "hex": "#c4c9c3",
+          "weight": 0.14,
+          "hue": 110,
+          "chroma": 0.024,
+          "lightness": 0.776
         },
         {
-          "hex": "#32272b",
-          "weight": 0.11995,
-          "hue": 351.49,
-          "chroma": 0.018,
-          "lightness": 0.286
+          "hex": "#c7c8c3",
+          "weight": 0.14,
+          "hue": 73,
+          "chroma": 0.02,
+          "lightness": 0.775
         },
         {
-          "hex": "#5d5954",
-          "weight": 0.01915,
-          "hue": 70.08,
-          "chroma": 0.0091,
-          "lightness": 0.4658
+          "hex": "#c1c2be",
+          "weight": 0.14,
+          "hue": 76,
+          "chroma": 0.016,
+          "lightness": 0.753
         },
         {
-          "hex": "#90887d",
-          "weight": 0.0172,
-          "hue": 73.73,
-          "chroma": 0.0183,
-          "lightness": 0.6299
+          "hex": "#5c5c5c",
+          "weight": 0.14,
+          "hue": 0,
+          "chroma": 0,
+          "lightness": 0.361
         }
       ],
-      "lqip": "data:image/jpeg;base64,/9j/2wBDABMNDhEODBMRDxEVFBMXHTAfHRoaHToqLCMwRT1JR0Q9Q0FMVm1dTFFoUkFDX4JgaHF1e3x7SlyGkIV3j214e3b/2wBDARQVFR0ZHTgfHzh2T0NPdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnb/wAARCAAbABQDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAAECAwb/xAAcEAACAgMBAQAAAAAAAAAAAAAAAQIRAxIhE0H/xAAWAQEBAQAAAAAAAAAAAAAAAAABAAL/xAAVEQEBAAAAAAAAAAAAAAAAAAAAEf/aAAwDAQACEQMRAD8A5ZYqV2KpGmq+MiUeGhGQJ4CB6F1mWvUYIMDUuasFASf/2Q==",
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAUABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEBf/EACUQAAICAQMBCQAAAAAAAAAAAAECAwQAERIxcQUTIiRRUmORsf/EABUBAQEAAAAAAAAAAAAAAAAAAAAB/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8AqlmMMUaqu0lV2sRqOmIs2BJWtqPYSPrJH7xrhEasx8HHQY6xCEoM6DaAjKQBprzzkGhXqwhIpdgLlVOp9doxfag8rKfif8wwyj//2Q==",
       "images": {
-        "base": "assets/artwork/tally-4/",
+        "base": "assets/artwork/pencil-portrait-2/",
         "formats": {
           "avif": [
             {
               "width": 320,
-              "file": "tally-4/tally-4-320.avif",
-              "bytes": 6124
+              "file": "pencil-portrait-2/pencil-portrait-2-320.avif",
+              "bytes": 21896
             },
             {
               "width": 640,
-              "file": "tally-4/tally-4-640.avif",
-              "bytes": 14721
+              "file": "pencil-portrait-2/pencil-portrait-2-640.avif",
+              "bytes": 64872
             },
             {
               "width": 960,
-              "file": "tally-4/tally-4-960.avif",
-              "bytes": 25098
-            },
-            {
-              "width": 1280,
-              "file": "tally-4/tally-4-1280.avif",
-              "bytes": 40504
-            },
-            {
-              "width": 1920,
-              "file": "tally-4/tally-4-1920.avif",
-              "bytes": 87928
-            },
-            {
-              "width": 2560,
-              "file": "tally-4/tally-4-2560.avif",
-              "bytes": 166330
+              "file": "pencil-portrait-2/pencil-portrait-2-960.avif",
+              "bytes": 99879
             }
           ],
           "webp": [
             {
               "width": 320,
-              "file": "tally-4/tally-4-320.webp",
-              "bytes": 6268
+              "file": "pencil-portrait-2/pencil-portrait-2-320.webp",
+              "bytes": 26148
             },
             {
               "width": 640,
-              "file": "tally-4/tally-4-640.webp",
-              "bytes": 16586
+              "file": "pencil-portrait-2/pencil-portrait-2-640.webp",
+              "bytes": 80334
             },
             {
               "width": 960,
-              "file": "tally-4/tally-4-960.webp",
-              "bytes": 30078
-            },
-            {
-              "width": 1280,
-              "file": "tally-4/tally-4-1280.webp",
-              "bytes": 48808
-            },
-            {
-              "width": 1920,
-              "file": "tally-4/tally-4-1920.webp",
-              "bytes": 107908
-            },
-            {
-              "width": 2560,
-              "file": "tally-4/tally-4-2560.webp",
-              "bytes": 206110
+              "file": "pencil-portrait-2/pencil-portrait-2-960.webp",
+              "bytes": 127384
             }
           ],
           "jpeg": [
             {
               "width": 320,
-              "file": "tally-4/tally-4-320.jpg",
-              "bytes": 10749
+              "file": "pencil-portrait-2/pencil-portrait-2-320.jpg",
+              "bytes": 38056
             },
             {
               "width": 640,
-              "file": "tally-4/tally-4-640.jpg",
-              "bytes": 32249
+              "file": "pencil-portrait-2/pencil-portrait-2-640.jpg",
+              "bytes": 119889
             },
             {
               "width": 960,
-              "file": "tally-4/tally-4-960.jpg",
-              "bytes": 66208
-            },
-            {
-              "width": 1280,
-              "file": "tally-4/tally-4-1280.jpg",
-              "bytes": 116304
-            },
-            {
-              "width": 1920,
-              "file": "tally-4/tally-4-1920.jpg",
-              "bytes": 281617
-            },
-            {
-              "width": 2560,
-              "file": "tally-4/tally-4-2560.jpg",
-              "bytes": 555897
+              "file": "pencil-portrait-2/pencil-portrait-2-960.jpg",
+              "bytes": 209445
             }
           ]
         },
-        "full": "assets/artwork/tally-4/tally-4-full.jpg",
+        "full": "assets/artwork/pencil-portrait-2/pencil-portrait-2-full.jpg",
         "master": null
       },
       "original": {
         "available": true,
-        "minor": 340000,
+        "minor": 380000,
         "acquiredYear": null
       },
       "edition": {
-        "size": null,
+        "size": 25,
         "sold": 0
       },
       "rooms": [
-        "tally"
+        "pencil-portrait"
+      ]
+    },
+    {
+      "slug": "pencil-portrait-3",
+      "title": "Eminem",
+      "seriesId": "pencil-portrait",
+      "seriesName": "Pencil Portraits",
+      "year": 2022,
+      "medium": "Graphite and pencil on cartridge paper",
+      "statement": "Graphite and pencil portraits — each line a decision about what to leave in and what to leave out. The face rendered not as it is but as it is remembered: the expression held, the light caught, the angle chosen.",
+      "note": "Graphite portrait with full progress documentation.",
+      "dimensionsCm": {
+        "width": 70,
+        "height": 70
+      },
+      "pixels": {
+        "width": 640,
+        "height": 640
+      },
+      "aspectRatio": 1,
+      "megapixels": 0.41,
+      "palette": [
+        {
+          "hex": "#7f6446",
+          "weight": 0.17,
+          "hue": 32,
+          "chroma": 0.224,
+          "lightness": 0.386
+        },
+        {
+          "hex": "#c9c5b9",
+          "weight": 0.17,
+          "hue": 45,
+          "chroma": 0.063,
+          "lightness": 0.757
+        },
+        {
+          "hex": "#d1cdc2",
+          "weight": 0.17,
+          "hue": 44,
+          "chroma": 0.059,
+          "lightness": 0.79
+        },
+        {
+          "hex": "#d2cec3",
+          "weight": 0.17,
+          "hue": 44,
+          "chroma": 0.059,
+          "lightness": 0.794
+        },
+        {
+          "hex": "#8b7055",
+          "weight": 0.17,
+          "hue": 30,
+          "chroma": 0.212,
+          "lightness": 0.439
+        },
+        {
+          "hex": "#cbc7bb",
+          "weight": 0.17,
+          "hue": 45,
+          "chroma": 0.063,
+          "lightness": 0.765
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAUABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAQDAv/EACQQAAEDBAIABwAAAAAAAAAAAAEAAhEDBBIhE0EFMTIzUoGx/8QAFQEBAQAAAAAAAAAAAAAAAAAAAgH/xAAVEQEBAAAAAAAAAAAAAAAAAAAAAf/aAAwDAQACEQMRAD8AotX8ds9w+XS2bXAcIa4AmNqSweH2b5OJLiB3sJnyYNMgFwJPf0jFqirjyumPNFhXceZ0HUohTc+HD3h0Kn6ArMRoxtESgVPU9ZREQpx//9k=",
+      "images": {
+        "base": "assets/artwork/pencil-portrait-3/",
+        "formats": {
+          "avif": [
+            {
+              "width": 320,
+              "file": "pencil-portrait-3/pencil-portrait-3-320.avif",
+              "bytes": 11621
+            },
+            {
+              "width": 640,
+              "file": "pencil-portrait-3/pencil-portrait-3-640.avif",
+              "bytes": 47020
+            },
+            {
+              "width": 960,
+              "file": "pencil-portrait-3/pencil-portrait-3-960.avif",
+              "bytes": 70489
+            }
+          ],
+          "webp": [
+            {
+              "width": 320,
+              "file": "pencil-portrait-3/pencil-portrait-3-320.webp",
+              "bytes": 13056
+            },
+            {
+              "width": 640,
+              "file": "pencil-portrait-3/pencil-portrait-3-640.webp",
+              "bytes": 50446
+            },
+            {
+              "width": 960,
+              "file": "pencil-portrait-3/pencil-portrait-3-960.webp",
+              "bytes": 74046
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 320,
+              "file": "pencil-portrait-3/pencil-portrait-3-320.jpg",
+              "bytes": 21127
+            },
+            {
+              "width": 640,
+              "file": "pencil-portrait-3/pencil-portrait-3-640.jpg",
+              "bytes": 66749
+            },
+            {
+              "width": 960,
+              "file": "pencil-portrait-3/pencil-portrait-3-960.jpg",
+              "bytes": 140549
+            }
+          ]
+        },
+        "full": "assets/artwork/pencil-portrait-3/pencil-portrait-3-full.jpg",
+        "master": null
+      },
+      "original": {
+        "available": true,
+        "minor": 380000,
+        "acquiredYear": null
+      },
+      "edition": {
+        "size": 25,
+        "sold": 0
+      },
+      "rooms": [
+        "pencil-portrait"
+      ]
+    },
+    {
+      "slug": "pencil-portrait-4",
+      "title": "Benedict Cumberbatch",
+      "seriesId": "pencil-portrait",
+      "seriesName": "Pencil Portraits",
+      "year": 2021,
+      "medium": "Graphite and pencil on cartridge paper",
+      "statement": "Graphite and pencil portraits — each line a decision about what to leave in and what to leave out. The face rendered not as it is but as it is remembered: the expression held, the light caught, the angle chosen.",
+      "note": "Benedict Cumberbatch as Sherlock Holmes. Graphite on paper.",
+      "dimensionsCm": {
+        "width": 56,
+        "height": 70
+      },
+      "pixels": {
+        "width": 512,
+        "height": 640
+      },
+      "aspectRatio": 0.8,
+      "megapixels": 0.33,
+      "palette": [
+        {
+          "hex": "#090a0c",
+          "weight": 0.29,
+          "hue": 220,
+          "chroma": 0.012,
+          "lightness": 0.041
+        },
+        {
+          "hex": "#0a0a0b",
+          "weight": 0.14,
+          "hue": 240,
+          "chroma": 0.004,
+          "lightness": 0.041
+        },
+        {
+          "hex": "#ada59b",
+          "weight": 0.14,
+          "hue": 33,
+          "chroma": 0.071,
+          "lightness": 0.643
+        },
+        {
+          "hex": "#b4aba2",
+          "weight": 0.14,
+          "hue": 30,
+          "chroma": 0.071,
+          "lightness": 0.671
+        },
+        {
+          "hex": "#b4aba5",
+          "weight": 0.14,
+          "hue": 24,
+          "chroma": 0.059,
+          "lightness": 0.676
+        },
+        {
+          "hex": "#0b0809",
+          "weight": 0.14,
+          "hue": 340,
+          "chroma": 0.012,
+          "lightness": 0.037
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAUABADASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAIBBAX/xAAeEAACAgMAAwEAAAAAAAAAAAABAgMEABEhEhMxof/EABQBAQAAAAAAAAAAAAAAAAAAAAH/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwCvNeFOvXVY1d2jB78AxhcFqpYR4hHIIiw18IweGEio7ANKUVVU93jWmrieVO+z0Mo/TrAsNyToliTzuT5MWBLEkDQ2cMMQ/9k=",
+      "images": {
+        "base": "assets/artwork/pencil-portrait-4/",
+        "formats": {
+          "avif": [
+            {
+              "width": 320,
+              "file": "pencil-portrait-4/pencil-portrait-4-320.avif",
+              "bytes": 10379
+            },
+            {
+              "width": 640,
+              "file": "pencil-portrait-4/pencil-portrait-4-640.avif",
+              "bytes": 25768
+            },
+            {
+              "width": 960,
+              "file": "pencil-portrait-4/pencil-portrait-4-960.avif",
+              "bytes": 40388
+            }
+          ],
+          "webp": [
+            {
+              "width": 320,
+              "file": "pencil-portrait-4/pencil-portrait-4-320.webp",
+              "bytes": 10280
+            },
+            {
+              "width": 640,
+              "file": "pencil-portrait-4/pencil-portrait-4-640.webp",
+              "bytes": 23290
+            },
+            {
+              "width": 960,
+              "file": "pencil-portrait-4/pencil-portrait-4-960.webp",
+              "bytes": 35506
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 320,
+              "file": "pencil-portrait-4/pencil-portrait-4-320.jpg",
+              "bytes": 20803
+            },
+            {
+              "width": 640,
+              "file": "pencil-portrait-4/pencil-portrait-4-640.jpg",
+              "bytes": 50762
+            },
+            {
+              "width": 960,
+              "file": "pencil-portrait-4/pencil-portrait-4-960.jpg",
+              "bytes": 86128
+            }
+          ]
+        },
+        "full": "assets/artwork/pencil-portrait-4/pencil-portrait-4-full.jpg",
+        "master": null
+      },
+      "original": {
+        "available": true,
+        "minor": 380000,
+        "acquiredYear": null
+      },
+      "edition": {
+        "size": 25,
+        "sold": 0
+      },
+      "rooms": [
+        "pencil-portrait"
+      ]
+    },
+    {
+      "slug": "pencil-portrait-5",
+      "title": "The Artist",
+      "seriesId": "pencil-portrait",
+      "seriesName": "Pencil Portraits",
+      "year": 2019,
+      "medium": "Graphite and pencil on cartridge paper",
+      "statement": "Graphite and pencil portraits — each line a decision about what to leave in and what to leave out. The face rendered not as it is but as it is remembered: the expression held, the light caught, the angle chosen.",
+      "note": "\"The artist is not a special kind of person; rather each person is a special kind of artist.\"",
+      "dimensionsCm": {
+        "width": 80,
+        "height": 48
+      },
+      "pixels": {
+        "width": 640,
+        "height": 386
+      },
+      "aspectRatio": 1.658,
+      "megapixels": 0.25,
+      "palette": [
+        {
+          "hex": "#dce3e9",
+          "weight": 0.2,
+          "hue": 208,
+          "chroma": 0.051,
+          "lightness": 0.888
+        },
+        {
+          "hex": "#dde4ea",
+          "weight": 0.2,
+          "hue": 208,
+          "chroma": 0.051,
+          "lightness": 0.892
+        },
+        {
+          "hex": "#e2e5ea",
+          "weight": 0.2,
+          "hue": 217,
+          "chroma": 0.031,
+          "lightness": 0.902
+        },
+        {
+          "hex": "#dde0e5",
+          "weight": 0.2,
+          "hue": 217,
+          "chroma": 0.031,
+          "lightness": 0.882
+        },
+        {
+          "hex": "#d9e0e6",
+          "weight": 0.1,
+          "hue": 208,
+          "chroma": 0.051,
+          "lightness": 0.876
+        },
+        {
+          "hex": "#d8e0e3",
+          "weight": 0.1,
+          "hue": 196,
+          "chroma": 0.043,
+          "lightness": 0.869
+        }
+      ],
+      "lqip": "data:image/jpeg;base64,/9j/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAAMABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEAgX/xAAnEAABAgMFCQAAAAAAAAAAAAABAAIEERIDBSExcRUjMjNBUYGhwf/EABUBAQEAAAAAAAAAAAAAAAAAAAAB/8QAFhEBAQEAAAAAAAAAAAAAAAAAAAEx/9oADAMBAAIRAxEAPwC65RTdtke8z7TTGDaLYVoLgWTcQOE54+FHc+9h2Fx5QAYOgmM9V0WNDLR9OFZqdrl8SYU5CzNCqP/Z",
+      "images": {
+        "base": "assets/artwork/pencil-portrait-5/",
+        "formats": {
+          "avif": [
+            {
+              "width": 320,
+              "file": "pencil-portrait-5/pencil-portrait-5-320.avif",
+              "bytes": 5123
+            },
+            {
+              "width": 640,
+              "file": "pencil-portrait-5/pencil-portrait-5-640.avif",
+              "bytes": 13184
+            },
+            {
+              "width": 960,
+              "file": "pencil-portrait-5/pencil-portrait-5-960.avif",
+              "bytes": 19336
+            }
+          ],
+          "webp": [
+            {
+              "width": 320,
+              "file": "pencil-portrait-5/pencil-portrait-5-320.webp",
+              "bytes": 5278
+            },
+            {
+              "width": 640,
+              "file": "pencil-portrait-5/pencil-portrait-5-640.webp",
+              "bytes": 13188
+            },
+            {
+              "width": 960,
+              "file": "pencil-portrait-5/pencil-portrait-5-960.webp",
+              "bytes": 19004
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 320,
+              "file": "pencil-portrait-5/pencil-portrait-5-320.jpg",
+              "bytes": 9314
+            },
+            {
+              "width": 640,
+              "file": "pencil-portrait-5/pencil-portrait-5-640.jpg",
+              "bytes": 21312
+            },
+            {
+              "width": 960,
+              "file": "pencil-portrait-5/pencil-portrait-5-960.jpg",
+              "bytes": 41045
+            }
+          ]
+        },
+        "full": "assets/artwork/pencil-portrait-5/pencil-portrait-5-full.jpg",
+        "master": null
+      },
+      "original": {
+        "available": true,
+        "minor": 380000,
+        "acquiredYear": null
+      },
+      "edition": {
+        "size": 25,
+        "sold": 0
+      },
+      "rooms": [
+        "pencil-portrait"
       ]
     }
   ]

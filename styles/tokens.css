@@ -117,7 +117,7 @@
 
      These numbers were wrong at first (a 0.62px ceiling rendered every canvas
      at thumbnail size) and were fixed by measuring a real render. */
-  --cm: clamp(0.6px, 0.24vh, 2.6px);
+  --cm: clamp(1px, 0.52vh, 5.5px);
 
   /* --- Motion ----------------------------------------------------------- */
   --ease-hang: cubic-bezier(0.16, 1, 0.30, 1);      /* arrivals: fast, long settle */
